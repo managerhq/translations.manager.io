@@ -1,0 +1,86 @@
+{
+  "AvailableCredit": {
+    "value": "Available credit",
+    "note": "One label for two things: the unused part of a credit limit, and the row of unallocated credit in Aged Receivables and Aged Payables."
+  },
+  "By": {
+    "value": "By",
+    "note": "Due date option, the alternative to \"Net\": due by a chosen date (\"By [date]\"). Not \"by\" an author."
+  },
+  "Cleared": {
+    "value": "Cleared",
+    "note": "Banking sense: the transaction has appeared on the bank statement. Shown before the clear status of a bank transaction. Not \"deleted\" or \"emptied\"."
+  },
+  "ClearedBalance": {
+    "value": "Cleared balance",
+    "note": "Balance of a bank account counting only cleared transactions (those that have appeared on the bank statement)."
+  },
+  "CopyTo": {
+    "value": "Copy to",
+    "note": "Button on a transaction: copies it into a new transaction of another kind (\"Copy to [Sales Invoice]\"). Not the copy (CC) of an email."
+  },
+  "Days": {
+    "value": "days",
+    "note": "Shown after a number: \"Net [30] days\", \"Valid for [30] days\", \"If paid within [10] days\"."
+  },
+  "Every": {
+    "value": "Every",
+    "note": "Prefix before a number in the interval of a recurring transaction (\"Every [2] ...\")."
+  },
+  "HasGroupBy": {
+    "value": "Group by",
+    "note": "Clause of an advanced query, as the SQL keyword GROUP BY."
+  },
+  "HasOrderBy": {
+    "value": "Order by",
+    "note": "Clause of an advanced query, as the SQL keyword ORDER BY (sorting). Not a purchase or sales order."
+  },
+  "HasWhere": {
+    "value": "Where",
+    "note": "Clause of an advanced query, as the SQL keyword WHERE. Not a question about a place."
+  },
+  "If_paid_within": {
+    "value": "If paid within",
+    "note": "Early payment discount prefix: shown before a number, with \"days\" after it (\"If paid within [10] days\")."
+  },
+  "Impersonate": {
+    "value": "Impersonate",
+    "note": "Button in the list of users: the administrator logs in as that user."
+  },
+  "Manual": {
+    "value": "Manual",
+    "note": "Option of a depreciation method and of an inventory valuation method: entered by hand. Not a handbook."
+  },
+  "Net": {
+    "value": "Net",
+    "note": "Payment terms prefix: shown before a number, with \"days\" after it (\"Net [30] days\"). Not net as opposed to gross."
+  },
+  "PaidFrom": {
+    "value": "Paid from",
+    "note": "Prefix before a bank or cash account: the account an inter account transfer is paid from."
+  },
+  "Rate": {
+    "value": "Rate",
+    "note": "One label for two things: the rate column of a payslip (amount per unit) and the percentage of a tax code component. Not an exchange rate or interest rate."
+  },
+  "ReceivedIn": {
+    "value": "Received in",
+    "note": "Prefix before a bank or cash account: the account an inter account transfer is received in."
+  },
+  "TotalRate": {
+    "value": "Pass-through (100%)",
+    "note": "Tax rate option, the alternative to \"Custom %\": the whole amount is tax (100%)."
+  },
+  "Until": {
+    "value": "Until",
+    "note": "Prefix before a date: accounting periods are locked until that date."
+  },
+  "Vacuum": {
+    "value": "Vacuum",
+    "note": "Button that compacts the database file of a business. Not emptiness, not a vacuum cleaner."
+  },
+  "ValidFor": {
+    "value": "Valid for",
+    "note": "Prefix on quotes and orders: shown before a number, with \"days\" after it (\"Valid for [30] days\")."
+  }
+}

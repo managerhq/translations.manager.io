@@ -6,8 +6,10 @@ the rules for keys and placeholders, and the commands. This file adds only what 
 ## What you may change
 
 - `translations/<code>.json` is the work. Change values, add missing keys, delete invalid keys.
-- Never add `en.json` or edit English here. English lives in Manager's `Strings.cs`; if the English
-  is wrong or ambiguous, say so instead of working around it in a translation.
+- Never add `translations/en.json` or edit English here. English lives in Manager's `Strings.cs`; if
+  the English is wrong or ambiguous, say so instead of working around it in a translation, and record
+  it in `review/en.json` (README.md, "Notes on the English"): the key, the English wording as `value`,
+  and a `note` saying how Manager uses the label. Check the use in Manager's source first.
 - Do not rewrite an existing translation unless asked to, or unless it is plainly wrong (wrong meaning,
   wrong placeholders, left in English). Existing wording was chosen by native speakers; a different
   but equally valid phrasing is not an improvement.
@@ -31,7 +33,8 @@ the rules for keys and placeholders, and the commands. This file adds only what 
 - Keep labels about as short as the English: they sit on buttons, tabs and column headings.
 - Keep every `{0}` placeholder, reordered as the grammar needs.
 - When a label is ambiguous from its key and English alone (noun or verb? button, heading or
-  message? what fills `{0}`?), look at how it is used in Manager's source. Search for
+  message? what fills `{0}`?), first see whether `review/en.json` has a note on it; otherwise look at
+  how it is used in Manager's source. Search for
   `Strings.<Key>` (it appears both directly and as `nameof(Strings.<Key>)`) to find the screen it
   belongs to. Use the local clone at `../Manager` if it exists; otherwise the repository is public:
   https://github.com/managerhq/Manager. Do this only for the labels that need it, not routinely.

@@ -10,7 +10,8 @@
 //
 // The review notes in review/*.json (see review.mjs) are checked for form only. A note whose
 // translation has since changed is not a defect, or correcting a translation would break the
-// build: it is ignored, and --fix removes it.
+// build: it is ignored, and --fix removes it. review/en.json holds notes on the English wording
+// itself and is checked the same way against Strings.cs.
 
 import fs from 'node:fs';
 import path from 'node:path';
@@ -205,7 +206,9 @@ for (const file of fs.readdirSync(dir).filter(x => x.endsWith('.json')).sort()) 
 // Notes left behind for a language that is not here.
 if (fs.existsSync(reviewDir)) {
     for (const file of fs.readdirSync(reviewDir).filter(x => x.endsWith('.json')).sort()) {
-        if (!fs.existsSync(path.join(dir, file))) checkReview(file.slice(0, -5), null);
+        // English has notes but no translation file: its text is the wording in Strings.cs.
+        if (file === 'en.json') checkReview('en', english);
+        else if (!fs.existsSync(path.join(dir, file))) checkReview(file.slice(0, -5), null);
     }
 }
 

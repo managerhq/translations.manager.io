@@ -82,6 +82,7 @@ tr:target { background: #eef2ff; }
 
 /* A review note: a doubt about the translation above it, written in English. */
 .tag { padding: 0.1rem 0.4rem; border-radius: 0.25rem; background: #e0f2fe; font-size: 0.7rem; font-weight: 700; letter-spacing: 0.025em; text-transform: uppercase; color: #075985; }
+.tag-english { background: #fef3c7; color: #92400e; }
 .review { margin: 0.35rem 0 0; font-size: 0.8rem; line-height: 1.4; color: #475569; text-align: left; }
 .review-list th:first-child { width: 14%; }
 .review-list th:nth-child(2) { width: 26%; }

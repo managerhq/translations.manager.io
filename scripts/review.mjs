@@ -7,6 +7,11 @@
 // translation still has that value: once the label is changed or deleted the note is out of date,
 // the site stops showing it, and "npm run fix" removes it from the file. Nobody has to remember
 // to clear a note after fixing a translation.
+//
+// review/en.json is the same thing for the English wording, which lives in Manager's Strings.cs:
+// "value" is the English as it was, and the note says what is unclear about it for a translator
+// (what fills the gap after it, noun or verb, which screen). The site shows it beside the English
+// on every language's page. It goes out of date when the wording changes in Strings.cs.
 
 import fs from 'node:fs';
 import path from 'node:path';

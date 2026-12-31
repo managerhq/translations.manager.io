@@ -10,7 +10,7 @@ to `main`. This repository is where translations are changed; Manager takes them
 | `/<code>/` | every label of one language beside the English, with the missing ones marked |
 | `/<code>.json` | the language file itself, as Manager reads it |
 | `/en/`, `/en.json` | the English text, generated from Manager's `Strings.cs` |
-| `/review/` | the translations marked as doubtful, in every language |
+| `/review/` | the translations marked as doubtful, in every language, and the English labels marked as unclear |
 | `/translations.zip` | every language file in one archive, for Manager's build to download |
 
 ## Downloading
@@ -84,6 +84,26 @@ shows the note beside the label on the language's page and lists every note on
 - **If the translation is right, delete the note.**
 - A note that is out of date never fails the build. A malformed one does.
 
+### Notes on the English
+
+When the same label is mistranslated in many languages, the cause is usually the English: a word that
+can be read two ways, or a fragment that only makes sense beside what Manager puts after it. Such a label
+gets a note in `review/en.json`, in the same form:
+
+```json
+{
+  "Net": {
+    "value": "Net",
+    "note": "Payment terms prefix: shown before a number, with \"days\" after it (\"Net [30] days\"). Not net as opposed to gross."
+  }
+}
+```
+
+`value` is the English wording as it is now in `Strings.cs`; `note` says how the label is used. The site
+shows the note beside the English on every language's page, so a translator has the context, and on
+[`/en/`](https://translations.manager.io/en/). The note does not fix anything by itself: the remedy is
+clearer wording in `Strings.cs`, and when the wording changes there the note goes out of date like any other.
+
 ## Commands
 
 Node.js 22 or later; there is nothing to install.
@@ -132,7 +152,7 @@ GitHub whenever the translations are checked or the site is built, and the Engli
 
 ```
 translations/     the language files: the only thing translators change
-review/           notes on translations that need a native speaker's eye
+review/           notes on translations that need a native speaker's eye; en.json: notes on unclear English
 scripts/english.mjs reads the English text from Manager's Strings.cs
 scripts/check.mjs the checks
 scripts/review.mjs reads the review notes
