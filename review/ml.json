@@ -1,51 +1,11 @@
 {
-  "Account": {
-    "value": "വ്യാപാര ഇടപാട്",
-    "note": "Means \"business transaction\". Suggested: \"അക്കൗണ്ട്\"."
-  },
-  "AccountsPayable": {
-    "value": "പാവപ്പെട്ട അക്കൗണ്ടുകൾ",
-    "note": "Reads as \"poor (destitute) accounts\". Suggested: \"കൊടുക്കാനുള്ള തുകകൾ\"."
-  },
-  "AccumulatedDepreciation": {
-    "value": "ഏകീകൃത നഷ്ടം",
-    "note": "Depreciation is worded differently in almost every label (one says \"accident\", another \"loss\"); the usual term is \"തേയ്മാനം\"."
-  },
   "AdvancedQuery": {
     "value": "മേലിലേറിയ വിചാരണം",
     "note": "Advanced Query → \"മേലിലേറിയ വിചാരണം\": reads as \"trial\"."
   },
-  "BankAccount": {
-    "value": "ബാങ്ക് അംഗത്വം",
-    "note": "Bank account → \"ബാങ്ക് അംഗത്വം\": and."
-  },
-  "BankReconciliation": {
-    "value": "ബാങ്ക് സമ്പൂർണ്ണത",
-    "note": "Reads as \"bank completeness\", while Bank Reconciliations → \"ബാങ്ക് സമന്വയങ്ങൾ\"."
-  },
-  "Bank_account": {
-    "value": "ബാങ്ക് അംഗത്വം",
-    "note": "Bank account → \"ബാങ്ക് അംഗത്വം\": and."
-  },
   "By": {
     "value": "മൂലം",
     "note": "By → \"മൂലം\": reads as \"because of\"."
-  },
-  "CashAndCashEquivalents": {
-    "value": "പണം അല്ലെങ്കിൽ അതിന്റെ സമാനം",
-    "note": "Cash & cash equivalents → \"പണം അല്ലെങ്കിൽ അതിന്റെ സമാനം\": reads as \"cash or its equivalent\"."
-  },
-  "ClearedBalance": {
-    "value": "സമാധാനപ്പെട്ട ബാലൻസ്",
-    "note": "Cleared balance → \"സമാധാനപ്പെട്ട ബാലൻസ്\": reads as \"pacified balance\"."
-  },
-  "Column": {
-    "value": "നിര",
-    "note": "Commonly read as a row or line."
-  },
-  "ConsiderationReceived": {
-    "value": "സംബന്ധിച്ച കാര്യങ്ങൾ സ്വീകരിച്ചു",
-    "note": "Consideration received → \"സംബന്ധിച്ച കാര്യങ്ങൾ സ്വീകരിച്ചു\": reads as \"received the related matters\"."
   },
   "Contribution": {
     "value": "സംഭാവന",
@@ -55,137 +15,21 @@
     "value": "സംഭാവനകൾ",
     "note": "Contribution / Contributions → \"സംഭാവന\" / \"സംഭാവനകൾ\": Reads as \"donation\"."
   },
-  "ControlAccountForFixedAssetsAccumulatedDepreciation": {
-    "value": "കോൺട്രോൾ അക്കൗണ്ട് - സഞ്ചിത ക്ഷയീകരണം",
-    "note": "Depreciation is worded differently in almost every label (one says \"accident\", another \"loss\"); the usual term is \"തേയ്മാനം\"."
-  },
-  "CustomDepreciationExpenseAccount": {
-    "value": "ഇച്ഛാനുസൃത നലത്തിയത് ചെലവ് അക്കൗണ്ട്",
-    "note": "Depreciation is worded differently in almost every label (one says \"accident\", another \"loss\"); the usual term is \"തേയ്മാനം\"."
-  },
-  "DaysOverdue": {
-    "value": "താമസം അനുവദിച്ച ദിവസങ്ങൾ",
-    "note": "Reads as \"days of delay allowed\", the opposite sense."
-  },
-  "Delivered": {
-    "value": "പ്രവര്‍ത്തിച്ചു",
-    "note": "Delivered → \"പ്രവര്‍ത്തിച്ചു\": reads as \"worked\"."
-  },
-  "Depreciation": {
-    "value": "ക്ഷയം",
-    "note": "Depreciation is worded differently in almost every label (one says \"accident\", another \"loss\"); the usual term is \"തേയ്മാനം\"."
-  },
-  "DepreciationCalculationWorksheet": {
-    "value": "നഷ്ട്ട കണക്കുകൾ പ്രവർത്തന പട്ടിക",
-    "note": "Depreciation is worded differently in almost every label (one says \"accident\", another \"loss\"); the usual term is \"തേയ്മാനം\"."
-  },
-  "DepreciationEntries": {
-    "value": "അവമൂല്യപ്പെടൽ എൻട്രീസ്",
-    "note": "Depreciation is worded differently in almost every label (one says \"accident\", another \"loss\"); the usual term is \"തേയ്മാനം\"."
-  },
-  "DepreciationEntry": {
-    "value": "ക്ഷയം എൻട്രി",
-    "note": "Depreciation is worded differently in almost every label (one says \"accident\", another \"loss\"); the usual term is \"തേയ്മാനം\"."
-  },
-  "DepreciationRate": {
-    "value": "വിലക്കുറവ് നിരക്ക്",
-    "note": "Depreciation is worded differently in almost every label (one says \"accident\", another \"loss\"); the usual term is \"തേയ്മാനം\"."
-  },
   "Disposed": {
     "value": "നശിപ്പിച്ചു",
     "note": "Disposed → \"നശിപ്പിച്ചു\": reads as \"destroyed\"."
-  },
-  "Drawings": {
-    "value": "പിഴവുകള്‍",
-    "note": "Means \"errors\", not owner drawings."
-  },
-  "DueDate": {
-    "value": "കിട്ടാനുള്ള തീയതി",
-    "note": "Due date → \"കിട്ടാനുള്ള തീയതി\": reads as \"date to receive\"."
-  },
-  "EarlyPaymentDiscount": {
-    "value": "പ്രാരംഭ പണക്കാരുടെ കിഴിവ്",
-    "note": "Reads as \"discount of the initial rich people\"."
-  },
-  "EmployeeClearingAccount": {
-    "value": "ജീവനക്കാരന്റെ സമാധാനപ്പെടുത്തൽ അക്കൗണ്ട്",
-    "note": "Employee clearing account → \"ജീവനക്കാരന്റെ സമാധാനപ്പെടുത്തൽ അക്കൗണ്ട്\": reads as \"employee pacifying account\"."
   },
   "Equity": {
     "value": "ഓഹരി",
     "note": "Equity → \"ഓഹരി\": reads as \"share (stock)\"."
   },
-  "EveryDay": {
-    "value": "പ്രത്യേക ദിവസം",
-    "note": "Every day → \"പ്രത്യേക ദിവസം\": reads as \"special day\"."
-  },
-  "FixedAssetDepreciation": {
-    "value": "സ്ഥിരാസ്തി സ്വന്തമായപ്പെടൽ",
-    "note": "Depreciation is worded differently in almost every label (one says \"accident\", another \"loss\"); the usual term is \"തേയ്മാനം\"."
-  },
-  "FixedAssetsAccumulatedDepreciation": {
-    "value": "സ്ഥിരസ്വത്തുക്കൾ, സഞ്ചിത അപ്രവൃത്തി",
-    "note": "Depreciation is worded differently in almost every label (one says \"accident\", another \"loss\"); the usual term is \"തേയ്മാനം\"."
-  },
   "FixedTotal": {
     "value": "സ്ഥിരീകൃത മൊത്തം",
     "note": "Fixed total → \"സ്ഥിരീകൃത മൊത്തം\": reads as \"confirmed total\"."
   },
-  "Fixed_assets_depreciation": {
-    "value": "സ്ഥിരസ്വത്തുക്കൾ - ക്ഷയം",
-    "note": "Depreciation is worded differently in almost every label (one says \"accident\", another \"loss\"); the usual term is \"തേയ്മാനം\"."
-  },
   "FreightIn": {
     "value": "ഗൂഡ്സ്-ഇൻ",
     "note": "Freight-in → \"ഗൂഡ്സ്-ഇൻ\": reads as \"goods-in\"."
-  },
-  "IntangibleAssetsAccumulatedAmortization": {
-    "value": "അസ്പഷ്ട സ്വത്തുക്കൾ, ഒരുമിച്ച പിഴവ്",
-    "note": "\"പിഴവ്\" means error."
-  },
-  "InterAccountTransfer": {
-    "value": "അക്കൗണ്ടുകളിടയിലെ ഇടപാട്",
-    "note": "Inter Account Transfer / Inter Account Transfers → \"അക്കൗണ്ടുകളിടയിലെ ഇടപാട്\" / \"അക്കൗണ്ടുകളിടയിലെ ഇടപാടുകൾ\": Reads as \"transaction between accounts\", the same word as Transaction → \"ഇടപാട്\"."
-  },
-  "InterAccountTransfers": {
-    "value": "അക്കൗണ്ടുകളിടയിലെ ഇടപാടുകൾ",
-    "note": "Inter Account Transfer / Inter Account Transfers → \"അക്കൗണ്ടുകളിടയിലെ ഇടപാട്\" / \"അക്കൗണ്ടുകളിടയിലെ ഇടപാടുകൾ\": Reads as \"transaction between accounts\", the same word as Transaction → \"ഇടപാട്\"."
-  },
-  "JournalEntries": {
-    "value": "പ്രവർത്തനരേഖകൾ",
-    "note": "Reads as \"activity records\", while Journal Entry → \"ജർണൽ എൻട്രി\"."
-  },
-  "LatePaymentFee": {
-    "value": "പണം നൽകാത്തതിനുള്ള പിഴവ്",
-    "note": "\"പിഴവ്\" means error."
-  },
-  "Logout": {
-    "value": "പുറത്തിറങ്ങുക",
-    "note": "Logout → \"പുറത്തിറങ്ങുക\": reads as \"go outside\"."
-  },
-  "NetPay": {
-    "value": "പരിശുദ്ധ ശമ്പളം",
-    "note": "Net pay → \"പരിശുദ്ധ ശമ്പളം\": reads as \"holy salary\"."
-  },
-  "Net_profit_loss": {
-    "value": "വാര്‍ത്താ ലാഭം (നഷ്ടം)",
-    "note": "Net profit (loss) → \"വാര്‍ത്താ ലാഭം (നഷ്ടം)\": reads as \"news profit\"."
-  },
-  "NewAccount": {
-    "value": "പുതിയ അംഗത്വം",
-    "note": "New Account → \"പുതിയ അംഗത്വം\": reads as \"membership\"."
-  },
-  "NewDepreciationEntry": {
-    "value": "പുതിയ വില കുറവ് എൻട്രി",
-    "note": "Depreciation is worded differently in almost every label (one says \"accident\", another \"loss\"); the usual term is \"തേയ്മാനം\"."
-  },
-  "NewForecast": {
-    "value": "പുതിയ മുന്നറിയിപ്പ്",
-    "note": "New Forecast → \"പുതിയ മുന്നറിയിപ്പ്\": reads as \"new warning\"."
-  },
-  "NonInventoryItems": {
-    "value": "സ്റ്റോക്കില്ലാത്ത ഇനങ്ങള്‍",
-    "note": "Non-inventory Items → \"സ്റ്റോക്കില്ലാത്ത ഇനങ്ങള്‍\": reads as \"items out of stock\"."
   },
   "PurchaseQuote": {
     "value": "വാങ്ങല്‍ ഉദ്ധരണം",
@@ -199,22 +43,6 @@
     "value": "ആവർത്തിച്ച കറൻസി ലാഭവും നഷ്‌ടവും",
     "note": "Realized Currency Gains and Losses → \"ആവർത്തിച്ച കറൻസി ലാഭവും നഷ്‌ടവും\": reads as \"repeated\"."
   },
-  "RecalculatedDepreciation": {
-    "value": "പുനഃകണക്കാക്കപ്പെട്ട അപകടനം",
-    "note": "Depreciation is worded differently in almost every label (one says \"accident\", another \"loss\"); the usual term is \"തേയ്മാനം\"."
-  },
-  "ReorderPoint": {
-    "value": "പുനഃക്രമീകരണ പോയിന്റ്",
-    "note": "Reorder point → \"പുനഃക്രമീകരണ പോയിന്റ്\": reads as \"rearrangement point\"."
-  },
-  "RequestForQuotation": {
-    "value": "മുദ്രാവാക്യത്തിനായി അഭ്യർത്ഥന",
-    "note": "Request for quotation → \"മുദ്രാവാക്യത്തിനായി അഭ്യർത്ഥന\": reads as \"request for a slogan\"."
-  },
-  "ReverseCharged": {
-    "value": "തിരസ്ക്കര ചാർജ്ജ്",
-    "note": "Reverse charged → \"തിരസ്ക്കര ചാർജ്ജ്\": reads as \"rejection charge\"."
-  },
   "SalesQuote": {
     "value": "വില്പന ഉദ്ധരണം",
     "note": "Sales Quote / Sales Quotes → \"വില്പന ഉദ്ധരണം\" / \"വിൽപ്പന ഉദ്ധരണികൾ\": A literary \"citation\", with two plurals and two spellings of \"sales\"."
@@ -222,29 +50,5 @@
   "SalesQuotes": {
     "value": "വിൽപ്പന ഉദ്ധരണികൾ",
     "note": "Sales Quote / Sales Quotes → \"വില്പന ഉദ്ധരണം\" / \"വിൽപ്പന ഉദ്ധരണികൾ\": A literary \"citation\", with two plurals and two spellings of \"sales\"."
-  },
-  "Suspense": {
-    "value": "മുടക്കം",
-    "note": "Suspense → \"മുടക്കം\": reads as \"stoppage\"."
-  },
-  "TaxPayable": {
-    "value": "നികുതി അടയാളപ്പെടുത്തേണ്ടത്",
-    "note": "Reads as \"tax to be marked\". Suggested: \"അടയ്ക്കേണ്ട നികുതി\"."
-  },
-  "TaxReconciliation": {
-    "value": "നികുതി സമാഹരണം",
-    "note": "Tax Reconciliation → \"നികുതി സമാഹരണം\": reads as \"tax collection\"."
-  },
-  "WagesAndSalaries": {
-    "value": "ശമ്പളം & ശമ്പളങ്ങൾ",
-    "note": "Wages & salaries → \"ശമ്പളം & ശമ്പളങ്ങൾ\": reads as \"salary & salaries\"."
-  },
-  "WithholdingTaxPayable": {
-    "value": "പാവപ്പെട്ട നികുതി പണം നൽകേണ്ടത്",
-    "note": "Withholding tax payable → \"പാവപ്പെട്ട നികുതി പണം നൽകേണ്ടത്\": the same \"poor\" error."
-  },
-  "WithholdingTaxReceivable": {
-    "value": "പ്രാപ്യമായ പിടിച്ചുപിടിക്കാനുള്ള നികുതി",
-    "note": "Withholding tax receivable → \"പ്രാപ്യമായ പിടിച്ചുപിടിക്കാനുള്ള നികുതി\": garbled."
   }
 }

@@ -1,24 +1,4 @@
 {
-  "AccountingMethod": {
-    "value": "會計準則",
-    "note": "Accounting method → \"會計準則\": reads as \"accounting standards\". Suggested: \"會計基礎\"."
-  },
-  "AcquisitionCost": {
-    "value": "採購成本",
-    "note": "Acquisition cost → \"採購成本\": reads as \"purchase cost\". Suggested: \"取得成本\"."
-  },
-  "AgedPayables": {
-    "value": "逾期應付款項",
-    "note": "Aged Receivables / Aged Payables → \"逾期應收款項\" / \"逾期應付款項\": Overdue, not aged. Suggested: \"應收帳款帳齡分析\" / \"應付帳款帳齡分析\"."
-  },
-  "AgedReceivables": {
-    "value": "逾期應收款項",
-    "note": "Aged Receivables / Aged Payables → \"逾期應收款項\" / \"逾期應付款項\": Overdue, not aged. Suggested: \"應收帳款帳齡分析\" / \"應付帳款帳齡分析\"."
-  },
-  "Are_you_sure": {
-    "value": "確定變更？",
-    "note": "Are you sure? → \"確定變更？\": reads as \"confirm the change?\"."
-  },
   "Business": {
     "value": "商業",
     "note": "Business / Businesses → \"商業\": Means \"commerce\". Suggested: \"企業\". Also Business Details → \"商務詳述\", Import Business → \"匯入商業資料\", Restore Business → \"恢復業務\" (a third word), Remove Business → \"刪除商業\" (\"delete\")."
@@ -27,65 +7,13 @@
     "value": "商業",
     "note": "Business / Businesses → \"商業\": Means \"commerce\". Suggested: \"企業\". Also Business Details → \"商務詳述\", Import Business → \"匯入商業資料\", Restore Business → \"恢復業務\" (a third word), Remove Business → \"刪除商業\" (\"delete\")."
   },
-  "CapitalAccountsSummary": {
-    "value": "基本帳戶摘要",
-    "note": "Capital Accounts Summary → \"基本帳戶摘要\": reads as \"basic accounts\". Suggested: \"資本帳戶摘要\"."
-  },
-  "ChartOfAccounts": {
-    "value": "帳項",
-    "note": "Chart of Accounts → \"帳項\": not a term. Suggested: \"會計科目表\"."
-  },
-  "Column": {
-    "value": "列",
-    "note": "In Taiwan \"列\" is a row. Suggested: \"欄\"."
-  },
-  "Contributions": {
-    "value": "貢獻",
-    "note": "Contributions → \"貢獻\": although Contribution → \"提撥\"."
-  },
-  "Disposed": {
-    "value": "處理了",
-    "note": "Disposed → \"處理了\": reads as \"dealt with\". Suggested: \"已處分\"."
-  },
-  "Earnings": {
-    "value": "盈餘",
-    "note": "Earnings → \"盈餘\": the retained-earnings sense. Suggested: \"所得\"."
-  },
-  "EditColumns": {
-    "value": "編輯列",
-    "note": "In Taiwan \"列\" is a row. Suggested: \"欄\"."
-  },
-  "Email": {
-    "value": "發送電子郵件",
-    "note": "Email → \"發送電子郵件\": reads as \"send email\"."
-  },
-  "EmployeeClearingAccount": {
-    "value": "員工結算帳",
-    "note": "Employee clearing account → \"員工結算帳\": cut short."
-  },
-  "EnforceMultifactorAuthentication": {
-    "value": "執行多因素認證",
-    "note": "Reads as \"carry out\", should be \"強制\"."
-  },
   "ExactAmount": {
     "value": "正確款額",
     "note": "Exact amount → \"正確款額\": reads as \"correct amount\"."
   },
-  "FixedAssetsAccumulatedDepreciation": {
-    "value": "累進固定資產折舊",
-    "note": "Fixed assets, accumulated depreciation → \"累進固定資產折舊\": reads as \"progressive\". Suggested: \"固定資產累計折舊\"."
-  },
   "FixedAssetsLossOnDisposal": {
     "value": "固定資產 - 報廢虧損",
     "note": "Fixed assets - loss on disposal → \"固定資產 - 報廢虧損\": reads as \"scrapping loss\". Suggested: \"處分損失\"."
-  },
-  "FreightIn": {
-    "value": "進口貨運",
-    "note": "Freight-in → \"進口貨運\": reads as \"import freight\". Suggested: \"進貨運費\"."
-  },
-  "HasWhere": {
-    "value": "哪裡",
-    "note": "Where → \"哪裡\": reads as \"at what place\"."
   },
   "Impersonate": {
     "value": "模仿",
@@ -95,21 +23,9 @@
     "value": "設計",
     "note": "Layout → \"設計\": reads as \"design\"."
   },
-  "LineDescription": {
-    "value": "線描述",
-    "note": "Line description → \"線描述\": A drawn line. Suggested: \"明細行說明\"."
-  },
-  "Manual": {
-    "value": "手冊",
-    "note": "Manual → \"手冊\": A handbook. Suggested: \"手動\"."
-  },
   "Motor_vehicle_expenses": {
     "value": "交通費用",
     "note": "Motor vehicle expenses → \"交通費用\": reads as \"transport expenses\"."
-  },
-  "MultipleRates": {
-    "value": "多重利率",
-    "note": "Multiple rates → \"多重利率\": reads as \"interest rates\"."
   },
   "Net": {
     "value": "淨",
@@ -119,57 +35,17 @@
     "value": "新增稅項",
     "note": "Same word as the Tax label (\"稅項\"); does not say \"code\"."
   },
-  "Next": {
-    "value": "下一項",
-    "note": "Next → \"下一項\": reads as \"next item\"."
-  },
-  "OpeningBalance": {
-    "value": "未結餘額",
-    "note": "Opening balance → \"未結餘額\": reads as \"outstanding balance\". Suggested: \"期初餘額\"."
-  },
-  "PaidFrom": {
-    "value": "支出帳戶",
-    "note": "Received in / Paid from → \"收入帳戶\" / \"支出帳戶\": Read as \"income account\" / \"expense account\"."
-  },
-  "Port": {
-    "value": "TCP/IP",
-    "note": "Port → \"TCP/IP\": reads as \"連接埠\"."
-  },
   "QtyOnOrder": {
     "value": "訂單數量",
-    "note": "Qty to deliver / Qty to receive / Qty on order / Qty to be available → \"送貨數量\" / \"接收數量\" / \"訂單數量\" / \"應供應的數量\": The \"still to\" sense is lost."
-  },
-  "QtyToBeAvailable": {
-    "value": "應供應的數量",
     "note": "Qty to deliver / Qty to receive / Qty on order / Qty to be available → \"送貨數量\" / \"接收數量\" / \"訂單數量\" / \"應供應的數量\": The \"still to\" sense is lost."
   },
   "Rate": {
     "value": "匯率",
     "note": "Reads as \"exchange rate\", but the label is also the tax rate (\"稅率\")."
   },
-  "RealizedInvestmentGainsLosses": {
-    "value": "投資的資本利得",
-    "note": "Drops \"realized\" and the losses."
-  },
-  "ReceivedIn": {
-    "value": "收入帳戶",
-    "note": "Received in / Paid from → \"收入帳戶\" / \"支出帳戶\": Read as \"income account\" / \"expense account\"."
-  },
-  "ReorderPoint": {
-    "value": "重新排序點",
-    "note": "Reorder point → \"重新排序點\": reads as \"re-sorting point\". Suggested: \"再訂購點\"."
-  },
   "ReverseCharged": {
     "value": "反向收費",
     "note": "Reverse charged → \"反向收費\": reads as \"反向課稅\"."
-  },
-  "Subject": {
-    "value": "標題",
-    "note": "Subject → \"標題\": reads as \"title\"; Suggested: \"主旨\"."
-  },
-  "Suspense": {
-    "value": "暫計帳簿",
-    "note": "Suspense → \"暫計帳簿\": reads as \"provisional ledger\". Suggested: \"暫記帳戶\"."
   },
   "TaxCode": {
     "value": "稅項",
@@ -178,17 +54,5 @@
   "TaxCodes": {
     "value": "稅項",
     "note": "Same word as the Tax label (\"稅項\"); does not say \"code\"."
-  },
-  "TaxSummary": {
-    "value": "總稅額",
-    "note": "Tax Summary → \"總稅額\": reads as \"total tax\"."
-  },
-  "TaxablePurchasesPerSupplier": {
-    "value": "應課稅銷入額",
-    "note": "\"銷入\" is not a word."
-  },
-  "TrialBalance": {
-    "value": "資產負債試算表",
-    "note": "Reads as \"balance sheet trial balance\". Suggested: \"試算表\"."
   }
 }

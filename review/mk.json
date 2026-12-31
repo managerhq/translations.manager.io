@@ -1,8 +1,4 @@
 {
-  "AcquisitionCost": {
-    "value": "Трошок за набавка",
-    "note": "Reads as \"purchasing expense\". Suggested: \"Набавна вредност\"."
-  },
   "Add": {
     "value": "Плус",
     "note": "Add → \"Плус\": reads as \"plus\"."
@@ -27,18 +23,6 @@
     "value": "Трошоци за продажба",
     "note": "Reads as \"selling expenses\". Suggested: \"Трошок на продадените стоки\"."
   },
-  "CustomAccess": {
-    "value": "Дополнителен пристап",
-    "note": "Custom theme / Custom title / Custom access → \"Дополнителна тема\" / \"Дополнителен наслов\" / \"Дополнителен пристап\": Reads as \"additional\", not \"custom\"; Image Custom Fields uses \"Прилагодени\"."
-  },
-  "CustomTheme": {
-    "value": "Дополнителна тема",
-    "note": "Custom theme / Custom title / Custom access → \"Дополнителна тема\" / \"Дополнителен наслов\" / \"Дополнителен пристап\": Reads as \"additional\", not \"custom\"; Image Custom Fields uses \"Прилагодени\"."
-  },
-  "CustomTitle": {
-    "value": "Дополнителен наслов",
-    "note": "Custom theme / Custom title / Custom access → \"Дополнителна тема\" / \"Дополнителен наслов\" / \"Дополнителен пристап\": Reads as \"additional\", not \"custom\"; Image Custom Fields uses \"Прилагодени\"."
-  },
   "CustomerStatement": {
     "value": "Извод на отворени ставки",
     "note": "Means \"statement of open items\", narrower than a customer statement."
@@ -51,22 +35,6 @@
     "value": "Заработка на работник",
     "note": "Reads as \"employee earnings\"; collides with Earnings → \"Заработка\"."
   },
-  "Every": {
-    "value": "На",
-    "note": "Every → \"На\": reads as \"on\"."
-  },
-  "FinishedInventoryItem": {
-    "value": "Завршен артикл од инвентарот",
-    "note": "Reads as \"ended article from the inventory\". Suggested: \"Готов производ\"."
-  },
-  "ForecastProfitAndLossStatement": {
-    "value": "Предвиди биланс на успех",
-    "note": "Imperative \"forecast the profit and loss\"."
-  },
-  "FreightIn": {
-    "value": "Завршни трошоци на набавка",
-    "note": "Reads as \"final purchase costs\". Suggested: \"Зависни трошоци\"."
-  },
   "GrossPay": {
     "value": "Бруто износ",
     "note": "Gross pay / Net pay → \"Бруто износ\" / \"Нето износ\": Reads as \"gross / net amount\", no \"pay\"."
@@ -74,14 +42,6 @@
   "InventoryKit": {
     "value": "Група на инвентар",
     "note": "Inventory kit → \"Група на инвентар\": reads as \"inventory group\"."
-  },
-  "InventoryOnHand": {
-    "value": "Инвентар во употреба",
-    "note": "Reads as \"inventory in use\". Suggested: \"Залихи\"."
-  },
-  "LatePaymentFees": {
-    "value": "Трошоци за задоцнето плаќање",
-    "note": "Reads as \"costs\", for an income account; the tab Late Payment Fees is \"Камати за задоцнето плаќање\"."
   },
   "MergeTags": {
     "value": "Спој ги лепенките",
@@ -95,45 +55,17 @@
     "value": "Нето износ",
     "note": "Gross pay / Net pay → \"Бруто износ\" / \"Нето износ\": Reads as \"gross / net amount\", no \"pay\"."
   },
-  "NewWithholdingTaxReceipt": {
-    "value": "Ново побарување за задржан данок",
-    "note": "Has the same fault. Both collide with Withholding tax receivable → \"Побарување на задржан данок\"."
-  },
-  "NextIssueDate": {
-    "value": "Нов датум на издавање",
-    "note": "Next issue date → \"Нов датум на издавање\": reads as \"new issue date\"."
-  },
   "NonInventoryItems": {
     "value": "Ставки за купување или продавање",
     "note": "Reads as \"items for buying or selling\"."
-  },
-  "Overpaid": {
-    "value": "Преплатување",
-    "note": "Overpaid → \"Преплатување\": A noun, \"overpaying\"."
   },
   "Placement": {
     "value": "Додади во",
     "note": "Placement → \"Додади во\": reads as \"add to\", misspelled."
   },
-  "ReorderPoint": {
-    "value": "Точка на подредување",
-    "note": "Reorder point → \"Точка на подредување\": reads as \"sorting point\"."
-  },
-  "RoundingExpense": {
-    "value": "Заокружување на трошоци",
-    "note": "Rounding expense → \"Заокружување на трошоци\": reads as \"rounding of expenses\"."
-  },
   "ShowItemImages": {
     "value": "Покажи поединечни слики",
     "note": "Show item images → \"Покажи поединечни слики\": reads as \"show individual images\"."
-  },
-  "TotalRate": {
-    "value": "Целосно (100%)",
-    "note": "Pass-through (100%) → \"Целосно (100%)\": reads as \"fully\"."
-  },
-  "Undo": {
-    "value": "Врати",
-    "note": "The same verb as in Restore Business → \"Врати бизнис\"."
   },
   "UntilFurtherNotice": {
     "value": "До следното известување",
@@ -142,13 +74,5 @@
   "Vacuum": {
     "value": "Вакуум",
     "note": "Vacuum → \"Вакуум\": the physical vacuum."
-  },
-  "ValidFor": {
-    "value": "Важечко до",
-    "note": "Reads as \"valid until\", but the field takes a number of days."
-  },
-  "WithholdingTaxReceipts": {
-    "value": "Побарувања за заржан данок",
-    "note": "Reads as \"receivables\", not receipts, and a typo (\"задржан\")."
   }
 }

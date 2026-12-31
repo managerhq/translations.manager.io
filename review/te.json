@@ -11,153 +11,37 @@
     "value": "పాత బకాయిలు",
     "note": "Aged Receivables → \"పాత బకాయిలు\": reads as \"old dues\"."
   },
-  "Amortization": {
-    "value": "రుణ విమోచన",
-    "note": "Amortization → \"రుణ విమోచన\": reads as \"loan redemption\"."
-  },
   "Are_you_sure": {
     "value": "ఈ మార్పు చేయాల?",
     "note": "Are you sure? → \"ఈ మార్పు చేయాల?\": reads as \"make this change?\"."
-  },
-  "BookValue": {
-    "value": "పుస్తకం విలువ",
-    "note": "Book value → \"పుస్తకం విలువ\": A physical book."
   },
   "By": {
     "value": "వలన",
     "note": "By → \"వలన\": reads as \"because of\"."
   },
-  "CashTransactionForCashFlowStatementPurposes": {
-    "value": "నగదు ప్రవాహం సూచనలు మార్గము కోసం నగదు మార్పు",
-    "note": "Cash transaction for cash flow statement purposes → \"నగదు ప్రవాహం సూచనలు మార్గము కోసం నగదు మార్పు\": garbled."
-  },
-  "Contributions": {
-    "value": "రాజకీయాలు",
-    "note": "Contributions → \"రాజకీయాలు\": means \"politics\"."
-  },
-  "ControlAccountForFixedAssetsAccumulatedDepreciation": {
-    "value": "నియంత్రణ ఖాతా - సంచిత అవమూలన",
-    "note": "Depreciation is \"తరుగుదల\", as a few labels already say; this label uses another word that does not look like an accounting term."
-  },
-  "CustomDepreciationExpenseAccount": {
-    "value": "అనుకూలీకరించిన అవమూల్యన ఖర్చు ఖాతా",
-    "note": "Depreciation is \"తరుగుదల\", as a few labels already say; this label uses another word that does not look like an accounting term."
-  },
-  "DaysOverdue": {
-    "value": "అతిగా ఉన్న రోజులు",
-    "note": "Days overdue → \"అతిగా ఉన్న రోజులు\": reads as \"excess days\"."
-  },
-  "Debit": {
-    "value": "ఖర్చు ( or ) బాకీ",
-    "note": "Two alternatives with a literal \"( or )\" in the label; \"ఖర్చు\" means expense and \"బాకీ\" a debt. Unusable as a column heading. Suggested: \"డెబిట్\"."
-  },
   "Delivered": {
     "value": "పంపబడింది",
     "note": "Delivered → \"పంపబడింది\": reads as \"sent\"."
-  },
-  "Depreciation": {
-    "value": "అరుగుదల",
-    "note": "Depreciation is \"తరుగుదల\", as a few labels already say; this label uses another word that does not look like an accounting term."
-  },
-  "DepreciationCalculationWorksheet": {
-    "value": "అవణి లెక్కింపు పనితీరు",
-    "note": "Depreciation is \"తరుగుదల\", as a few labels already say; this label uses another word that does not look like an accounting term."
-  },
-  "DepreciationEntries": {
-    "value": "విలువాతన ఎంట్రీలు",
-    "note": "Depreciation is \"తరుగుదల\", as a few labels already say; this label uses another word that does not look like an accounting term."
-  },
-  "DepreciationEntry": {
-    "value": "అవణి ఎంట్రీ",
-    "note": "Depreciation is \"తరుగుదల\", as a few labels already say; this label uses another word that does not look like an accounting term."
-  },
-  "DepreciationRate": {
-    "value": "అపమౌల్యత రేటు",
-    "note": "Depreciation is \"తరుగుదల\", as a few labels already say; this label uses another word that does not look like an accounting term."
-  },
-  "DivisionExceptionReport": {
-    "value": "విభాగ అపవాద నివేదిక",
-    "note": "Division Exception Report → \"విభాగ అపవాద నివేదిక\": \"అపవాద\" is slander."
-  },
-  "Equity": {
-    "value": "సమాన భాగం",
-    "note": "Equity → \"సమాన భాగం\": reads as \"equal part\"."
   },
   "ExpenseClaims": {
     "value": "ఖర్చు రాబట్టుకోను",
     "note": "Expense Claims → \"ఖర్చు రాబట్టుకోను\": A verb fragment."
   },
-  "FixedAssetDepreciation": {
-    "value": "స్థిర ఆస్తి అరుగుదల",
-    "note": "Depreciation is \"తరుగుదల\", as a few labels already say; this label uses another word that does not look like an accounting term."
-  },
-  "Fixed_assets_at_cost": {
-    "value": "స్థిర ఆస్తులు, ఖరీదైలా",
-    "note": "The part for \"at cost\" looks garbled."
-  },
   "Folders": {
     "value": "అరలు",
     "note": "Folders → \"అరలు\": reads as \"shelves\"."
-  },
-  "Forecast": {
-    "value": "ఫలితాంశం",
-    "note": "Forecast → \"ఫలితాంశం\": reads as \"result\". Suggested: \"అంచనా\"."
-  },
-  "Forecasts": {
-    "value": "అనుమానాలు",
-    "note": "Forecasts → \"అనుమానాలు\": reads as \"suspicions\"."
-  },
-  "FormDefaults": {
-    "value": "వేదిక / ఫోరమ్ డిఫాల్ట్లు",
-    "note": "Form Defaults → \"వేదిక / ఫోరమ్ డిఫాల్ట్లు\": Form read as \"forum\"."
-  },
-  "GroupsToCollapse": {
-    "value": "కుడిచి పోవాల్సిన సమూహాలు",
-    "note": "Groups to collapse → \"కుడిచి పోవాల్సిన సమూహాలు\": meaningless words."
   },
   "HasWhere": {
     "value": "ఎక్కడ",
     "note": "Where → \"ఎక్కడ\": the question word."
   },
-  "If_paid_within": {
-    "value": "చెల్లించిన సమయంలో చెల్లించినా",
-    "note": "If paid within → \"చెల్లించిన సమయంలో చెల్లించినా\": garbled."
-  },
   "Impersonate": {
     "value": "అభినయించు",
     "note": "Impersonate → \"అభినయించు\": reads as \"act on stage\"."
   },
-  "ImportBusiness": {
-    "value": "దిగుమతి వ్యాపారం",
-    "note": "Import Business → \"దిగుమతి వ్యాపారం\": reads as \"import trade\"."
-  },
-  "Intangible_asset": {
-    "value": "తెలియని ఆస్తి",
-    "note": "Intangible asset → \"తెలియని ఆస్తి\": reads as \"unknown asset\"."
-  },
-  "Intangible_assets_at_cost": {
-    "value": "అప్రాప్య ఆస్తులు, ఖర్చులో",
-    "note": "Intangible assets, at cost → \"అప్రాప్య ఆస్తులు, ఖర్చులో\": reads as \"unobtainable assets\"."
-  },
-  "InventoryCostCorrection": {
-    "value": "జాబితా వ్యయం సవరణ",
-    "note": "Inventory Cost Correction → \"జాబితా వ్యయం సవరణ\": reads as \"list\"."
-  },
   "InventoryWriteOffs": {
     "value": "ఇన్వెంటరీ తొలగించు",
     "note": "Inventory Write-offs → \"ఇన్వెంటరీ తొలగించు\": reads as \"delete inventory\"."
-  },
-  "Layout": {
-    "value": "సరిహద్దు",
-    "note": "Layout → \"సరిహద్దు\": reads as \"border\"."
-  },
-  "NegativeInventoryClearing": {
-    "value": "ప్రతికూల సమాచారాన్ని తొలగించడం",
-    "note": "Negative inventory clearing → \"ప్రతికూల సమాచారాన్ని తొలగించడం\": reads as \"removing negative information\"."
-  },
-  "Never": {
-    "value": "ఎప్పటికీ",
-    "note": "Never → \"ఎప్పటికీ\": reads as \"forever\"."
   },
   "NewCreditNote": {
     "value": "సరుకు వాపసు కొత్త పట్టిక",
@@ -167,105 +51,21 @@
     "value": "క్రొత్త బాకీ గమనిక",
     "note": "Suggested: \"క్రెడిట్ నోట్\" / \"డెబిట్ నోట్\"."
   },
-  "NewDepreciationEntry": {
-    "value": "కొత్త అరుగుదల పద్దు",
-    "note": "Depreciation is \"తరుగుదల\", as a few labels already say; this label uses another word that does not look like an accounting term."
-  },
-  "NewWithholdingTaxReceipt": {
-    "value": "కొత్త విత్తీయ పన్ను రసీదు",
-    "note": "New Withholding Tax Receipt → \"కొత్త విత్తీయ పన్ను రసీదు\": reads as \"financial tax receipt\"."
-  },
   "NonInventoryItems": {
     "value": "జాబితా లో లేని వస్తువులు",
     "note": "Reads as \"items not in the list\"."
-  },
-  "ObsoleteFeatures": {
-    "value": "కాలేఖన అంశాలు",
-    "note": "Obsolete Features → \"కాలేఖన అంశాలు\": meaningless words."
-  },
-  "OrderNumber": {
-    "value": "పట్టిక సంఖ్య",
-    "note": "Order number → \"పట్టిక సంఖ్య\": reads as \"table number\"."
-  },
-  "PartialPayment": {
-    "value": "భాగస్వామ్య చెల్లింపు",
-    "note": "Partial payment → \"భాగస్వామ్య చెల్లింపు\": reads as \"partnership payment\"."
-  },
-  "Payslips": {
-    "value": "స్లిప్స్ చెల్లించడానికి",
-    "note": "Payslips → \"స్లిప్స్ చెల్లించడానికి\": reads as \"slips to pay\"."
-  },
-  "PurchaseOrders": {
-    "value": "కొనుగోలు పట్టిక",
-    "note": "Purchase Orders → \"కొనుగోలు పట్టిక\": reads as \"purchase table\"."
   },
   "PurchaseQuotes": {
     "value": "కొనుగోలు ధరలు",
     "note": "\"purchase prices\" but Purchase Quote → \"కొనుగోలు ధరాఖస్తు\"."
   },
-  "Rate": {
-    "value": "ధర",
-    "note": "Reads as \"price\"; the same word for cost in Inventory - cost → \"ఇన్వెంటరీ - ధర\" and Average cost → \"సగటు ధర\"."
-  },
-  "RecalculatedDepreciation": {
-    "value": "మళ్ళీ లెక్కించిన అవమృతి",
-    "note": "Depreciation is \"తరుగుదల\", as a few labels already say; this label uses another word that does not look like an accounting term."
-  },
   "Reconciled": {
     "value": "పరిశీలించుట",
     "note": "Reconciled → \"పరిశీలించుట\": reads as \"to examine\"."
   },
-  "Reference": {
-    "value": "సంబందించిన",
-    "note": "Reference → \"సంబందించిన\": reads as \"related\", and misspelt."
-  },
-  "ReorderPoint": {
-    "value": "పునఃక్రమాంకన పాయింట్",
-    "note": "Reorder point → \"పునఃక్రమాంకన పాయింట్\": reads as \"recalibration point\"."
-  },
-  "Reports": {
-    "value": "సమచార జాబితా",
-    "note": "Reads as \"information list\", and misspelt (\"సమాచార\")."
-  },
-  "RestrictedUser": {
-    "value": "నిషేధింపబడిన సభ్యుడు / వినియోగదారు",
-    "note": "Restricted user → \"నిషేధింపబడిన సభ్యుడు / వినియోగదారు\": reads as \"banned member / customer\"."
-  },
-  "Rounding": {
-    "value": "చుట్టుముట్టే",
-    "note": "Rounding → \"చుట్టుముట్టే\": reads as \"surrounding\"."
-  },
-  "RoundingExpense": {
-    "value": "వ్యయం",
-    "note": "Rounding expense → \"వ్యయం\": just \"expense\"."
-  },
-  "SettlementAmount": {
-    "value": "సాధారణ మొత్తము",
-    "note": "Settlement amount → \"సాధారణ మొత్తము\": reads as \"ordinary amount\"."
-  },
-  "StatementBalance": {
-    "value": "ఖాతా నిలువల నివేదిక",
-    "note": "Statement balance → \"ఖాతా నిలువల నివేదిక\": reads as \"report of account balances\"."
-  },
   "Themes": {
     "value": "నమూనాలు",
     "note": "Themes → \"నమూనాలు\": reads as \"samples\"."
-  },
-  "UnitName": {
-    "value": "ఉపయోగాదరుని పేరు",
-    "note": "Unit Name → \"ఉపయోగాదరుని పేరు\": reads as \"user's name\" (misspelt)."
-  },
-  "Until": {
-    "value": "ఇప్పటి వరకు",
-    "note": "Until → \"ఇప్పటి వరకు\": reads as \"until now\"."
-  },
-  "WithholdingTaxPayable": {
-    "value": "చెల్లించాల్సిన విత్తనివారణ పన్ను",
-    "note": "Withholding tax payable → \"చెల్లించాల్సిన విత్తనివారణ పన్ను\": invented word."
-  },
-  "WithholdingTaxReceivable": {
-    "value": "పన్ను రూపేణా ఉపసంహరించుకుంటారు",
-    "note": "A sentence (\"they withdraw it as tax\")."
   },
   "WrittenOff": {
     "value": "తొలగించిన",

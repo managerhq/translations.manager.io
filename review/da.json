@@ -1,83 +1,11 @@
 {
-  "AgedPayables": {
-    "value": "Forfaldne betalinger",
-    "note": "Aged Receivables / Aged Payables → \"Forfaldne tilgodehavender\" / \"Forfaldne betalinger\": Overdue, not aged. Suggested: \"Aldersfordelte ...\"."
-  },
-  "AgedReceivables": {
-    "value": "Forfaldne tilgodehavender",
-    "note": "Aged Receivables / Aged Payables → \"Forfaldne tilgodehavender\" / \"Forfaldne betalinger\": Overdue, not aged. Suggested: \"Aldersfordelte ...\"."
-  },
-  "Amortization": {
-    "value": "Forrentning",
-    "note": "\"forrentning\" is interest yield. Suggested: \"Afskrivning\" or \"Amortisering\"."
-  },
-  "AverageCost": {
-    "value": "Gennemsnitlig udgift",
-    "note": "Average cost → \"Gennemsnitlig udgift\": usual: \"kostpris\"."
-  },
-  "BalanceDue": {
-    "value": "Forfalden saldo",
-    "note": "Balance due → \"Forfalden saldo\": reads as \"overdue balance\". Suggested: \"Restbeløb\"."
-  },
-  "BillOfMaterials": {
-    "value": "Vare plukliste",
-    "note": "A picking list. Suggested: \"Stykliste\"."
-  },
-  "BookValue": {
-    "value": "Indre værdi",
-    "note": "Intrinsic value. Suggested: \"Bogført værdi\"."
-  },
-  "By": {
-    "value": "Af",
-    "note": "By → \"Af\": Suggested: \"Senest\"."
-  },
-  "CheckboxCustomFields": {
-    "value": "Boks til brugerdefinerede felter",
-    "note": "Checkbox Custom Fields → \"Boks til brugerdefinerede felter\": reads as \"box for custom fields\"."
-  },
-  "ClosingBalance": {
-    "value": "Resultat",
-    "note": "Closing balance → \"Resultat\": means profit. Suggested: \"Ultimosaldo\"."
-  },
-  "ClosingBalanceAsPerBalanceSheet": {
-    "value": "Slutbeholdning per afstemnings balance",
-    "note": "Next to Adjusted closing balance as per bank statement → \"Justeret ultimosaldo per kontoudtog\"."
-  },
-  "ClosingBalanceAsPerBank": {
-    "value": "Slutbeholdning per bankkonto",
-    "note": "Closing balance as per bank statement → \"Slutbeholdning per bankkonto\": reads as \"per bank account\"."
-  },
   "CostOfSales": {
     "value": "Salgsomkostninger",
     "note": "Cost of sales → \"Salgsomkostninger\": selling expenses. Suggested: \"Vareforbrug\"."
   },
-  "DateAndNumberFormat": {
-    "value": "Dato- og tidsformat",
-    "note": "Date & Number Format → \"Dato- og tidsformat\": says \"time format\"."
-  },
-  "DebitNote": {
-    "value": "Bogføring - notat",
-    "note": "Debit Note / Debit Notes → \"Bogføring - notat\" / \"Bogføring - notater\": Reads as \"bookkeeping - note\". New Debit Note is already \"Ny debetnota\". Suggested: \"Debetnota(er)\"."
-  },
-  "DebitNotes": {
-    "value": "Bogføring - notater",
-    "note": "Debit Note / Debit Notes → \"Bogføring - notat\" / \"Bogføring - notater\": Reads as \"bookkeeping - note\". New Debit Note is already \"Ny debetnota\". Suggested: \"Debetnota(er)\"."
-  },
-  "DeliveryNote": {
-    "value": "Leveringsbemærkning",
-    "note": "Delivery Note / Delivery Notes → \"Leveringsbemærkning\" / \"Leveringsbemærkninger\": Reads as \"delivery remark\". Manager itself has Also acts as delivery note → \"Dækker også som følgeseddel\". Suggested: \"Følgeseddel\"."
-  },
-  "DeliveryNotes": {
-    "value": "Leveringsbemærkninger",
-    "note": "Delivery Note / Delivery Notes → \"Leveringsbemærkning\" / \"Leveringsbemærkninger\": Reads as \"delivery remark\". Manager itself has Also acts as delivery note → \"Dækker også som følgeseddel\". Suggested: \"Følgeseddel\"."
-  },
   "Deposit": {
     "value": "Depositum",
     "note": "Deposit → \"Depositum\": A security deposit only."
-  },
-  "DisplayOnView": {
-    "value": "Hvis tilpassede felter på udskrevne dokumenter",
-    "note": "Reads as \"Hvis\" (\"if\") is a typo for \"Vis\"."
   },
   "FinancialStatements": {
     "value": "Årsregnskab",
@@ -87,29 +15,9 @@
     "value": "Find og genskriv kode",
     "note": "Reads as \"rewrite code\". Suggested: \"Find og omkontér\"."
   },
-  "FinishedInventoryItem": {
-    "value": "Afsluttet enhed",
-    "note": "Finished item → \"Afsluttet enhed\": reads as \"completed unit\". Suggested: \"Færdigvare\"."
-  },
-  "Fixed_assets_at_cost": {
-    "value": "Fast ejendom, anskaffelsessum",
-    "note": "\"fast ejendom\" is real estate. Suggested: \"Anlægsaktiver, anskaffelsessum\"."
-  },
   "FreightIn": {
     "value": "Betalt fragt",
     "note": "Freight-in → \"Betalt fragt\": reads as \"freight paid\"."
-  },
-  "GeneralLedgerSummary": {
-    "value": "Regnskab",
-    "note": "General Ledger Summary → \"Regnskab\": reads as \"accounts\"."
-  },
-  "GeneralLedgerTransactions": {
-    "value": "Transaktioner i kassekladden",
-    "note": "Reads as \"in the cash journal\", while General Ledger → \"Hovedbog\"."
-  },
-  "IntangibleAssetsAmortization": {
-    "value": "Immaterielle aktiver - forrentning",
-    "note": "\"forrentning\" is interest yield. Suggested: \"Afskrivning\" or \"Amortisering\"."
   },
   "Label": {
     "value": "Felt navn",
@@ -119,10 +27,6 @@
     "value": "Passiver",
     "note": "In Danish this includes equity. Suggested: \"Forpligtelser\"."
   },
-  "LiabilityAccount": {
-    "value": "Ansvars konto",
-    "note": "Liability account → \"Ansvars konto\": reads as \"responsibility account\". Suggested: \"Gældskonto\"."
-  },
   "NegativeInventoryClearing": {
     "value": "Negativ lagerrydning",
     "note": "Negative inventory clearing → \"Negativ lagerrydning\": reads as \"stock clearance\"."
@@ -130,34 +34,6 @@
   "NewReceipt": {
     "value": "Ny kvittering",
     "note": "Receipt / Receipts / New Receipt → \"Kvittering\" / \"Kvitteringer\" / \"Ny kvittering\": A paper slip, not money received. Suggested: \"Indbetaling(er)\"."
-  },
-  "NextIssueDate": {
-    "value": "Næste opgave dato",
-    "note": "Next issue date → \"Næste opgave dato\": reads as \"next task date\"."
-  },
-  "NotReconciled": {
-    "value": "Ikke bekræftet",
-    "note": "Reads as \"not confirmed\" (Reconciled → \"Afstemt\")."
-  },
-  "PayslipItems": {
-    "value": "Lønseddel - varer",
-    "note": "\"varer\" is goods. Suggested: \"Lønarter\"."
-  },
-  "PayslipTotalsPerItemAndEmployee": {
-    "value": "Lønseddel i alt per vare og medarbejder",
-    "note": "\"varer\" is goods. Suggested: \"Lønarter\"."
-  },
-  "ProductionOrder": {
-    "value": "Produktions rækkefølge",
-    "note": "Production Order → \"Produktions rækkefølge\": reads as \"production sequence\". Suggested: \"Produktionsordre\"."
-  },
-  "Quotes": {
-    "value": "Citater",
-    "note": "Quotes → \"Citater\": quotations from a text."
-  },
-  "RealizedInvestmentGainsLosses": {
-    "value": "Kapitalgevinster på investeringer",
-    "note": "Realized investment gains (losses) → \"Kapitalgevinster på investeringer\": drops \"realized\" and \"(losses)\"."
   },
   "Receipt": {
     "value": "Kvittering",
@@ -167,30 +43,6 @@
     "value": "Kvitteringer",
     "note": "Receipt / Receipts / New Receipt → \"Kvittering\" / \"Kvitteringer\" / \"Ny kvittering\": A paper slip, not money received. Suggested: \"Indbetaling(er)\"."
   },
-  "ReceiptsAndPaymentsSummary": {
-    "value": "Ny kvittering - ny betaling",
-    "note": "Means \"new receipt - new payment\"."
-  },
-  "ReceivedIn": {
-    "value": "Modtaget beløb",
-    "note": "Reads as \"amount received\". Suggested: \"Modtaget på\"."
-  },
-  "Role": {
-    "value": "Rettigheder",
-    "note": "Role → \"Rettigheder\": reads as \"permissions\"."
-  },
-  "SalesOrders": {
-    "value": "Ordrebeholdninger",
-    "note": "Reads as \"order backlogs\" (Sales Order → \"Ordre\"). Suggested: \"Salgsordrer\"."
-  },
-  "ShowItemImages": {
-    "value": "Vis billede af genstande",
-    "note": "Show item images → \"Vis billede af genstande\": reads as \"objects\"; Item → \"Vare\"."
-  },
-  "Summary": {
-    "value": "Sum",
-    "note": "Summary → \"Sum\": means \"total\". Suggested: \"Oversigt\"."
-  },
   "Suspense": {
     "value": "Til kontrolkonto",
     "note": "Reads \"to control account\", not a name, and collides with Control account. Suggested: \"Afklaringskonto\"."
@@ -199,16 +51,8 @@
     "value": "Gennemgang (100%)",
     "note": "Pass-through (100%) → \"Gennemgang (100%)\": reads as \"review\"."
   },
-  "TrialBalance": {
-    "value": "Test balance",
-    "note": "Word for word. Suggested: \"Saldobalance\" or \"Råbalance\"."
-  },
   "Vacuum": {
     "value": "Vakuum",
     "note": "Vacuum → \"Vakuum\": Suggested: \"Komprimér\"."
-  },
-  "ValidFor": {
-    "value": "Gælder til",
-    "note": "Reads as \"valid until\", but the field is a number of days."
   }
 }

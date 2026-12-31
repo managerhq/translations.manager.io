@@ -1,23 +1,7 @@
 {
-  "AccumulatedDepreciation": {
-    "value": "Zhvlerësimi i Akumuluar",
-    "note": "\"zhvlerësim\" is impairment; depreciation is \"amortizim\"."
-  },
-  "AcquisitionCost": {
-    "value": "Kostoja e blerjes ose Vlera historike",
-    "note": "Two alternatives in one label."
-  },
-  "AlsoActsAsGoodsReceipt": {
-    "value": "Vepron edhe si pranim mallrash",
-    "note": "While Goods Receipt → \"Fletëhyrje\"."
-  },
   "BankReconciliation": {
     "value": "Barazimi bankar",
     "note": "Bank Reconciliation → \"Barazimi bankar\": usual: \"rakordim bankar\"."
-  },
-  "BatchCreate": {
-    "value": "Krijo grupim",
-    "note": "Batch Create → \"Krijo grupim\": reads as \"create a grouping\"."
   },
   "BillOfMaterials": {
     "value": "Recepturat/Normativi",
@@ -35,149 +19,25 @@
     "value": "Marrë në shqyrtim",
     "note": "Reads as \"taken under review\". Suggested: \"Shuma e arkëtuar\"."
   },
-  "Contributions": {
-    "value": "Kontribuesit",
-    "note": "Contributions → \"Kontribuesit\": reads as \"contributors\". Suggested: \"Kontributet\"."
-  },
   "Customize": {
     "value": "Modifiko",
     "note": "Reads as \"modify\", hard to tell from Edit → \"Ndrysho\"."
-  },
-  "DateCustomFields": {
-    "value": "Data e Fushave të Personalizuara",
-    "note": "Reads as \"date of the custom fields\"."
-  },
-  "Deduction": {
-    "value": "Zbritjet(Ndalesat)",
-    "note": "Two alternatives in one label."
-  },
-  "DepreciationEntries": {
-    "value": "Regjistrimet e zhvlerësimit",
-    "note": "\"zhvlerësim\" is impairment; depreciation is \"amortizim\"."
-  },
-  "Disposals": {
-    "value": "Rregullimet",
-    "note": "\"rregullim\" is an adjustment or repair, not a disposal."
-  },
-  "Disposed": {
-    "value": "I favorshëm",
-    "note": "Means \"favourable\". Suggested: \"I nxjerrë jashtë përdorimit\"."
-  },
-  "DisposedFixedAsset": {
-    "value": "Asetet Fikse të rregulluara",
-    "note": "\"rregullim\" is an adjustment or repair, not a disposal."
-  },
-  "EmailTemplates": {
-    "value": "Shembujt e Email-ës",
-    "note": "Email Templates → \"Shembujt e Email-ës\": reads as \"examples\"."
-  },
-  "ExpenseClaim": {
-    "value": "Buxheti i shpenzimeve",
-    "note": "Expense Claim → \"Buxheti i shpenzimeve\": reads as \"expense budget\"."
-  },
-  "FixedAssetDisposal": {
-    "value": "Rregullimi i Aseteve Fikse",
-    "note": "\"rregullim\" is an adjustment or repair, not a disposal."
-  },
-  "FixedAssetsLossOnDisposal": {
-    "value": "Asetet Fikse - humbja në rregullime",
-    "note": "\"rregullim\" is an adjustment or repair, not a disposal."
-  },
-  "FixedTotal": {
-    "value": "Totali i Barazuar",
-    "note": "Fixed total → \"Totali i Barazuar\": reads as \"balanced total\"."
-  },
-  "Folder": {
-    "value": "Folder ose Dosje",
-    "note": "Two alternatives in one label."
-  },
-  "FormDefaults": {
-    "value": "Pamjet e parazgjedhura të Formave",
-    "note": "Form Defaults → \"Pamjet e parazgjedhura të Formave\": reads as \"default views of forms\"."
   },
   "GroupsToCollapse": {
     "value": "Ndarje e grupeve",
     "note": "Groups to collapse → \"Ndarje e grupeve\": reads as \"splitting of groups\"."
   },
-  "Impersonate": {
-    "value": "Personifikoj",
-    "note": "Impersonate → \"Personifikoj\": first person, \"I personify\"."
-  },
-  "Label": {
-    "value": "Etiketimi (klasifikimi)",
-    "note": "Two alternatives in one label."
-  },
-  "LockAccountingPeriods": {
-    "value": "Mbyll periudhen e llogartjes/pasqyrimit",
-    "note": "Two alternatives in one label."
-  },
-  "LockDate": {
-    "value": "Data e Mbylljes",
-    "note": "The same word as year-end closing."
-  },
   "MessageBody": {
     "value": "Porosia",
     "note": "Message body → \"Porosia\": reads as \"order\"."
-  },
-  "MultipleRates": {
-    "value": "Norma të ndryshme",
-    "note": "Multiple rates → \"Norma të ndryshme\": reads as \"different\", not \"multiple\"."
   },
   "NegativeInventoryClearing": {
     "value": "Pastrim negativ i inventarit",
     "note": "Negative inventory clearing → \"Pastrim negativ i inventarit\": reads as \"negative cleaning\"."
   },
-  "NewCustomField": {
-    "value": "Shto fushë të re",
-    "note": "New Custom Field → \"Shto fushë të re\": drops \"custom\"."
-  },
-  "NewPurchaseQuote": {
-    "value": "Kuotim i ri në blerje",
-    "note": "New Purchase Quote → \"Kuotim i ri në blerje\": another word."
-  },
-  "PayslipTotalsPerItemAndEmployee": {
-    "value": "Listëpagese për njësitë dhe punonjësit",
-    "note": "\"njësitë\" are units, and \"Totals\" is dropped."
-  },
-  "Position": {
-    "value": "Pozicioni në ekran",
-    "note": "Position → \"Pozicioni në ekran\": reads as \"position on screen\"."
-  },
-  "PurchaseQuote": {
-    "value": "Çmim blerje",
-    "note": "Purchase Quote / Purchase Quotes → \"Çmim blerje\" / \"Çmimet e blerjes\": Reads as \"purchase price(s)\"."
-  },
-  "PurchaseQuotes": {
-    "value": "Çmimet e blerjes",
-    "note": "Purchase Quote / Purchase Quotes → \"Çmim blerje\" / \"Çmimet e blerjes\": Reads as \"purchase price(s)\"."
-  },
-  "RealizedInvestmentGainsLosses": {
-    "value": "Fitimet (Humbjet) kapitale në investime",
-    "note": "Realized investment gains (losses) → \"Fitimet (Humbjet) kapitale në investime\": drops \"realized\"."
-  },
-  "RemoveBusiness": {
-    "value": "Fshij Biznesin",
-    "note": "Remove Business → \"Fshij Biznesin\": reads as \"delete\"."
-  },
-  "StatementBalance": {
-    "value": "Pasqyra e Bilancit",
-    "note": "Reads as \"statement of the balance sheet\". Suggested: \"Gjendja sipas pasqyrës\"."
-  },
-  "Tabs": {
-    "value": "Dritaret",
-    "note": "Tabs → \"Dritaret\": reads as \"windows\". Suggested: \"Skedat\"."
-  },
   "TotalRate": {
     "value": "Kalo ne (100%)",
     "note": "Pass-through (100%) → \"Kalo ne (100%)\": meaningless."
-  },
-  "Vacuum": {
-    "value": "Vakum",
-    "note": "Vacuum → \"Vakum\": first person, \"I personify\"."
-  },
-  "WeightedAverageCost": {
-    "value": "Kosto mesatare e përllogaritur",
-    "note": "Weighted average cost → \"Kosto mesatare e përllogaritur\": reads as \"calculated\"."
   },
   "WriteOff": {
     "value": "Hiq",

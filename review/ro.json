@@ -1,12 +1,4 @@
 {
-  "Account": {
-    "value": "Cont Bancar",
-    "note": "Means \"bank account\", but the field is any ledger account. Suggested: \"Cont\"."
-  },
-  "AccrualBasis": {
-    "value": "Raport bazat pe provizioane",
-    "note": "Accrual basis → \"Raport bazat pe provizioane\": reads as \"report based on provisions\"."
-  },
   "AgedPayables": {
     "value": "Plăți furnizori restante",
     "note": "Aged Payables → \"Plăți furnizori restante\": reads as \"overdue supplier payments\"."
@@ -15,41 +7,13 @@
     "value": "Creanțe neîncasate",
     "note": "Aged Receivables → \"Creanțe neîncasate\": reads as \"uncollected receivables\"."
   },
-  "AlsoActsAsGoodsReceipt": {
-    "value": "Acționează și ca o chitanță de marfă",
-    "note": "\"chitanță\" is a money receipt (Goods Receipt → \"Recipisă bunuri\")."
-  },
-  "AmountsIncludeTax": {
-    "value": "Sumele includ TVA",
-    "note": "Narrows tax to VAT, while Tax Code → \"Cod taxă\" and Amounts are tax exclusive → \"Suma este fără taxe\"."
-  },
   "Bank_charges": {
     "value": "Taxe bancare",
     "note": "Bank charges → \"Taxe bancare\": usual: \"Comisioane bancare\"."
   },
-  "BillableTime": {
-    "value": "Perioada de facturare",
-    "note": "Means \"billing period\", in three spellings."
-  },
-  "Billable_time": {
-    "value": "Perioada facturare",
-    "note": "Means \"billing period\", in three spellings."
-  },
-  "Billable_time_invoiced": {
-    "value": "Perioadă de facturare - facturat",
-    "note": "Means \"billing period\", in three spellings."
-  },
-  "BusinessDetails": {
-    "value": "Adresa firmei",
-    "note": "Business Details → \"Adresa firmei\": reads as \"company address\"."
-  },
   "By": {
     "value": "De",
     "note": "Meaningless here. Suggested: \"Până la\"."
-  },
-  "CashBasis": {
-    "value": "Raport bazat pe incasări și cheltuieli",
-    "note": "Cash basis → \"Raport bazat pe incasări și cheltuieli\": Încasări."
   },
   "Cleared": {
     "value": "Achitat",
@@ -62,10 +26,6 @@
   "Deductions": {
     "value": "Deduceri",
     "note": "Deductions → \"Deduceri\": payroll term: \"Rețineri\"."
-  },
-  "DepreciationCalculationWorksheet": {
-    "value": "Borderou de calcul al deprecierii",
-    "note": "Depreciation Calculation Worksheet → \"Borderou de calcul al deprecierii\": while Depreciation → \"Amortizare\"."
   },
   "DisposalDate": {
     "value": "Data vânzării",
@@ -83,33 +43,13 @@
     "value": "Cont bancar angajat",
     "note": "Employee clearing account → \"Cont bancar angajat\": reads as \"employee bank account\"."
   },
-  "ExactAmount": {
-    "value": "Cantitate exactă",
-    "note": "Exact amount → \"Cantitate exactă\": reads as \"exact quantity\"."
-  },
-  "ExpenseClaims": {
-    "value": "Creante cheltuieli",
-    "note": "Reads as \"receivables\", and missing a diacritic (creanțe)."
-  },
-  "FirstInFirstOut": {
-    "value": "Primul venit, primul servit",
-    "note": "The queueing phrase \"first come, first served\"."
-  },
   "FixedAssetsLossOnDisposal": {
     "value": "Mijloace fixe - pierdere din vânzare",
     "note": "Disposal is wider than sale."
   },
-  "FormDefaults": {
-    "value": "Formularul implicit",
-    "note": "Form Defaults → \"Formularul implicit\": reads as \"the default form\"."
-  },
   "FreightIn": {
     "value": "Cost livrare inclus",
     "note": "Freight-in → \"Cost livrare inclus\": reads as \"delivery cost included\"."
-  },
-  "GroupsToCollapse": {
-    "value": "Grupuri de prăbușit",
-    "note": "Groups to collapse → \"Grupuri de prăbușit\": reads as \"groups to crash down\"."
   },
   "Impersonate": {
     "value": "Impersona",
@@ -123,53 +63,9 @@
     "value": "Vânzări stocuri",
     "note": "Inventory Write-offs / Inventory Write-off → \"Vânzări stocuri\" / \"Vânzare stoc\": Reads as \"stock sales\"."
   },
-  "LockDate": {
-    "value": "Dată fixă",
-    "note": "Reads as \"fixed date\". Suggested: \"Dată de blocare\"."
-  },
-  "MultipleRates": {
-    "value": "Rate multiple",
-    "note": "Multiple rates → \"Rate multiple\": reads as \"multiple instalments\"."
-  },
-  "PaidFrom": {
-    "value": "Achitat de",
-    "note": "Means \"paid by\", clashing with Paid by → \"Plătit de\"."
-  },
-  "PendingDeposits": {
-    "value": "Depozite în așteptare",
-    "note": "\"depozit\" is a term deposit."
-  },
   "Rate": {
     "value": "Marja",
     "note": "Rate → \"Marja\": reads as \"margin\"."
-  },
-  "RealizedInvestmentGainsLosses": {
-    "value": "Câștiguri de capital din investiții",
-    "note": "Realized investment gains (losses) → \"Câștiguri de capital din investiții\": drops \"realized\" and \"(losses)\"."
-  },
-  "SalesInvoiceTotalsByCustomer": {
-    "value": "Totalul facturilor de vânzare de către client",
-    "note": "\"de către\" marks the agent, so it reads \"by the customer's doing\"."
-  },
-  "StatementBalance": {
-    "value": "Bilanțul contabil",
-    "note": "Means \"balance sheet\", the same phrase as Balance Sheet. Suggested: \"Soldul extrasului\"."
-  },
-  "Summary": {
-    "value": "Total",
-    "note": "Same as Total → \"Total\". Suggested: \"Sumar\"."
-  },
-  "TaxAudit": {
-    "value": "Taxa audit",
-    "note": "Tax Audit → \"Taxa audit\": reads as \"audit fee\"."
-  },
-  "TaxPayable": {
-    "value": "TVA de plată",
-    "note": "Narrows tax to VAT, while Tax Code → \"Cod taxă\" and Amounts are tax exclusive → \"Suma este fără taxe\"."
-  },
-  "TaxReconciliation": {
-    "value": "Compensare taxe",
-    "note": "Tax Reconciliation → \"Compensare taxe\": reads as \"offsetting of taxes\"."
   },
   "WriteOff": {
     "value": "Ștergere",

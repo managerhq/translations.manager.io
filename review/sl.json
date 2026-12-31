@@ -11,17 +11,9 @@
     "value": "Velja tudi kot dobavnica",
     "note": "In Slovenian practice \"dobavnica\" is the delivery note; a goods receipt is \"prevzemnica\"."
   },
-  "AvailableCredit": {
-    "value": "Dobroimetje",
-    "note": "A credit balance, not the remaining credit limit."
-  },
   "BalanceDue": {
     "value": "Zapadli saldo",
     "note": "Reads as \"overdue balance\", shown also for invoices not yet due. Suggested: \"Odprti znesek\", \"Za plačilo\"."
-  },
-  "BatchDelete": {
-    "value": "Zbriši vse",
-    "note": "Batch Delete → \"Zbriši vse\": reads as \"delete all\"."
   },
   "BillOfMaterials": {
     "value": "Uporabljeni artikli iz zaloge",
@@ -30,10 +22,6 @@
   "Billable_expenses_cost": {
     "value": "Stroški, nastali zaradi nezaračunanih plačljivih stroškov",
     "note": "Billable expenses - cost → \"Stroški, nastali zaradi nezaračunanih plačljivih stroškov\": says \"uninvoiced\", the opposite."
-  },
-  "Business": {
-    "value": "Podjem",
-    "note": "Archaic (Business Details → \"Podatki o podjetju\")."
   },
   "By": {
     "value": "Od",
@@ -54,10 +42,6 @@
   "ConsiderationReceived": {
     "value": "Skupna vrednost prodaje in prevrednotenja",
     "note": "Consideration received → \"Skupna vrednost prodaje in prevrednotenja\": adds \"revaluation\"."
-  },
-  "CorruptDatabase": {
-    "value": "Spremenjena podatkovna baza",
-    "note": "Corrupt Database → \"Spremenjena podatkovna baza\": reads as \"changed database\"."
   },
   "CostOfSales": {
     "value": "Stroški pri prodaji",
@@ -103,14 +87,6 @@
     "value": "Plačani izdatki",
     "note": "Expense Claim / Expense Claims → \"Plačan izdatek\" / \"Plačani izdatki\": Reads as \"paid expenditure\". Suggested: \"Zahtevek za povračilo stroškov\"."
   },
-  "Extensions": {
-    "value": "Datotečne končnice",
-    "note": "Means \"file name extensions\". Suggested: \"Razširitve\"."
-  },
-  "FormDefaults": {
-    "value": "Predloge obrazcev",
-    "note": "Reads as \"form templates\". Suggested: \"Privzete vrednosti obrazcev\"."
-  },
   "FreightIn": {
     "value": "Porazdeljeni stroški",
     "note": "Reads as \"allocated costs\", freight is not mentioned."
@@ -127,17 +103,9 @@
     "value": "Pooseblja",
     "note": "Third-person verb (\"personifies\"). Suggested: \"Prijavi se kot uporabnik\"."
   },
-  "InventoryLocation": {
-    "value": "Skladišče",
-    "note": "Inventory Location → \"Skladišče\": reads as \"warehouse\"."
-  },
   "Invoiced": {
     "value": "Račun izdan",
     "note": "Uninvoiced / Invoiced → \"Račun ni bil izdan\" / \"Račun izdan\": Reads as \"invoice issued\", but there the invoice is received."
-  },
-  "Item": {
-    "value": "Artikel",
-    "note": "Item → \"Artikel\": A product. Suggested: \"Postavka\"."
   },
   "Late_Payment_Fees": {
     "value": "Zamudne obresti",
@@ -151,14 +119,6 @@
     "value": "Izbirna nastavljiva polja",
     "note": "Multiple Value Custom Fields → \"Izbirna nastavljiva polja\": reads \"optional custom fields\"."
   },
-  "Name": {
-    "value": "Naziv",
-    "note": "Name → \"Naziv\": reads as \"Ime\"."
-  },
-  "Next": {
-    "value": "Naslednji",
-    "note": "Next → \"Naslednji\": reads as \"Naprej\"."
-  },
   "Overdue": {
     "value": "Neporavnan",
     "note": "Overdue → \"Neporavnan\": reads as \"unsettled\". Suggested: \"Zapadel\"."
@@ -171,17 +131,9 @@
     "value": "Ponovno naročilo",
     "note": "Reorder point → \"Ponovno naročilo\": reads as \"reorder\", not a level."
   },
-  "RequestForQuotation": {
-    "value": "Naročilo ponudbe",
-    "note": "Reads as \"order of a quote\". Suggested: \"Povpraševanje\"."
-  },
   "Retained_earnings": {
     "value": "Prehodni konto kapitala",
     "note": "Reads as \"equity clearing account\". Suggested: \"Zadržani dobiček\", \"Preneseni čisti poslovni izid\"."
-  },
-  "StatementOfChangesInEquity": {
-    "value": "Gibanje kapitala",
-    "note": "Statement of Changes in Equity → \"Gibanje kapitala\": reads as \"Izkaz gibanja kapitala\"."
   },
   "TaxAudit": {
     "value": "Davčni nadzor",
@@ -198,10 +150,6 @@
   "Unpaid": {
     "value": "Zapadle obveznosti",
     "note": "Paid / Unpaid → \"Ni zapadlih obveznosti\" / \"Zapadle obveznosti\": \"no overdue liabilities\" / \"overdue liabilities\"."
-  },
-  "View": {
-    "value": "Pogled",
-    "note": "View → \"Pogled\": noun."
   },
   "ZeroRate": {
     "value": "0-odstoten (0%)",

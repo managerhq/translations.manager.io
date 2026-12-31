@@ -1,12 +1,4 @@
 {
-  "AccrualBasis": {
-    "value": "Base acumulativa",
-    "note": "Accrual basis / Cash basis → \"Base acumulativa\" / \"Base d'efectiu\": Calques (usual: \"criteri de meritació\" / \"criteri de caixa\")."
-  },
-  "ActualBalance": {
-    "value": "Saldo actual",
-    "note": "Reads as \"current balance\". Suggested: \"Saldo real\"."
-  },
   "AgedPayables": {
     "value": "Comptes per pagar",
     "note": "Aged Receivables / Aged Payables → \"Comptes per cobrar\" / \"Comptes per pagar\": Identical to the accounts Accounts receivable / Accounts payable; \"aged\" is lost."
@@ -15,77 +7,17 @@
     "value": "Comptes per cobrar",
     "note": "Aged Receivables / Aged Payables → \"Comptes per cobrar\" / \"Comptes per pagar\": Identical to the accounts Accounts receivable / Accounts payable; \"aged\" is lost."
   },
-  "Amount": {
-    "value": "Quantitat",
-    "note": "Amount → \"Quantitat\": means quantity. Suggested: \"Import\"."
-  },
-  "BalanceDue": {
-    "value": "Saldo vençut",
-    "note": "Balance due → \"Saldo vençut\": reads as \"overdue balance\". Suggested: \"Saldo pendent\"."
-  },
-  "BatchDelete": {
-    "value": "Esborrar lots",
-    "note": "Batch Update / Batch Delete → \"Actualitzar lots\" / \"Esborrar lots\": Reads as \"update / delete batches\"."
-  },
-  "BatchUpdate": {
-    "value": "Actualitzar lots",
-    "note": "Batch Update / Batch Delete → \"Actualitzar lots\" / \"Esborrar lots\": Reads as \"update / delete batches\"."
-  },
-  "BillOfMaterials": {
-    "value": "Factura de materials",
-    "note": "\"factura\" is an invoice. Suggested: \"Llista de materials\"."
-  },
-  "Billable_time_invoiced": {
-    "value": "Factura de temps facturable",
-    "note": "Billable time - invoiced → \"Factura de temps facturable\": reads as \"invoice of billable time\"."
-  },
   "By": {
     "value": "Per",
     "note": "Wrong for the end of a date range (\"Fins a\") and for a due date."
-  },
-  "CashBasis": {
-    "value": "Base d'efectiu",
-    "note": "Accrual basis / Cash basis → \"Base acumulativa\" / \"Base d'efectiu\": Calques (usual: \"criteri de meritació\" / \"criteri de caixa\")."
   },
   "Cleared": {
     "value": "Declarat",
     "note": "Reads as \"declared\" (Cleared balance → \"Saldo liquidat\")."
   },
-  "DeliveryNotes": {
-    "value": "Notes sobre l'entrega",
-    "note": "Delivery Notes → \"Notes sobre l'entrega\": reads as \"remarks about the delivery\"."
-  },
-  "Drawings": {
-    "value": "Girs",
-    "note": "Drawings → \"Girs\": bank drafts. Suggested: \"Retirades\"."
-  },
-  "FixedAssetsLossOnDisposal": {
-    "value": "Pèrdua en diposit",
-    "note": "\"diposit\" is a deposit. Suggested: \"Pèrdua per baixa\"."
-  },
-  "FundsContributed": {
-    "value": "Capital pagat",
-    "note": "Funds contributed → \"Capital pagat\": reads as \"paid capital\"."
-  },
   "Impersonate": {
     "value": "Impersonar",
     "note": "Impersonate → \"Impersonar\": not Catalan."
-  },
-  "IntangibleAssetsLossOnDisposal": {
-    "value": "Pèrdua en diposit d'actius intangibles",
-    "note": "\"diposit\" is a deposit. Suggested: \"Pèrdua per baixa\"."
-  },
-  "InventoryWriteOffs": {
-    "value": "Liquidacions d'inventari",
-    "note": "\"liquidació\" is a settlement or clearance sale, and is used for two different things. Suggested: \"Baixes d'inventari\"."
-  },
-  "JournalEntries": {
-    "value": "Ingressos del diari",
-    "note": "Reads as \"journal income\". Suggested: \"Assentaments comptables\"."
-  },
-  "LockDate": {
-    "value": "Dia de tancament",
-    "note": "Reads as closing day. Suggested: \"Data de bloqueig\"."
   },
   "MultipleRates": {
     "value": "Multiples tarifes",
@@ -95,22 +27,6 @@
     "value": "Liquidació negativa d'inventari",
     "note": "\"liquidació\" is a settlement or clearance sale, and is used for two different things. Suggested: \"Baixes d'inventari\"."
   },
-  "Net_profit_loss": {
-    "value": "Utilitat neta (pèrdua)",
-    "note": "Net profit (loss) → \"Utilitat neta (pèrdua)\": calque."
-  },
-  "NewCustomerPortal": {
-    "value": "Portal del Nou Client",
-    "note": "Reads as \"portal of the new customer\"."
-  },
-  "NewGoodsReceipt": {
-    "value": "Rebut de Béns Nous",
-    "note": "New Goods Receipt → \"Rebut de Béns Nous\": reads as \"receipt of new goods\"."
-  },
-  "NewUserPermissions": {
-    "value": "Permisos d'usuari nou",
-    "note": "\"new\" attached to the wrong noun."
-  },
   "None": {
     "value": "Ningú",
     "note": "None → \"Ningú\": reads as \"nobody\". Suggested: \"Cap\"."
@@ -119,25 +35,9 @@
     "value": "Mode Obscur",
     "note": "Obscure Mode → \"Mode Obscur\": reads as dark mode."
   },
-  "PaidFrom": {
-    "value": "Pagament de",
-    "note": "Paid from → \"Pagament de\": reads \"payment of\"."
-  },
   "Rate": {
     "value": "Taxa",
     "note": "\"tarifes\" are price lists, and the accent is missing. Usual for tax: \"tipus\"."
-  },
-  "RealizedInvestmentGainsLosses": {
-    "value": "Beneficis sobre inversions",
-    "note": "Drops \"realized\" and the losses."
-  },
-  "ReverseCharged": {
-    "value": "Càrrega inversa",
-    "note": "Usual: \"inversió del subjecte passiu\"."
-  },
-  "ShareOfProfit": {
-    "value": "Distribució de dividents",
-    "note": "Share of profit → \"Distribució de dividents\": dividends, and misspelt."
   },
   "Suspense": {
     "value": "Sense classificar",
@@ -146,10 +46,6 @@
   "TotalRate": {
     "value": "Pas de traspàs (100%)",
     "note": "Pass-through (100%) → \"Pas de traspàs (100%)\": meaningless."
-  },
-  "Vacuum": {
-    "value": "Buit",
-    "note": "Vacuum → \"Buit\": means \"empty\"."
   },
   "WriteOff": {
     "value": "Liquidar",

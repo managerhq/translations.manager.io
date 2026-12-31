@@ -3,22 +3,6 @@
     "value": "Fizetendő számlák",
     "note": "Reads \"invoices payable\". Suggested: \"Szállítók\"."
   },
-  "Action": {
-    "value": "Cselekvés",
-    "note": "Action → \"Cselekvés\": suggested: \"Művelet\"."
-  },
-  "Add": {
-    "value": "Addítás",
-    "note": "Not a Hungarian word. Suggested: \"Hozzáadás\"."
-  },
-  "AgedPayables": {
-    "value": "Lejárt kötelezettségek",
-    "note": "Aged Receivables / Aged Payables → \"Lejárt követelések\" / \"Lejárt kötelezettségek\": Overdue, not aged. Suggested: \"Korosított ...\"."
-  },
-  "AgedReceivables": {
-    "value": "Lejárt követelések",
-    "note": "Aged Receivables / Aged Payables → \"Lejárt követelések\" / \"Lejárt kötelezettségek\": Overdue, not aged. Suggested: \"Korosított ...\"."
-  },
   "Alias": {
     "value": "Becenév",
     "note": "Alias → \"Becenév\": reads as \"nickname\"."
@@ -31,73 +15,21 @@
     "value": "Szerint",
     "note": "Net / By → \"Nettó\" / \"Szerint\": \"according to\": wrong sense. Suggested: \"N napon belül\" / \"Eddig:\"."
   },
-  "Cancelled": {
-    "value": "Törölve",
-    "note": "Too; suggested: \"Visszavonva\" or \"Érvénytelenítve\"."
-  },
   "Cleared": {
     "value": "Törölve",
     "note": "Means \"deleted\". Suggested: \"Rendezve\" (Cleared balance is already \"Rendezett egyenleg\")."
-  },
-  "ClosingBalance": {
-    "value": "Zárómérleg",
-    "note": "Reads as \"closing balance sheet\". Suggested: \"Záróegyenleg\"."
-  },
-  "ClosingBalanceAsPerBankStatement": {
-    "value": "{0} Bankszámla egyenleg a {1} napon",
-    "note": "The English is a question; this is not phrased as one."
-  },
-  "ComingDue": {
-    "value": "Esedékes",
-    "note": "Reads as \"due now\"; suggested: \"Hamarosan esedékes\"."
   },
   "DeliveryDate": {
     "value": "Szállítási határidő",
     "note": "Delivery date → \"Szállítási határidő\": reads as \"delivery deadline\"."
   },
-  "Depreciation": {
-    "value": "Ismertető/Leírás",
-    "note": "Depreciation → \"Ismertető/Leírás\": means \"description\". Suggested: \"Értékcsökkenés\"."
-  },
   "Disposed": {
     "value": "Selejtezett",
     "note": "Disposed → \"Selejtezett\": scrapping only; suggested: \"Kivezetett\"."
   },
-  "Electricity": {
-    "value": "Villamos közmű",
-    "note": "Electricity → \"Villamos közmű\": reads as \"Villamos energia\"."
-  },
-  "Email": {
-    "value": "E-mail küldése",
-    "note": "Reads as \"send email\", wrong as the label of the address field."
-  },
-  "FixedAssets": {
-    "value": "Befektetett eszközök",
-    "note": "All non-current assets; tangible fixed assets are \"Tárgyi eszközök\"."
-  },
-  "Fixed_assets_at_cost": {
-    "value": "Befektetett eszközök, beszerzési ár",
-    "note": "Fixed assets, at cost → \"Befektetett eszközök, beszerzési ár\": usual: \"bekerülési értéken\"."
-  },
   "FreightIn": {
     "value": "Szállítási költségek",
     "note": "Freight-in → \"Szállítási költségek\": loses \"inbound\"."
-  },
-  "FundsContributed": {
-    "value": "Bevett alapok",
-    "note": "Funds contributed → \"Bevett alapok\": suggested: \"Tőkebefizetések\"."
-  },
-  "GroupsToCollapse": {
-    "value": "Összeomlásra szánt csoportok",
-    "note": "Reads as \"groups meant to crash\". Suggested: \"Összecsukandó csoportok\"."
-  },
-  "HasOrderBy": {
-    "value": "Rendezés szerint…",
-    "note": "Query words translated out of context."
-  },
-  "HasWhere": {
-    "value": "Hol…",
-    "note": "Query words translated out of context."
   },
   "InventoryKit": {
     "value": "Leltárkészlet",
@@ -107,10 +39,6 @@
     "value": "Leltárkészletek",
     "note": "Inventory kit / Inventory Kits → \"Leltárkészlet\" / \"Leltárkészletek\": Reads as \"stock-take stock\". Suggested: \"Készletcsomag\"."
   },
-  "InvestmentGainsLosses": {
-    "value": "Beruházási nyereség (veszteség)",
-    "note": "\"beruházás\" is capital expenditure; should be \"Befektetési\"."
-  },
   "Label": {
     "value": "Mező elnevezése",
     "note": "Label → \"Mező elnevezése\": reads as \"field name\"; suggested: \"Címke\"."
@@ -118,10 +46,6 @@
   "Manual": {
     "value": "Kézikönyv",
     "note": "Manual → \"Kézikönyv\": A handbook. Suggested: \"Kézi\"."
-  },
-  "MultipleRates": {
-    "value": "Többféle árfolyam",
-    "note": "Reads as \"several exchange rates\". Suggested: \"Több adókulcs\"."
   },
   "NegativeInventoryClearing": {
     "value": "Negatív készletkiírás",
@@ -131,10 +55,6 @@
     "value": "Nettó",
     "note": "Net / By → \"Nettó\" / \"Szerint\": \"according to\": wrong sense. Suggested: \"N napon belül\" / \"Eddig:\"."
   },
-  "OutOfBalance": {
-    "value": "Fedezethiányos",
-    "note": "Reads as \"insufficient funds\". Suggested: \"Eltérés\" or \"Nem egyezik\"."
-  },
   "PaidBy": {
     "value": "Fizetett által",
     "note": "Ungrammatical. Suggested: \"Fogadó számla\", \"Kifizetés számlája\", \"Fizette\"."
@@ -143,45 +63,17 @@
     "value": "Kifizető",
     "note": "Paid from → \"Kifizető\": reads as \"payer\"."
   },
-  "PendingDeposits": {
-    "value": "Függőben lévő betétek",
-    "note": "Pending deposits → \"Függőben lévő betétek\": savings deposits; suggested: \"befizetések\"."
-  },
-  "PendingWithdrawals": {
-    "value": "Függőben lévő kivonások",
-    "note": "Reads as \"subtractions\". Suggested: \"Tulajdonosi kivét\", \"Függőben lévő kifizetések\"."
-  },
-  "Printing_and_stationery": {
-    "value": "Nyomtatás",
-    "note": "Printing and stationery → \"Nyomtatás\": drops stationery."
-  },
-  "Purchases": {
-    "value": "Készletbeszerzések",
-    "note": "Purchases → \"Készletbeszerzések\": reads as \"inventory purchases\"."
-  },
   "Rate": {
     "value": "Arány",
     "note": "Rate → \"Arány\": reads as \"ratio\"; suggested: \"Adókulcs\"."
-  },
-  "RealizedInvestmentGainsLosses": {
-    "value": "Tőkejövedelem befektetéseken",
-    "note": "Realized investment gains (losses) → \"Tőkejövedelem befektetéseken\": drops \"realized\" and \"(losses)\"."
   },
   "ReceivedIn": {
     "value": "Bevétel formája",
     "note": "Received in → \"Bevétel formája\": reads as \"form of income\"."
   },
-  "Rent": {
-    "value": "Bérlés",
-    "note": "Rent → \"Bérlés\": reads as \"renting\"; Suggested: \"Bérleti díj\"."
-  },
   "Select": {
     "value": "Kijelölés",
     "note": "Query words translated out of context."
-  },
-  "StatementBalance": {
-    "value": "Kimutatás egyenlege",
-    "note": "Reads as \"report balance\"; suggested: \"Kivonat egyenlege\"."
   },
   "Tax": {
     "value": "Áfa",

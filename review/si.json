@@ -1,12 +1,4 @@
 {
-  "Actual": {
-    "value": "එලියට",
-    "note": "Actual → \"එලියට\": reads as \"outward\"."
-  },
-  "AdjustedClosingBalanceAsPerBank": {
-    "value": "බැංකු විස්තරය අනුව සකසා හදුනු වසංගත ශේෂය",
-    "note": "Adjusted closing balance as per bank statement → \"බැංකු විස්තරය අනුව සකසා හදුනු වසංගත ශේෂය\": reads as \"epidemic balance\"."
-  },
   "AgedPayables": {
     "value": "කල් ඉකුත් වු ගෙවිය යුතු ශේෂ",
     "note": "Aged Receivables / Aged Payables → \"කල් ඉකුත් වු ලැබිය යුතු ශේෂ\" / \"කල් ඉකුත් වු ගෙවිය යුතු ශේෂ\": Reads as \"overdue\", not aged, and \"වු\" for \"වූ\"."
@@ -15,141 +7,25 @@
     "value": "කල් ඉකුත් වු ලැබිය යුතු ශේෂ",
     "note": "Aged Receivables / Aged Payables → \"කල් ඉකුත් වු ලැබිය යුතු ශේෂ\" / \"කල් ඉකුත් වු ගෙවිය යුතු ශේෂ\": Reads as \"overdue\", not aged, and \"වු\" for \"වූ\"."
   },
-  "AlsoActsAsDeliveryNote": {
-    "value": "බෙදාහරින ලේඛනයක් ලෙසත් ක්‍රියා කරයි.",
-    "note": "Ends with a full stop."
-  },
-  "AlsoActsAsGoodsReceipt": {
-    "value": "විසිත්තියක් ලෙසත් ක්‍රියා කරයි",
-    "note": "The first word is not a word."
-  },
-  "Amortization": {
-    "value": "සම්පාදනය",
-    "note": "Amortization → \"සම්පාදනය\": reads as \"compilation\"."
-  },
-  "AmortizationCalculationWorksheet": {
-    "value": "අමෝර්ටිසේශන් කල්කියුලේෂන් වැඩපත",
-    "note": "Amortization Calculation Worksheet → \"අමෝර්ටිසේශන් කල්කියුලේෂන් වැඩපත\": transliterated English. Suggested: \"ක්‍රමක්ෂය\"."
-  },
-  "AmortizationEntries": {
-    "value": "අමෝටිසේෂන් පිවිසුම්",
-    "note": "Amortization Entries → \"අමෝටිසේෂන් පිවිසුම්\": transliteration plus \"logins\"."
-  },
-  "AmountsAreTaxExclusive": {
-    "value": "ප්‍රමාණ බදු නොසලකා හැරේ",
-    "note": "Amounts are tax exclusive → \"ප්‍රමාණ බදු නොසලකා හැරේ\": reads as \"amounts ignore tax\"."
-  },
-  "Backup": {
-    "value": "පසු භාවිතයට",
-    "note": "Reads as \"for later use\". Suggested: \"උපස්ථය\"."
-  },
-  "BalanceSheetAccounts": {
-    "value": "මූල්‍ය තොරතුරු ගිණුම්",
-    "note": "Balance Sheet Accounts → \"මූල්‍ය තොරතුරු ගිණුම්\": reads as \"financial information accounts\"."
-  },
   "By": {
     "value": "විසින්",
     "note": "Word-for-word and ungrammatical: agent \"by\"."
-  },
-  "CanHavePendingTransactions": {
-    "value": "පැයලි ක්‍රියාවලියක් තිබිය හැක",
-    "note": "Can have pending transactions → \"පැයලි ක්‍රියාවලියක් තිබිය හැක\": five unrelated renderings."
-  },
-  "CashFlowStatementGroups": {
-    "value": "මුදල් ගෙවලහ වාර්තා කණ්ඩායම්",
-    "note": "Second word is not a word."
-  },
-  "ClearedBalance": {
-    "value": "පැහැදිලි ශේෂය",
-    "note": "Reads as \"obvious balance\". Suggested: \"නිෂ්කාශනය වූ ශේෂය\"."
   },
   "ConsiderationReceived": {
     "value": "ලද සලකුණු ලැබී ඇත",
     "note": "Consideration received → \"ලද සලකුණු ලැබී ඇත\": reads as \"received marks received\"."
   },
-  "CostOfSales": {
-    "value": "විකුණුම් මිල",
-    "note": "Reads as \"selling price\". Suggested: \"විකුණුම් පිරිවැය\"."
-  },
-  "CustomCreditNoteTitle": {
-    "value": "අභිරුචි ණය සටහන් ශීර්ෂය",
-    "note": "Custom credit note title → \"අභිරුචි ණය සටහන් ශීර්ෂය\": reads as \"loan note\"."
-  },
-  "CustomDepreciationExpenseAccount": {
-    "value": "අභිරුචි අමුදපුක පාඨක ගිණුම",
-    "note": "Invented words, none using \"ක්ෂය\"."
-  },
-  "CustomerSummary": {
-    "value": "ගාස්තු සාරාංශය",
-    "note": "Customer Summary → \"ගාස්තු සාරාංශය\": reads as \"fee summary\"."
-  },
-  "DefaultInventoryLocation": {
-    "value": "පෙරනිමි සමුද්‍ර තට්ටුවේ ස්ථානය",
-    "note": "\"default sea deck location\": nonsense."
-  },
-  "DepreciationCalculationWorksheet": {
-    "value": "අවමෝක්ෂක ගණනය කිරීමේ වැඩපත",
-    "note": "Invented words, none using \"ක්ෂය\"."
-  },
-  "DepreciationEntries": {
-    "value": "අවමවාදය ඇතුළත් කිරීම්",
-    "note": "Invented words, none using \"ක්ෂය\"."
-  },
-  "DepreciationEntry": {
-    "value": "වටිනාකම වෙනස්වීම් ඇතුලත් කිරීම",
-    "note": "Depreciation Entry → \"වටිනාකම වෙනස්වීම් ඇතුලත් කිරීම\": reads as \"value changes entry\"."
-  },
-  "DepreciationRate": {
-    "value": "වගාකිරීම් අනුපාතය",
-    "note": "Reads as \"cultivation rate\". Depreciation alone is correctly \"ක්ෂය\"."
-  },
-  "EditBankRule": {
-    "value": "විදේශ බැංකු කාන්තර සංස්කරණය කරන්න",
-    "note": "Edit Bank Rule → \"විදේශ බැංකු කාන්තර සංස්කරණය කරන්න\": reads as \"edit foreign bank desert\"."
-  },
   "EmployeeClearingAccount": {
     "value": "වැටුප් පාලන ගිණුම",
     "note": "Employee clearing account → \"වැටුප් පාලන ගිණුම\": reads as \"payroll control account\"."
-  },
-  "EnforceMultifactorAuthentication": {
-    "value": "බහු-අංක සත්‍යාපනය කිරීම බලාත්ෂක කරන්න",
-    "note": "Enforce multi-factor authentication → \"බහු-අංක සත්‍යාපනය කිරීම බලාත්ෂක කරන්න\": reads as \"multi-number\", misspelt verb."
-  },
-  "ExpenseGroup": {
-    "value": "කොල්ලක සමූහය",
-    "note": "Reads as \"loot group\". Income group is \"ආදායම් කණ්ඩායම\"."
-  },
-  "Extensions": {
-    "value": "දිගුවක්",
-    "note": "Singular \"an extension\", while Extension → \"දිගහැරුම\"."
-  },
-  "Fixed_assets_at_cost": {
-    "value": "ස්ථිර දැකියාවන්, පිලිබද වියදම්",
-    "note": "Fixed assets, at cost → \"ස්ථිර දැකියාවන්, පිලිබද වියදම්\": unintelligible."
-  },
-  "Folder": {
-    "value": "ගොනුව",
-    "note": "Folder → \"ගොනුව\": means \"file\"."
-  },
-  "ForTaxPurposesThisIs": {
-    "value": "බදු අරමුදල් සඳහා, මෙය",
-    "note": "For tax purposes, this is → \"බදු අරමුදල් සඳහා, මෙය\": reads as \"for tax funds\"."
   },
   "FreightIn": {
     "value": "නැව් බඩු ප්රවාහනකරු - තුළ",
     "note": "Reads as \"ship cargo carrier - inside\", with a broken conjunct."
   },
-  "GroupsToCollapse": {
-    "value": "හදුන්වා දැමීමට කණ්ඩායම්",
-    "note": "Groups to collapse → \"හදුන්වා දැමීමට කණ්ඩායම්\": Report designer."
-  },
   "HasGroupBy": {
     "value": "කණ්ඩායම් කරන්න...",
     "note": "Group by → \"කණ්ඩායම් කරන්න...\": Report designer."
-  },
-  "HasOrderBy": {
-    "value": "අනුව ඇණවුම්...",
-    "note": "Order by → \"අනුව ඇණවුම්...\": Report designer: purchase \"orders\"."
   },
   "HasWhere": {
     "value": "කොහේද…",
@@ -159,153 +35,25 @@
     "value": "ගෙවුනේ නම් තුළින්",
     "note": "If paid within → \"ගෙවුනේ නම් තුළින්\": Word-for-word and ungrammatical."
   },
-  "InterdivisionalLoan": {
-    "value": "අන්තර් කොටස් ණය",
-    "note": "Interdivisional loan → \"අන්තර් කොටස් ණය\": while Division is \"අංශය\"."
-  },
-  "InventoryTransfer": {
-    "value": "බඩු සම්ප්‍රේශනය",
-    "note": "Three variants, the first two not words."
-  },
-  "InventoryTransfers": {
-    "value": "බඩු සම්පුවර්ධන",
-    "note": "Three variants, the first two not words."
-  },
-  "InvestmentGainsLosses": {
-    "value": "ආයෝජන ලාභ (නිෂ්පාදිත)",
-    "note": "The bracket says \"produced\", not \"losses\"."
-  },
-  "InvestmentsAtCost": {
-    "value": "මුදල් ආයෝජන, පිරිවැය සහිත",
-    "note": "Weak wording; may not be understood."
-  },
-  "Invoiced": {
-    "value": "ඉන්වොයිසියක්",
-    "note": "Invoiced → \"ඉන්වොයිසියක්\": reads as \"an invoice\"."
-  },
   "Manual": {
     "value": "අත්පොත",
     "note": "Manual → \"අත්පොත\": reads as \"handbook\"."
-  },
-  "NegativeInventoryClearing": {
-    "value": "ඇණවුම් සියල්ලන් අවම කිරීම",
-    "note": "Negative inventory clearing → \"ඇණවුම් සියල්ලන් අවම කිරීම\": reads as \"minimising all orders\"."
   },
   "Net": {
     "value": "ශුද්ධ",
     "note": "Net → \"ශුද්ධ\": Word-for-word and ungrammatical."
   },
-  "NewInventoryTransfer": {
-    "value": "නව ඉන්වෙන්ටරි සංක්‍රමණය",
-    "note": "Three variants, the first two not words."
-  },
-  "NewInventoryUnitCost": {
-    "value": "නව සගරා අංශයේ පිරිවැය",
-    "note": "New Inventory Unit Cost → \"නව සගරා අංශයේ පිරිවැය\": reads as \"new magazine section cost\"."
-  },
-  "NewUser": {
-    "value": "නව පරිශීලකයන්",
-    "note": "New User → \"නව පරිශීලකයන්\": plural."
-  },
-  "NewWithholdingTaxReceipt": {
-    "value": "අලුත් අත්පොතු කරන ලැබුම් පත්‍රය",
-    "note": "Unrelated renderings of withholding tax. Suggested: \"රැඳවුම් බද්ද\"."
-  },
-  "PaidBy": {
-    "value": "ගෙවූවා විසින්",
-    "note": "Paid by → \"ගෙවූවා විසින්\": Word-for-word and ungrammatical."
-  },
-  "PartiallyInvoiced": {
-    "value": "අර්ධකාලීන ඉන්වොයිසය",
-    "note": "Partially Invoiced → \"අර්ධකාලීන ඉන්වොයිසය\": reads as \"part-time invoice\"."
-  },
   "Pending": {
     "value": "විභාග වෙමින්",
     "note": "Pending → \"විභාග වෙමින්\": reads as \"under examination\"."
-  },
-  "PendingDeposit": {
-    "value": "නැඹුරුව ඇති තැන්පතු",
-    "note": "Pending deposit → \"නැඹුරුව ඇති තැන්පතු\": five unrelated renderings."
-  },
-  "PendingWithdrawal": {
-    "value": "අහෝසි අත්හිටුමක්",
-    "note": "Pending withdrawal → \"අහෝසි අත්හිටුමක්\": five unrelated renderings."
-  },
-  "PendingWithdrawals": {
-    "value": "විභාග වෙමින් කිසිදු ආපසු ගැනුම්",
-    "note": "Pending withdrawals → \"විභාග වෙමින් කිසිදු ආපසු ගැනුම්\": five unrelated renderings."
-  },
-  "Percentage": {
-    "value": "සියලුම",
-    "note": "Percentage → \"සියලුම\": reads as \"all\"."
   },
   "Port": {
     "value": "පිවිසුම",
     "note": "Port → \"පිවිසුම\": reads as \"login\"."
   },
-  "Position": {
-    "value": "තත්ත්වය",
-    "note": "Position → \"තත්ත්වය\": reads as \"status\"."
-  },
-  "Project": {
-    "value": "ප්‍රවෘත්තිය",
-    "note": "Means \"news\". Projects is correctly \"ව්‍යාපෘති\"."
-  },
-  "PurchaseQuote": {
-    "value": "මිලදී ගැනීමේ වටිනාකම",
-    "note": "Purchase Quote → \"මිලදී ගැනීමේ වටිනාකම\": reads as \"purchase value\"."
-  },
-  "PurchaseQuotes": {
-    "value": "මිලදී ගැනීමේ වාර්තා",
-    "note": "Purchase Quotes → \"මිලදී ගැනීමේ වාර්තා\": reads as \"purchase reports\"."
-  },
-  "QtyAwaitingInvoice": {
-    "value": "ඉන්වොයිසිය බලාපොරොත්තු වන ප්‍රමාණය",
-    "note": "Newly translated with low confidence."
-  },
-  "QtyToBeAvailable": {
-    "value": "ප්‍රාප්ත කළ යුතු ප්‍රමාණය",
-    "note": "Weak wording; may not be understood."
-  },
-  "RealizedCurrencyGainsAndLosses": {
-    "value": "ප්‍රාප්ත කළ විදේශ විනිමය කෙටි සහ පාඩු",
-    "note": "Realized Currency Gains and Losses → \"ප්‍රාප්ත කළ විදේශ විනිමය කෙටි සහ පාඩු\": reads as \"short and losses\"."
-  },
-  "RealizedInvestmentGainsLosses": {
-    "value": "ආයෝජන මත පූජිත ලාභ",
-    "note": "Realized investment gains (losses) → \"ආයෝජන මත පූජිත ලාභ\": garbled, no \"(losses)\"."
-  },
-  "RecurringTransactions": {
-    "value": "ආවර්තනීය ගමන්මත්",
-    "note": "The second word is not a word."
-  },
-  "RequestForQuotation": {
-    "value": "අවශ්‍යයා කොටස් වල හිමිකම් ඉල්ලුම්",
-    "note": "Request for quotation → \"අවශ්‍යයා කොටස් වල හිමිකම් ඉල්ලුම්\": garbled."
-  },
-  "Rounding": {
-    "value": "වරදවා වටහා",
-    "note": "Rounding → \"වරදවා වටහා\": reads as \"misunderstood\"."
-  },
-  "Settings": {
-    "value": "මෙහෙයුම්",
-    "note": "Means \"operations\". Should be \"සැකසුම්\". It is a main tab, so this is the most visible error."
-  },
   "SubgroupOf": {
     "value": "උප කණ්ඩායම ය",
     "note": "Subgroup of → \"උප කණ්ඩායම ය\": Word-for-word and ungrammatical."
-  },
-  "TaxCodes": {
-    "value": "බදු අංක",
-    "note": "Reads as \"tax numbers\", while Tax Code → \"බදු සංකේතය\"."
-  },
-  "TaxTotals": {
-    "value": "බදු එකතුවන්",
-    "note": "Newly translated with low confidence."
-  },
-  "TextCustomFields": {
-    "value": "පෙළ සකස් කරන",
-    "note": "Text Custom Fields → \"පෙළ සකස් කරන\": the noun is missing."
   },
   "TotalRate": {
     "value": "පාර්ශවය (100%)",
@@ -315,28 +63,8 @@
     "value": "ආපසු යවන්න",
     "note": "Undo → \"ආපසු යවන්න\": reads as \"send back\"."
   },
-  "UntilFurtherNotice": {
-    "value": "ඉතිරි නිවේදනයක් ලැබෙන තුරු",
-    "note": "Until further notice → \"ඉතිරි නිවේදනයක් ලැබෙන තුරු\": reads as \"until a remaining notice\"."
-  },
   "Vacuum": {
     "value": "ශූන්‍ය",
     "note": "Vacuum → \"ශූන්‍ය\": reads as \"zero\"."
-  },
-  "ValidFor": {
-    "value": "වලංගු සඳහා",
-    "note": "Valid for → \"වලංගු සඳහා\": Word-for-word and ungrammatical."
-  },
-  "Withdrawal": {
-    "value": "අත්හැරීම",
-    "note": "Withdrawal → \"අත්හැරීම\": reads as \"abandoning\"."
-  },
-  "WithholdingTaxPayable": {
-    "value": "ගෙවිය යුතු අත්හිටු බදු",
-    "note": "Unrelated renderings of withholding tax. Suggested: \"රැඳවුම් බද්ද\"."
-  },
-  "WithholdingTaxReceipts": {
-    "value": "සංචිත බදු ප්‍රවසනා",
-    "note": "Unrelated renderings of withholding tax. Suggested: \"රැඳවුම් බද්ද\"."
   }
 }

@@ -1,16 +1,4 @@
 {
-  "AcquisitionCost": {
-    "value": "Kaupverð mínus selt áður",
-    "note": "Reads as \"purchase price minus sold before\"."
-  },
-  "AlsoActsAsGoodsReceipt": {
-    "value": "Reikningur notaður sem móttökuseðill vöru",
-    "note": "Says \"invoice\", wrong on a debit note; not parallel to Also acts as delivery note → \"Virkar líka sem afhendingarseðill\"."
-  },
-  "BankAndCashAccounts": {
-    "value": "Bankareikningar",
-    "note": "Bank and Cash Accounts → \"Bankareikningar\": drops cash."
-  },
   "BatchRecode": {
     "value": "Breyta hakmerkingum",
     "note": "Batch Recode → \"Breyta hakmerkingum\": reads as \"change tick marks\"."
@@ -23,10 +11,6 @@
     "value": "Er",
     "note": "By → \"Er\": reads as \"is\"."
   },
-  "CashAndCashEquivalents": {
-    "value": "Banki",
-    "note": "Cash & cash equivalents → \"Banki\": reads as \"bank\". Usual: \"Handbært fé\"."
-  },
   "ClosedInvoice": {
     "value": "Lokaður sölureikningur",
     "note": "Says \"sales invoice\", but it is shown on purchase invoices too."
@@ -38,10 +22,6 @@
   "DaysOverdue": {
     "value": "Umfram dagar",
     "note": "Days overdue → \"Umfram dagar\": reads as \"excess days\"."
-  },
-  "DeliveryDate": {
-    "value": "Áæ. dags. afhent",
-    "note": "Delivery date → \"Áæ. dags. afhent\": abbreviated \"estimated date delivered\"."
   },
   "Depreciation": {
     "value": "Uppsöfnuð afskrift",
@@ -71,10 +51,6 @@
     "value": "Fallið í gjalddaga",
     "note": "Reads as \"fallen due\", not past due."
   },
-  "PendingWithdrawal": {
-    "value": "Bíður afturköllunar",
-    "note": "Reads as \"awaiting revocation\". The plural is fine: \"Útborganir í bið\"."
-  },
   "Placement": {
     "value": "Módúll",
     "note": "Placement → \"Módúll\": reads as \"module\"."
@@ -103,10 +79,6 @@
     "value": "Þjónustu útgáfa",
     "note": "Reads as \"service edition\". All three editions are written as split compounds (\"Skrifborðs útgáfa\", \"Skýja útgáfa\")."
   },
-  "StatementBalance": {
-    "value": "Staða bankayfirlits",
-    "note": "Translated without seeing it in use; check that it fits where it appears."
-  },
   "Storage": {
     "value": "Geymsla",
     "note": "Translated without seeing it in use; check that it fits where it appears."
@@ -122,18 +94,6 @@
   "TaxReconciliation": {
     "value": "VSK flokkar sundurliðun",
     "note": "Tax Reconciliation → \"VSK flokkar sundurliðun\": neither matches the English."
-  },
-  "Unbalanced": {
-    "value": "Óafstemmt",
-    "note": "Reads as \"unreconciled\". Suggested: \"Ekki í jafnvægi\"."
-  },
-  "Uncategorized": {
-    "value": "Óbókað",
-    "note": "Uncategorized → \"Óbókað\": reads as \"unposted\". Suggested: \"Óflokkað\"."
-  },
-  "Uninvoiced": {
-    "value": "Óreikningsfærður tími",
-    "note": "Includes \"time\", wrong for expenses and order status."
   },
   "Vacuum": {
     "value": "Tómarúm",

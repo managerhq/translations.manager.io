@@ -1,20 +1,4 @@
 {
-  "AccrualBasis": {
-    "value": "Pinigų apskaičiavimo principu",
-    "note": "Reads as \"on the principle of calculating money\"."
-  },
-  "ActualBalance": {
-    "value": "Galutinis balansas",
-    "note": "Actual balance → \"Galutinis balansas\": reads as \"final balance\"."
-  },
-  "AverageCost": {
-    "value": "Vidutinė kaina",
-    "note": "\"kaina\" is price; cost is \"savikaina\"."
-  },
-  "Backup": {
-    "value": "Kopija",
-    "note": "Backup → \"Kopija\": just \"copy\"."
-  },
   "BillOfMaterials": {
     "value": "Medžiagų sąskaita",
     "note": "Bill of materials → \"Medžiagų sąskaita\": reads as \"materials invoice\"."
@@ -27,77 +11,17 @@
     "value": "Apmokestinamos išlaidos",
     "note": "Billable Expenses / Billable expenses → \"Apmokestinamos išlaidos\": Means \"taxable expenses\"."
   },
-  "CapitalAccountsSummary": {
-    "value": "Ilgalaikio turto suvestinė",
-    "note": "This is the Fixed Asset Summary label. Suggested: \"Kapitalo sąskaitų suvestinė\"."
-  },
-  "CashBasis": {
-    "value": "Pinigų gavimo principu",
-    "note": "Suggested: \"Kaupimo principu\" / \"Pinigų principu\"."
-  },
-  "ChartOfAccounts": {
-    "value": "Sąskaitų sąrašas",
-    "note": "Reads as \"list of accounts\". Usual: \"Sąskaitų planas\"."
-  },
   "ClearedBalance": {
     "value": "Apyvartos balansas",
     "note": "Cleared balance → \"Apyvartos balansas\": reads as \"turnover balance\"."
-  },
-  "Contributions": {
-    "value": "Indėliai",
-    "note": "Contributions → \"Indėliai\": bank deposits."
-  },
-  "CostOfSales": {
-    "value": "Pardavimų kaina",
-    "note": "\"kaina\" is price; cost is \"savikaina\"."
-  },
-  "CurrencyGainsLosses": {
-    "value": "Valiutų išlošiai (praradimai)",
-    "note": "Foreign exchange gains (losses) → \"Valiutų išlošiai (praradimai)\": gambling winnings."
-  },
-  "Depreciation": {
-    "value": "Amortizacija",
-    "note": "For tangible assets the usual word is \"Nusidėvėjimas\"."
-  },
-  "Disposed": {
-    "value": "Panaikintas",
-    "note": "Disposed → \"Panaikintas\": reads as \"abolished\"."
-  },
-  "Drawings": {
-    "value": "GIRO sąskaitos",
-    "note": "Reads as \"giro accounts\", unrelated. Suggested: \"Savininko išėmimai\"."
-  },
-  "Earnings": {
-    "value": "Pelnas",
-    "note": "Earnings → \"Pelnas\": reads as \"profit\"."
-  },
-  "Emails": {
-    "value": "El. pašto adresai",
-    "note": "Reads as \"email addresses\", but the screen lists sent emails."
   },
   "FinishedInventoryItem": {
     "value": "Pagamintų atsargų likutis",
     "note": "Finished item → \"Pagamintų atsargų likutis\": reads as \"balance of produced stock\"."
   },
-  "FreightIn": {
-    "value": "Transportavimo išlaidos apmokamos pardavėjo",
-    "note": "Reads as \"transport costs paid by the seller\", the opposite. Suggested: \"Atvežimo išlaidos\"."
-  },
-  "Growth": {
-    "value": "Aukštinimasis",
-    "note": "Not a usual word for growth."
-  },
   "Guides": {
     "value": "Vedliai",
     "note": "Guides → \"Vedliai\": reads as \"wizards\"."
-  },
-  "Impersonate": {
-    "value": "Apmuldyti",
-    "note": "Means \"to dupe, to fool\". Suggested: \"Prisijungti kaip naudotojas\"."
-  },
-  "InventoryCost": {
-    "value": "Atsargų kaina",
-    "note": "\"kaina\" is price; cost is \"savikaina\"."
   },
   "InventoryItem": {
     "value": "Inventoriaus elementas",
@@ -107,100 +31,16 @@
     "value": "Inventorius",
     "note": "\"inventorius\" means fixtures and equipment; stock is \"atsargos\", which Manager uses in other labels."
   },
-  "LockDate": {
-    "value": "Fiksuota data",
-    "note": "Reads as \"fixed date\". Suggested: \"Užrakinimo data\"."
-  },
   "Name": {
     "value": "Vardas",
     "note": "A person's first name; for a business or item \"Pavadinimas\"."
-  },
-  "NewDebitNote": {
-    "value": "Debetinis dokumentas",
-    "note": "Identical to Debit Note, no \"New\"."
-  },
-  "NewGoodsReceipt": {
-    "value": "Naujų prekių įplauka",
-    "note": "New Goods Receipt → \"Naujų prekių įplauka\": reads as \"receipt of new goods\"."
-  },
-  "NewPaymentRule": {
-    "value": "Naujos mokėjimo taisyklės",
-    "note": "New Payment Rule → \"Naujos mokėjimo taisyklės\": plural."
-  },
-  "OutOfBalance": {
-    "value": "Desebalansas",
-    "note": "Out of balance → \"Desebalansas\": not a Lithuanian word."
-  },
-  "PaidFrom": {
-    "value": "Apmokėta nuo",
-    "note": "Paid from → \"Apmokėta nuo\": \"nuo\" is \"since\"."
   },
   "PendingDeposits": {
     "value": "Mokėjimai laukiantys patvirtinimo",
     "note": "Pending deposits → \"Mokėjimai laukiantys patvirtinimo\": reads as \"payments awaiting confirmation\"."
   },
-  "PendingWithdrawals": {
-    "value": "Laukiantys atskaitymai",
-    "note": "Pending withdrawals → \"Laukiantys atskaitymai\": reads as \"pending deductions\"."
-  },
-  "QtyOnOrder": {
-    "value": "Užsakytas kiekis",
-    "note": "Both labels have the same wording although they are different quantities."
-  },
-  "QtyOrdered": {
-    "value": "Užsakytas kiekis",
-    "note": "Both labels have the same wording although they are different quantities."
-  },
-  "RealizedInvestmentGainsLosses": {
-    "value": "Investicijų kapitalo pelnas",
-    "note": "Drops \"realized\" and the losses."
-  },
-  "RemoveBusiness": {
-    "value": "Ištrinti įmonę",
-    "note": "Reads as \"delete\", but the action only removes it from the list."
-  },
-  "ReorderPoint": {
-    "value": "Perkėlimo taškas",
-    "note": "Reorder point → \"Perkėlimo taškas\": reads as \"transfer point\"."
-  },
-  "Retained_earnings": {
-    "value": "Nepaskirstytosios pajamos",
-    "note": "Reads as \"undistributed income\". Usual: \"Nepaskirstytasis pelnas\"."
-  },
-  "ReverseCharged": {
-    "value": "Apyvartinei apmokestinimui",
-    "note": "Reverse charged → \"Apyvartinei apmokestinimui\": ungrammatical and unintelligible."
-  },
-  "SalesInvoice": {
-    "value": "Nauja pardavimų sąskaita",
-    "note": "Contains \"New\", identical to New Sales Invoice."
-  },
-  "ShowBalancesOnCashBasis": {
-    "value": "Rodyti balansus pagal grynaisiais",
-    "note": "Show balances on cash basis → \"Rodyti balansus pagal grynaisiais\": ungrammatical."
-  },
   "StartingBalances": {
     "value": "Pradiniai balansai",
     "note": "\"balansas\" is the balance sheet; an account balance is \"likutis\"."
-  },
-  "TaxTransactions": {
-    "value": "Sandorio mokesčiai",
-    "note": "Reversed, \"taxes of a transaction\"."
-  },
-  "TotalCost": {
-    "value": "Iš viso, galutinė suma",
-    "note": "Reads as \"in total, final amount\", no \"cost\"."
-  },
-  "UncategorizedReceipts": {
-    "value": "Nekategorizuoti čekiai",
-    "note": "\"čekiai\" are till receipts or cheques, not money received."
-  },
-  "WithholdingTaxPayable": {
-    "value": "Mokėtina priešlaikinė mokesčio suma",
-    "note": "Withholding tax payable → \"Mokėtina priešlaikinė mokesčio suma\": reads as \"advance tax amount payable\"."
-  },
-  "WithholdingTaxReceipt": {
-    "value": "Nesumokėtų mokesčių kvitas",
-    "note": "Withholding tax receipt → \"Nesumokėtų mokesčių kvitas\": reads as \"receipt of unpaid taxes\"."
   }
 }

@@ -19,69 +19,25 @@
     "value": "அடமான உள்ளீடுகள்",
     "note": "\"அடமானம்\" is a mortgage or pledge."
   },
-  "BalanceSheetAccounts": {
-    "value": "மூலதன நிர்வாக கணக்குகள்",
-    "note": "Balance Sheet Accounts → \"மூலதன நிர்வாக கணக்குகள்\": reads as \"capital management accounts\"."
-  },
   "Balanced": {
     "value": "சமச்சீர்",
     "note": "Balanced → \"சமச்சீர்\": reads as \"symmetric\"."
-  },
-  "BankReconciliation": {
-    "value": "வங்கி நல்லிணக்கம்",
-    "note": "Bank Reconciliation → \"வங்கி நல்லிணக்கம்\": reads as \"harmony\"."
-  },
-  "BillableTime": {
-    "value": "தவணைக் காலம்",
-    "note": "Billable Time → \"தவணைக் காலம்\": reads as \"instalment period\"."
   },
   "By": {
     "value": "மூலம்",
     "note": "By → \"மூலம்\": reads as \"by means of\"."
   },
-  "CashBasis": {
-    "value": "நிதி அடிப்படை",
-    "note": "Reads as \"finance basis\", while Show balances on cash basis → \"பண அடிப்படையில் இருப்புகளை காட்டு\"."
-  },
-  "Cleared": {
-    "value": "அழிக்கப்பட்டது",
-    "note": "Cleared → \"அழிக்கப்பட்டது\": reads as \"deleted\"."
-  },
-  "ClearedBalance": {
-    "value": "சுத்தப்படுத்தப்பட்ட இருப்பு",
-    "note": "Cleared balance → \"சுத்தப்படுத்தப்பட்ட இருப்பு\": reads as \"cleaned balance\"."
-  },
   "ComingDue": {
     "value": "வரும் தேதி",
     "note": "Coming due → \"வரும் தேதி\": reads as \"coming date\"."
-  },
-  "ConsiderationReceived": {
-    "value": "பெற்ற கருத்து",
-    "note": "Consideration received → \"பெற்ற கருத்து\": reads as \"opinion received\"."
   },
   "CopyTo": {
     "value": "நகலெடுத்து",
     "note": "Copy to → \"நகலெடுத்து\": A dangling participle."
   },
-  "Credit": {
-    "value": "கடன்",
-    "note": "Means loan or debt; the accounting term is \"வரவு\", which Manager itself uses in Credit Note → \"வரவு குறிப்பு\"."
-  },
-  "CreditNotes": {
-    "value": "கடன் குறிப்புகள்",
-    "note": "Credit Notes → \"கடன் குறிப்புகள்\": and."
-  },
-  "EarlyPaymentDiscount": {
-    "value": "முந்தைய கொடுப்பனவு தள்ளுபடி",
-    "note": "Reads as \"previous payment discount\". Discount alone is \"கழிவு\", and \"தள்ளுபடி\" is also the write-off word (Inventory Write-offs → \"சரக்கு தள்ளுபடி\", New Write-off → \"புதிய தள்ளுபடி செய்\")."
-  },
   "Equity": {
     "value": "சமபங்கு",
     "note": "Equity → \"சமபங்கு\": reads as \"equal share\"."
-  },
-  "Exactly": {
-    "value": "சுமார்",
-    "note": "Exactly → \"சுமார்\": means \"approximately\", the opposite."
   },
   "FixedAssets": {
     "value": "அசையா சொத்துக்கள்",
@@ -99,38 +55,6 @@
     "value": "எங்கே…",
     "note": "Where → \"எங்கே…\": the question word."
   },
-  "Import": {
-    "value": "பதிவிறக்கு",
-    "note": "Import → \"பதிவிறக்கு\": and."
-  },
-  "ImportBusiness": {
-    "value": "வணிகத்தை பதிவிறக்கு",
-    "note": "Import Business → \"வணிகத்தை பதிவிறக்கு\": reads as \"download\"."
-  },
-  "InventoryKits": {
-    "value": "சரக்கு கருவி",
-    "note": "Reads as \"inventory tool\", while Inventory kit → \"சரக்கு கிட்\"."
-  },
-  "InventoryTransfer": {
-    "value": "இருப்பு பரிவர்த்தனை",
-    "note": "Inventory Transfers / Inventory Transfer → \"இருப்பு பரிவர்த்தனைகள்\" / \"இருப்பு பரிவர்த்தனை\": Reads as \"stock transaction\"."
-  },
-  "InventoryTransfers": {
-    "value": "இருப்பு பரிவர்த்தனைகள்",
-    "note": "Inventory Transfers / Inventory Transfer → \"இருப்பு பரிவர்த்தனைகள்\" / \"இருப்பு பரிவர்த்தனை\": Reads as \"stock transaction\"."
-  },
-  "InvestmentsAtCost": {
-    "value": "முதலீடுகள், அடிப்படைத்தொலைவு",
-    "note": "Investments, at cost → \"முதலீடுகள், அடிப்படைத்தொலைவு\": reads as \"base distance\"."
-  },
-  "InvoiceStatus": {
-    "value": "மசூலா நிலை",
-    "note": "Invoice Status → \"மசூலா நிலை\": meaningless."
-  },
-  "Invoiced": {
-    "value": "விலை விவரம்",
-    "note": "Invoiced / Uninvoiced → \"விலை விவரம்\" / \"விலை விவரம் இல்லை\": \"price detail\" / \"no price detail\"."
-  },
   "Label": {
     "value": "புலப் பெயர்",
     "note": "Label → \"புலப் பெயர்\": reads as \"field name\"."
@@ -139,89 +63,21 @@
     "value": "கையேடு",
     "note": "Manual → \"கையேடு\": reads as \"handbook\"."
   },
-  "MoreThan": {
-    "value": "மேலும்",
-    "note": "More than → \"மேலும்\": reads as \"furthermore\"."
-  },
   "NegativeInventoryClearing": {
     "value": "எதிர்மறை இருப்பு துடைப்பது",
     "note": "Negative inventory clearing → \"எதிர்மறை இருப்பு துடைப்பது\": reads as \"wiping\"."
-  },
-  "NewCreditNote": {
-    "value": "புதிய கடன் குறிப்பு",
-    "note": "Reads as \"loan notes\", against the singular Credit Note → \"வரவு குறிப்பு\"."
-  },
-  "NewInventoryTransfer": {
-    "value": "புதிய இருப்பு வரிவத்தனை",
-    "note": "New Inventory Transfer → \"புதிய இருப்பு வரிவத்தனை\": typo."
   },
   "PaidFrom": {
     "value": "பணம் கொடுப்பவர்",
     "note": "Paid from → \"பணம் கொடுப்பவர்\": reads as \"payer\", a person."
   },
-  "PendingWithdrawal": {
-    "value": "நிலுவையில் உள்ள திருப்பிப்பு",
-    "note": "Pending withdrawal → \"நிலுவையில் உள்ள திருப்பிப்பு\": not a word."
-  },
-  "PendingWithdrawals": {
-    "value": "நிலுவையில் உள்ள திருத்தல்கள்",
-    "note": "Pending withdrawals → \"நிலுவையில் உள்ள திருத்தல்கள்\": reads as \"pending corrections\"."
-  },
-  "Port": {
-    "value": "படலை (Port)",
-    "note": "Port → \"படலை (Port)\": reads as \"gate\"."
-  },
   "Position": {
     "value": "திரை நிலை",
     "note": "Position → \"திரை நிலை\": reads as \"screen position\"."
   },
-  "RealizedInvestmentGainsLosses": {
-    "value": "முதலீட்டில் மூலதன லாபம்",
-    "note": "Drops \"realized\" and the losses."
-  },
-  "ReceiptRules": {
-    "value": "பற்று விதிகள்",
-    "note": "Receipt Rules → \"பற்று விதிகள்\": reads as \"debit rules\"."
-  },
-  "ReceiptsAndPaymentsSummary": {
-    "value": "பற்று & வரவு சுருக்கம்",
-    "note": "Receipts & Payments Summary → \"பற்று & வரவு சுருக்கம்\": reads as \"debit & credit summary\"."
-  },
   "ReceivedIn": {
     "value": "பெறப்பட்டது",
     "note": "Received in → \"பெறப்பட்டது\": just \"received\"."
-  },
-  "ReorderPoint": {
-    "value": "மறுவரிசைப்பு புள்ளி",
-    "note": "Reorder point → \"மறுவரிசைப்பு புள்ளி\": reads as \"re-sorting point\"."
-  },
-  "Rounding": {
-    "value": "முழுமையாக்கும் விதமாக",
-    "note": "Rounding → \"முழுமையாக்கும் விதமாக\": adverb fragments."
-  },
-  "RoundingExpense": {
-    "value": "முழுமையாக்கும் விதமாக இழப்பில்",
-    "note": "Rounding expense → \"முழுமையாக்கும் விதமாக இழப்பில்\": adverb fragments."
-  },
-  "StatementOfChangesInEquity": {
-    "value": "முதலீடு அறிக்கை",
-    "note": "Statement of Changes in Equity → \"முதலீடு அறிக்கை\": reads as \"investment report\"."
-  },
-  "Summary": {
-    "value": "அறிக்கை",
-    "note": "The same word as Statement and as \"report\", so the Summary tab cannot be told from Reports; also Customer Summary → \"வாடிக்கையாளர் அறிக்கை\", Capital Accounts Summary → \"முதலின கணக்குகளின் அறிக்கை\". Suggested: \"சுருக்கம்\"."
-  },
-  "TaxReconciliation": {
-    "value": "வரி நல்லிணக்க",
-    "note": "Tax Reconciliation → \"வரி நல்லிணக்க\": also truncated."
-  },
-  "UncategorizedReceipts": {
-    "value": "நானாவித பற்றுகள்",
-    "note": "Uncategorized Receipts → \"நானாவித பற்றுகள்\": reads as \"miscellaneous debits\"."
-  },
-  "Uninvoiced": {
-    "value": "விலை விவரம் இல்லை",
-    "note": "Invoiced / Uninvoiced → \"விலை விவரம்\" / \"விலை விவரம் இல்லை\": \"price detail\" / \"no price detail\"."
   },
   "Vacuum": {
     "value": "வெற்றிடம்",
@@ -230,17 +86,5 @@
   "View": {
     "value": "காட்சிப்படுத்து",
     "note": "View → \"காட்சிப்படுத்து\": reads as \"display\"."
-  },
-  "Withdrawal": {
-    "value": "திருப்புமுனை",
-    "note": "Withdrawal → \"திருப்புமுனை\": reads as \"turning point\"."
-  },
-  "WithholdingTaxReceipts": {
-    "value": "வித்தியாசமாக வரி ரசீதுகள்",
-    "note": "Withholding Tax Receipts → \"வித்தியாசமாக வரி ரசீதுகள்\": reads as \"differently tax receipts\"."
-  },
-  "ZeroRate": {
-    "value": "பூச்சி (0%)",
-    "note": "Zero (0%) → \"பூச்சி (0%)\": reads as \"insect\". Suggested: \"பூஜ்ஜியம் (0%)\"."
   }
 }

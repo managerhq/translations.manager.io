@@ -1,87 +1,11 @@
 {
-  "ActualBalance": {
-    "value": "Số dư thưc tế",
-    "note": "Actual balance → \"Số dư thưc tế\": Typos: \"thực\"."
-  },
-  "AgedPayables": {
-    "value": "Khoản phải trả dài hạn",
-    "note": "Aged Receivables / Aged Payables → \"Khoản phải thu dài hạn\" / \"Khoản phải trả dài hạn\": Long-term receivables / payables. Suggested: \"Tuổi nợ phải thu / phải trả\"."
-  },
-  "AgedReceivables": {
-    "value": "Khoản phải thu dài hạn",
-    "note": "Aged Receivables / Aged Payables → \"Khoản phải thu dài hạn\" / \"Khoản phải trả dài hạn\": Long-term receivables / payables. Suggested: \"Tuổi nợ phải thu / phải trả\"."
-  },
-  "Are_you_sure": {
-    "value": "Bạn có chắc chắn ?",
-    "note": "Are you sure? → \"Bạn có chắc chắn ?\": Typos."
-  },
-  "BankReconciliations": {
-    "value": "Phí Ngân hàng",
-    "note": "Reads as \"bank charges\", identical to the Bank charges account."
-  },
-  "BankRules": {
-    "value": "Phí chuyển khoản",
-    "note": "Reads as \"transfer fee\". \"Quy tắc ngân hàng\" (Edit Bank Rule is \"Chỉnh sửa quy tắc ngân hàng\")."
-  },
-  "BillOfMaterials": {
-    "value": "Hóa đơn nguyên vật liệu",
-    "note": "\"hóa đơn\" is an invoice. Suggested: \"Định mức nguyên vật liệu\"."
-  },
   "By": {
     "value": "Bởi",
     "note": "Net / By → \"Tiền thực nhận\" / \"Bởi\": \"take-home pay\" / \"by someone\"."
   },
-  "CapitalAccountsSummary": {
-    "value": "Báo Cáo Chuyển Đổi Tài Khoản Vốn",
-    "note": "Capital Accounts Summary → \"Báo Cáo Chuyển Đổi Tài Khoản Vốn\": the same wrong \"conversion\"."
-  },
   "ClearedBalance": {
     "value": "Số dư đã thanh toán",
     "note": "Cleared balance → \"Số dư đã thanh toán\": reads as \"paid balance\"."
-  },
-  "ConsiderationReceived": {
-    "value": "Đã nhận xét",
-    "note": "Reads as \"commented\". Suggested: \"Số tiền thu được\"."
-  },
-  "Contribution": {
-    "value": "Đóng góp bởi nhân viên",
-    "note": "Reads as \"contributed by the employee\", but it is the employer's contribution."
-  },
-  "ControlAccount": {
-    "value": "Điều khiển tài khoản",
-    "note": "A verb phrase, \"to control the account\". \"Tài khoản kiểm soát\" (as in Control Accounts)."
-  },
-  "CostOfSales": {
-    "value": "Chi phí bán hàng",
-    "note": "Selling expenses. Suggested: \"Giá vốn hàng bán\"."
-  },
-  "CreditNotes": {
-    "value": "Trả hàng",
-    "note": "Credit Notes / Debit Notes → \"Trả hàng\" / \"Trả hàng nhập\": Reads as \"returns\". The singulars are \"Giấy báo có\" / \"Phiếu ghi nợ\"."
-  },
-  "CustomReports": {
-    "value": "Tùy chỉnh báo cáo",
-    "note": "Custom Reports → \"Tùy chỉnh báo cáo\": reads as \"customise the report\"."
-  },
-  "DebitNotes": {
-    "value": "Trả hàng nhập",
-    "note": "Credit Notes / Debit Notes → \"Trả hàng\" / \"Trả hàng nhập\": Reads as \"returns\". The singulars are \"Giấy báo có\" / \"Phiếu ghi nợ\"."
-  },
-  "Drawings": {
-    "value": "Rút sec",
-    "note": "Drawings → \"Rút sec\": reads as \"cheque withdrawal\". Suggested: \"Rút vốn\"."
-  },
-  "ExactAmount": {
-    "value": "Số tiền chính các",
-    "note": "Exact amount → \"Số tiền chính các\": Typos: \"chính xác\"."
-  },
-  "ExcludeFromCopyingOrCloning": {
-    "value": "Loại trừ khỏi sao chép hoặc sao chép",
-    "note": "Exclude from copying or cloning → \"Loại trừ khỏi sao chép hoặc sao chép\": Typos."
-  },
-  "FixedAssetsLossOnDisposal": {
-    "value": "Tài sản cố định - thanh lý",
-    "note": "Fixed assets - loss on disposal → \"Tài sản cố định - thanh lý\": drops \"loss\"."
   },
   "ForecastProfitAndLossStatement": {
     "value": "Dự báo Báo cáo Lợi nhuận và Thua lỗ",
@@ -91,33 +15,13 @@
     "value": "Giao nhận",
     "note": "Freight-in → \"Giao nhận\": reads as \"delivery and receipt\"."
   },
-  "FundsContributed": {
-    "value": "Góp quỹ",
-    "note": "Reads as \"contribute to a fund\". Suggested: \"Vốn góp\"."
-  },
   "HasWhere": {
     "value": "Ở đâu",
     "note": "Where → \"Ở đâu\": reads as \"at what place\"."
   },
-  "IntangibleAssetsAccumulatedAmortization": {
-    "value": "Khấu hao lũy kế tài sản vô hình,",
-    "note": "Intangible assets, accumulated amortization → \"Khấu hao lũy kế tài sản vô hình,\": Broken strings: trailing comma."
-  },
-  "Intangible_asset": {
-    "value": "Tài sản cố định",
-    "note": "Reads as \"fixed asset\". \"Tài sản vô hình\" (as in the Intangible Assets tab)."
-  },
-  "InventoryKits": {
-    "value": "Hạng mục tồn kho",
-    "note": "Reads as \"inventory category\" (Inventory kit is \"Bộ tồn kho\")."
-  },
   "InventoryValueSummary": {
     "value": "Luân chuyển hàng tồn kho- giá trị",
     "note": "Inventory Value Summary → \"Luân chuyển hàng tồn kho- giá trị\": Broken strings."
-  },
-  "IssueDate": {
-    "value": "Ngày mua hàng",
-    "note": "Reads as \"purchase date\". Suggested: \"Ngày phát hành\"."
   },
   "Manual": {
     "value": "Sách hướng dẫn",
@@ -135,18 +39,6 @@
     "value": "Chưa bao giờ",
     "note": "Never → \"Chưa bao giờ\": reads as \"never yet\"."
   },
-  "NewBankReconciliation": {
-    "value": "Phí ngân hàng mới",
-    "note": "The singular Bank Reconciliation → \"Đối chiếu ngân hàng\" is right."
-  },
-  "NewWithholdingTaxReceipt": {
-    "value": "Biên lai Thuế Tạm Thu mới",
-    "note": "New Withholding Tax Receipt → \"Biên lai Thuế Tạm Thu mới\": another wording."
-  },
-  "Port": {
-    "value": "Cổng TCP/ IP",
-    "note": "Port → \"Cổng TCP/ IP\": Typos."
-  },
   "ProfitAndLossStatement": {
     "value": "Báo cáo thu nhập",
     "note": "The profit and loss statement is named three different ways across these labels."
@@ -163,40 +55,8 @@
     "value": "Nhóm Báo cáo Lợi nhuận và Thua lỗ",
     "note": "The profit and loss statement is named three different ways across these labels."
   },
-  "RealizedInvestmentGainsLosses": {
-    "value": "Lợi nhuận vốn từ đầu tư",
-    "note": "Drops \"realized\" and the losses."
-  },
-  "ReportTransformation": {
-    "value": "Báo báo chuyển đổi",
-    "note": "Report Transformation → \"Báo báo chuyển đổi\": Typos."
-  },
-  "StartingBalance": {
-    "value": "Bắt đầu cân đối",
-    "note": "Meaningless. \"Số dư đầu kỳ\" (as in Starting Balances)."
-  },
-  "StatementBalance": {
-    "value": "Số dư",
-    "note": "Statement balance → \"Số dư\": drops \"statement\"."
-  },
-  "StatementOfChangesInEquity": {
-    "value": "Báo Cáo Chuyển Đổi Giá Trị Tài Sản",
-    "note": "Reads as \"asset value conversion report\". Suggested: \"Báo cáo thay đổi vốn chủ sở hữu\"."
-  },
   "Suspense": {
     "value": "Đang đợi",
     "note": "Reads as \"waiting\". Suggested: \"Tài khoản tạm treo\"."
-  },
-  "UncategorizedReceipts": {
-    "value": "Hóa đơn không được phân loại",
-    "note": "Says \"invoices\". Suggested: \"Phiếu thu chưa phân loại\"."
-  },
-  "WithholdingTaxPayable": {
-    "value": "Thuế thu nhập chịu trách nhiệm nộp",
-    "note": "Reads as \"income tax one is responsible for paying\". Suggested: \"Thuế khấu trừ phải nộp\"."
-  },
-  "WithholdingTaxReceipts": {
-    "value": "Biên lai thuế TNCN",
-    "note": "Withholding Tax Receipts → \"Biên lai thuế TNCN\": names personal income tax."
   }
 }

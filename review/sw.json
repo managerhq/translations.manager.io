@@ -1,35 +1,11 @@
 {
-  "Accepted": {
-    "value": "Kubaliwa",
-    "note": "Paid / Accepted / Paid by → \"Lipwa\" / \"Kubaliwa\" / \"Lipwa na\": Bare verb stems."
-  },
   "AccrualBasis": {
     "value": "Taarifa kwa Mfumo wa Malipo ya Mbele",
     "note": "Reads as \"report on the prepayment system\"."
   },
-  "AdjustedClosingBalanceAsPerBank": {
-    "value": "Sawa na salio la kufunga kulingana na taarifa ya benki",
-    "note": "Reads as \"equal to the closing balance\"."
-  },
-  "Alias": {
-    "value": "Jina la utani",
-    "note": "Alias → \"Jina la utani\": reads as \"nickname\"."
-  },
-  "AvailableCredit": {
-    "value": "Deni lililopo",
-    "note": "Available credit → \"Deni lililopo\": reads as \"existing debt\"."
-  },
   "BatchRecode": {
     "value": "Rekodi wa kundi",
     "note": "Batch Recode → \"Rekodi wa kundi\": meaningless."
-  },
-  "BatchUpdate": {
-    "value": "Ingiza miamala kwa mkupuo",
-    "note": "Batch Update → \"Ingiza miamala kwa mkupuo\": reads as \"enter transactions in bulk\"."
-  },
-  "BillOfMaterials": {
-    "value": "Ankara ya bidhaa",
-    "note": "Bill of materials → \"Ankara ya bidhaa\": reads as \"invoice\"."
   },
   "BillableExpenses": {
     "value": "Ankara ya matumizi",
@@ -39,173 +15,33 @@
     "value": "Muda wa kushughulikia ankara ya malipo",
     "note": "Reads as \"time for handling the invoice\"."
   },
-  "Budget": {
-    "value": "Makisio",
-    "note": "Budget → \"Makisio\": reads as \"estimates\"."
-  },
-  "CashAndCashEquivalents": {
-    "value": "Fedha taslimu na usawa",
-    "note": "Cash & cash equivalents → \"Fedha taslimu na usawa\": reads as \"cash and equality\"."
-  },
   "ChartOfAccounts": {
     "value": "Jedwali la Kasma",
     "note": "\"kasma\" is a budget vote, used here both for accounts and for every kind of code. Suggested for the chart: \"Jedwali la akaunti\"."
-  },
-  "Cleared": {
-    "value": "Imeondolewa",
-    "note": "Cleared → \"Imeondolewa\": reads as \"removed\"."
-  },
-  "Clone": {
-    "value": "Bonyeza hapo kutekeleza",
-    "note": "Clone → \"Bonyeza hapo kutekeleza\": reads as \"click there to execute\"."
   },
   "Code": {
     "value": "Kasma",
     "note": "\"kasma\" is a budget vote, used here both for accounts and for every kind of code. Suggested for the chart: \"Jedwali la akaunti\"."
   },
-  "ComingDue": {
-    "value": "Inakaribia kuisha muda",
-    "note": "Coming due → \"Inakaribia kuisha muda\": reads as \"about to expire\"."
-  },
-  "ConsiderationReceived": {
-    "value": "Makadirio yaliyopokelewa",
-    "note": "Consideration received → \"Makadirio yaliyopokelewa\": reads as \"estimates received\"."
-  },
-  "Copy_to_clipboard": {
-    "value": "Nakili miamala iliyoletwa kwa pamoja ipeleke eneo maalum",
-    "note": "Reads as \"copy the transactions brought together and send them to a special area\"."
-  },
-  "Credit": {
-    "value": "Mtoe",
-    "note": "Credit → \"Mtoe\": reads as \"take out\"."
-  },
-  "CreditLimit": {
-    "value": "Ukomo wa madeni",
-    "note": "Credit limit → \"Ukomo wa madeni\": reads as \"limit of debts\"."
-  },
-  "CustomButtons": {
-    "value": "Vitufe maalum",
-    "note": "Newly translated with low confidence."
-  },
   "CustomCreditNoteTitle": {
     "value": "Kichwa cha noti ya mkopo maalum",
     "note": "Reads as \"loan note\". Suggested: \"Hati ya krediti\" / \"Hati ya debiti\"."
-  },
-  "CustomDepreciationExpenseAccount": {
-    "value": "Akaunti ya gharama ya uharibifu wa desturi",
-    "note": "Custom depreciation expense account → \"Akaunti ya gharama ya uharibifu wa desturi\": reads as \"damage of customs\"."
-  },
-  "CustomExpenseAccount": {
-    "value": "Akaunti ya kawaida ya matumizi",
-    "note": "Custom income account / Custom expense account → \"Akaunti ya kawaida ya mapato\" / \"Akaunti ya kawaida ya matumizi\": Reads as \"ordinary\", the opposite of custom."
-  },
-  "CustomIncomeAccount": {
-    "value": "Akaunti ya kawaida ya mapato",
-    "note": "Custom income account / Custom expense account → \"Akaunti ya kawaida ya mapato\" / \"Akaunti ya kawaida ya matumizi\": Reads as \"ordinary\", the opposite of custom."
-  },
-  "CustomReports": {
-    "value": "Taarifa za kiujumla",
-    "note": "Custom Reports → \"Taarifa za kiujumla\": reads as \"general reports\"."
-  },
-  "CustomThemes": {
-    "value": "Mandhari maalum",
-    "note": "Newly translated with low confidence."
-  },
-  "CustomTitle": {
-    "value": "Utaratibu wa maelekezo",
-    "note": "Custom title → \"Utaratibu wa maelekezo\": reads as \"procedure of instructions\"."
-  },
-  "Customize": {
-    "value": "Ongeza Ujuzi",
-    "note": "Customize → \"Ongeza Ujuzi\": reads as \"increase knowledge\"."
-  },
-  "Debit": {
-    "value": "Deni",
-    "note": "Debit → \"Deni\": reads as \"debt\"."
   },
   "DebitNotes": {
     "value": "Hati za wadai",
     "note": "Reads as \"wadai\" (creditors) and \"wadaiwa\" (debtors) swap between singular and plural, so the Debit Notes tab carries the wording of the Credit Note."
   },
-  "Delivered": {
-    "value": "Iliyotolewa",
-    "note": "Delivered → \"Iliyotolewa\": bare verb stems."
-  },
-  "Discrepancy": {
-    "value": "Ingizo lisilo sahihi",
-    "note": "Discrepancy → \"Ingizo lisilo sahihi\": reads as \"incorrect entry\"."
-  },
   "DisposalDate": {
     "value": "Tarehe ya mauzo",
     "note": "Date of disposal → \"Tarehe ya mauzo\": reads as \"date of sale\"."
-  },
-  "Disposed": {
-    "value": "Imetupwa",
-    "note": "Disposed → \"Imetupwa\": reads as \"thrown away\"."
-  },
-  "DueDate": {
-    "value": "Kabla ya Tarehe",
-    "note": "Due date → \"Kabla ya Tarehe\": reads as \"before date\"."
-  },
-  "EmailSettings": {
-    "value": "Uundaji wa barua pepe",
-    "note": "Email Settings → \"Uundaji wa barua pepe\": reads as \"creating email\"."
-  },
-  "EmailTemplates": {
-    "value": "Madodoso ya Barua pepe",
-    "note": "Email Templates → \"Madodoso ya Barua pepe\": reads as \"questionnaires\"."
   },
   "Extensions": {
     "value": "Upanuzi",
     "note": "\"expansion\" but Extension → \"Ugani\"."
   },
-  "FinishedInventoryItem": {
-    "value": "Bidhaa iliyoisha",
-    "note": "Finished item → \"Bidhaa iliyoisha\": reads as \"item that ran out\"."
-  },
   "FixedAssetsLossOnDisposal": {
     "value": "Hasara ya kuharibika - Rasilimali ya Kudumu",
     "note": "Fixed assets - loss on disposal → \"Hasara ya kuharibika - Rasilimali ya Kudumu\": reads as \"loss from breaking down\"."
-  },
-  "Footers": {
-    "value": "Vijisicho",
-    "note": "Not a word, Footer → \"Sehemu ya chini\", New Footer → \"Mguu Mpya\" (\"new leg\")."
-  },
-  "FormDefaults": {
-    "value": "Fomu zilizopendekezwa",
-    "note": "Form Defaults → \"Fomu zilizopendekezwa\": reads as \"recommended forms\"."
-  },
-  "FreightIn": {
-    "value": "Bidhaa zilizosafirishwa toka ughaibuni",
-    "note": "Freight-in → \"Bidhaa zilizosafirishwa toka ughaibuni\": reads as \"goods shipped from abroad\"."
-  },
-  "GroupsToCollapse": {
-    "value": "Makundi ya kuporomoka",
-    "note": "Groups to collapse → \"Makundi ya kuporomoka\": reads as \"groups to fall down\"."
-  },
-  "HasOrderBy": {
-    "value": "Agiza kwa",
-    "note": "Order by → \"Agiza kwa\": \"order\" as in command."
-  },
-  "HasWhere": {
-    "value": "Wapi",
-    "note": "Where → \"Wapi\": the question word."
-  },
-  "InventoryCostCorrection": {
-    "value": "Marekebisho ya Gharama za Hisa",
-    "note": "Inventory Cost Correction → \"Marekebisho ya Gharama za Hisa\": \"hisa\" are shares."
-  },
-  "InventoryCostingCalculationWorksheet": {
-    "value": "Laha ya Kukokotoa Gharama za Hesabu",
-    "note": "Inventory Costing Calculation Worksheet → \"Laha ya Kukokotoa Gharama za Hesabu\": and."
-  },
-  "InventoryProfitMargin": {
-    "value": "Faida halisi itokanayo na bidhaa",
-    "note": "Inventory Profit Margin → \"Faida halisi itokanayo na bidhaa\": reads as \"net profit from goods\"."
-  },
-  "InventoryUnitCosts": {
-    "value": "Gharama za Kitengo cha Hisa",
-    "note": "Inventory Unit Costs → \"Gharama za Kitengo cha Hisa\": \"hisa\" are shares."
   },
   "InventoryWriteOffs": {
     "value": "Bidhaa zilizoharibika",
@@ -214,14 +50,6 @@
   "ItemCode": {
     "value": "Nambari ya kasma",
     "note": "\"kasma\" is a budget vote, used here both for accounts and for every kind of code. Suggested for the chart: \"Jedwali la akaunti\"."
-  },
-  "LastBankReconciliation": {
-    "value": "Marekebisho ya Mwisho ya Benki",
-    "note": "Last Bank Reconciliation → \"Marekebisho ya Mwisho ya Benki\": reads as \"corrections\"."
-  },
-  "Late_Payment_Fees": {
-    "value": "Malipo ya ada yaliyocheleweshwa",
-    "note": "Reads as \"payments of the fee that were delayed\"."
   },
   "Manual": {
     "value": "Mwongozo",
@@ -235,73 +63,17 @@
     "value": "Halisi",
     "note": "Net → \"Halisi\": reads as \"real\"."
   },
-  "NewCustomButton": {
-    "value": "Kitufe kipya maalum",
-    "note": "Newly translated with low confidence."
-  },
   "NewInventoryWriteOff": {
     "value": "Futa Bidhaa nyingine",
     "note": "New Write-off → \"Futa Bidhaa nyingine\": reads as \"delete another item\"."
-  },
-  "NewRecurringSalesInvoice": {
-    "value": "Ongeza utumaji wa haraka wa ankara ya mauzo",
-    "note": "Reads as \"add quick sending of a sales invoice\"."
-  },
-  "ObscureMode": {
-    "value": "Hali Isiyoeleweka",
-    "note": "Reads as \"state that is not understood\"."
-  },
-  "Paid": {
-    "value": "Lipwa",
-    "note": "Paid / Accepted / Paid by → \"Lipwa\" / \"Kubaliwa\" / \"Lipwa na\": Bare verb stems."
-  },
-  "PaidBy": {
-    "value": "Lipwa na",
-    "note": "Paid / Accepted / Paid by → \"Lipwa\" / \"Kubaliwa\" / \"Lipwa na\": Bare verb stems."
-  },
-  "PartiallyInvoiced": {
-    "value": "Imeanzishwa Sehemu",
-    "note": "Partially Invoiced → \"Imeanzishwa Sehemu\": bare verb stems."
   },
   "Port": {
     "value": "Utambulisho maalum_Port",
     "note": "Contains an underscore and what looks like a gloss beside the English term."
   },
-  "PurchaseQuote": {
-    "value": "Uagizaji wa bidhaa za kununuliwa",
-    "note": "Purchase Quote / Purchase Quotes → \"Uagizaji wa bidhaa za kununuliwa\" / \"Maagizo ya bidhaa za kununuliwa\": Reads as a purchase order. Suggested: \"Nukuu ya bei ya manunuzi\"."
-  },
-  "PurchaseQuotes": {
-    "value": "Maagizo ya bidhaa za kununuliwa",
-    "note": "Purchase Quote / Purchase Quotes → \"Uagizaji wa bidhaa za kununuliwa\" / \"Maagizo ya bidhaa za kununuliwa\": Reads as a purchase order. Suggested: \"Nukuu ya bei ya manunuzi\"."
-  },
-  "QtyOwned": {
-    "value": "Idadi ya bidhaa zitakazokuwepo",
-    "note": "Reads as \"number of goods that will be present\"."
-  },
-  "QtyReserved": {
-    "value": "Kiasi kilichohifadhiwa",
-    "note": "Qty reserved → \"Kiasi kilichohifadhiwa\": reads as \"stored\"."
-  },
-  "RealizedInvestmentGainsLosses": {
-    "value": "Faida za mtaji kwenye uwekezaji",
-    "note": "Drops \"realized\" and the losses."
-  },
-  "ReorderPoint": {
-    "value": "Sehemu ya Upangaji upya",
-    "note": "Reorder point → \"Sehemu ya Upangaji upya\": reads as \"place of rearranging\"."
-  },
-  "Repairs_and_maintenance": {
-    "value": "Matengenezo na vifaa",
-    "note": "Repairs and maintenance → \"Matengenezo na vifaa\": reads as \"repairs and equipment\"."
-  },
   "ReverseCharged": {
     "value": "Rejea malipo",
     "note": "Reverse charged → \"Rejea malipo\": reads as \"refer to payment\"."
-  },
-  "Role": {
-    "value": "Wajibu",
-    "note": "Role → \"Wajibu\": reads as \"duty\"."
   },
   "Rounding": {
     "value": "Makadirio",
@@ -315,45 +87,13 @@
     "value": "Ingizo lisilojulikana",
     "note": "Suspense → \"Ingizo lisilojulikana\": reads as \"unknown entry\"."
   },
-  "Tabs": {
-    "value": "Vitenganishi",
-    "note": "Tabs → \"Vitenganishi\": reads as \"separators\". Suggested: \"Vichupo\"."
-  },
   "TaxCode": {
     "value": "Kasma ya kodi",
     "note": "\"kasma\" is a budget vote, used here both for accounts and for every kind of code. Suggested for the chart: \"Jedwali la akaunti\"."
   },
-  "TaxableSalesPerCustomer": {
-    "value": "Tozo la kodi ya mauzo kwa mteja",
-    "note": "Reads as \"sales tax charge per customer\"."
-  },
-  "Total_debits": {
-    "value": "Jumla ya Mpe",
-    "note": "A third word while Total credits → \"Jumla ya Mtoe\". None are accounting terms. Suggested: \"Debiti\" / \"Krediti\"."
-  },
-  "Undo": {
-    "value": "Ahirisha ulichofanya",
-    "note": "Undo → \"Ahirisha ulichofanya\": reads as \"postpone what you did\"."
-  },
   "UnitCost": {
     "value": "Gharama ya kila kitengo",
     "note": "Unit cost → \"Gharama ya kila kitengo\": \"kitengo\" is a department."
-  },
-  "UnitName": {
-    "value": "Jina la Kundi la Bidhaa",
-    "note": "Reads as \"name of the group of goods\"."
-  },
-  "UnitPrice": {
-    "value": "Gharama kwa kimoja",
-    "note": "Unit price → \"Gharama kwa kimoja\": reads as \"cost\", not price."
-  },
-  "ValidFor": {
-    "value": "Imara kwa",
-    "note": "Valid for → \"Imara kwa\": reads as \"sturdy for\"."
-  },
-  "WithholdingTaxPayable": {
-    "value": "Kodi ya k withholding inayolipwa",
-    "note": "Withholding tax payable → \"Kodi ya k withholding inayolipwa\": broken, half English."
   },
   "XXX_Cr": {
     "value": "{0} Mtoe_Cr",

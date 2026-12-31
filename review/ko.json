@@ -7,30 +7,6 @@
     "value": "취득 비용",
     "note": "Unit cost / Average cost / Total cost / Acquisition cost → \"단위 비용\" / \"평균 비용\" / \"총 비용\" / \"취득 비용\": \"비용\" is an expense; cost is \"원가\". Also Inventory - cost → \"재고 - 비용\", Inventory Cost Correction → \"재고 비용 수정\"."
   },
-  "Advisors": {
-    "value": "자문가",
-    "note": "Newly translated; \"어드바이저\" may be more natural."
-  },
-  "AgedPayables": {
-    "value": "외상매입금",
-    "note": "Aged Receivables / Aged Payables → \"외상매출금\" / \"외상매입금\": The account names; the ageing is lost. Suggested: \"채권 / 채무 연령 분석\"."
-  },
-  "AgedReceivables": {
-    "value": "외상매출금",
-    "note": "Aged Receivables / Aged Payables → \"외상매출금\" / \"외상매입금\": The account names; the ageing is lost. Suggested: \"채권 / 채무 연령 분석\"."
-  },
-  "AlsoActsAsDeliveryNote": {
-    "value": "배송 명세서로도 사용됩니다.",
-    "note": "With a full stop and a different noun (Delivery Note is \"배송노트\")."
-  },
-  "AmortizationEntries": {
-    "value": "상각분 개입",
-    "note": "Garbled (\"개입\" is intervention). Suggested: \"상각 분개\"."
-  },
-  "AmortizationEntry": {
-    "value": "상각분 개별 기록",
-    "note": "Garbled (\"개입\" is intervention). Suggested: \"상각 분개\"."
-  },
   "AverageCost": {
     "value": "평균 비용",
     "note": "Unit cost / Average cost / Total cost / Acquisition cost → \"단위 비용\" / \"평균 비용\" / \"총 비용\" / \"취득 비용\": \"비용\" is an expense; cost is \"원가\". Also Inventory - cost → \"재고 - 비용\", Inventory Cost Correction → \"재고 비용 수정\"."
@@ -39,153 +15,29 @@
     "value": "에 의해",
     "note": "Net / By → \"순수\" / \"에 의해\": \"pure\" / \"by someone\"."
   },
-  "CanHavePendingTransactions": {
-    "value": "보류 중인 거래가 있을 수 있습니다",
-    "note": "Dictionary forms and sentences as labels."
-  },
-  "CostOfSales": {
-    "value": "판매 비용",
-    "note": "Cost of sales → \"판매 비용\": selling expenses. Suggested: \"매출원가\"."
-  },
-  "Credit": {
-    "value": "신용",
-    "note": "Creditworthiness. The ledger side is \"대변\" (Debit is \"차변\")."
-  },
-  "DirectMethod": {
-    "value": "직접적인 방법",
-    "note": "Direct method / Indirect method → \"직접적인 방법\" / \"간접적인 방법\": \"직접법\" / \"간접법\"."
-  },
-  "DueDate": {
-    "value": "납기일",
-    "note": "A delivery deadline. Suggested: \"지급 기한\"."
-  },
-  "EnforceMultifactorAuthentication": {
-    "value": "다요소 인증을 강제하다",
-    "note": "Dictionary forms and sentences as labels."
-  },
-  "FinancingActivities": {
-    "value": "재정 활동",
-    "note": "Operating activities / Financing activities → \"운영 활동\" / \"재정 활동\": The cash flow terms are \"영업활동\" / \"재무활동\"."
-  },
-  "FirstInFirstOut": {
-    "value": "선입선출 (First in, first out)",
-    "note": "First in, first out → \"선입선출 (First in, first out)\": English left in."
-  },
   "FixedAssetsAccumulatedDepreciation": {
     "value": "고정자산감가상각충당금",
     "note": "Fixed assets, accumulated depreciation → \"고정자산감가상각충당금\": an allowance. Suggested: \"감가상각누계액\"."
-  },
-  "FreightIn": {
-    "value": "배송비",
-    "note": "Freight-in → \"배송비\": delivery charge."
-  },
-  "HasOrderBy": {
-    "value": "주문 기준…",
-    "note": "Order by → \"주문 기준…\": A purchase order."
-  },
-  "HasWhere": {
-    "value": "어디에…",
-    "note": "Reads as \"at what place\". Query words translated literally."
-  },
-  "Hide": {
-    "value": "숨기다",
-    "note": "Dictionary forms and sentences as labels."
-  },
-  "History": {
-    "value": "역사",
-    "note": "History as a school subject. Suggested: \"변경 기록\"."
-  },
-  "Hours": {
-    "value": "시",
-    "note": "Hours → \"시\": O'clock. Suggested: \"시간\"."
-  },
-  "IfBankAccountIs": {
-    "value": "은행 계좌가 있다면:",
-    "note": "Reads as \"if there is a bank account\"."
   },
   "Impersonate": {
     "value": "역할을 하다",
     "note": "Impersonate → \"역할을 하다\": reads as \"to play a role\"."
   },
-  "IndirectMethod": {
-    "value": "간접적인 방법",
-    "note": "Direct method / Indirect method → \"직접적인 방법\" / \"간접적인 방법\": \"직접법\" / \"간접법\"."
-  },
-  "IntangibleAssetsAmortization": {
-    "value": "무형 자산 - 감가 상각",
-    "note": "Intangible assets - amortization → \"무형 자산 - 감가 상각\": depreciation. Suggested: \"상각\"."
-  },
-  "IssueDate": {
-    "value": "청구일자",
-    "note": "Issue date → \"청구일자\": billing date. Suggested: \"발행일\"."
-  },
   "JournalEntries": {
     "value": "분개장",
     "note": "Journal Entry / Journal Entries → \"분개장\": The journal book; an entry is \"분개\"."
-  },
-  "JournalEntry": {
-    "value": "분개장",
-    "note": "Journal Entry / Journal Entries → \"분개장\": The journal book; an entry is \"분개\"."
-  },
-  "Line": {
-    "value": "선",
-    "note": "A drawn line (Lines → \"라인\")."
-  },
-  "Manual": {
-    "value": "매뉴얼",
-    "note": "Manual → \"매뉴얼\": A handbook."
-  },
-  "MoreThan": {
-    "value": "이상",
-    "note": "Means \"or more\"; misleads in bank rule conditions. Suggested: \"초과\"."
-  },
-  "MultipleRates": {
-    "value": "다중 요금",
-    "note": "Multiple rates → \"다중 요금\": fees."
-  },
-  "Name": {
-    "value": "성명",
-    "note": "A person's full name; accounts, items and reports need \"이름\"."
   },
   "Net": {
     "value": "순수",
     "note": "Net / By → \"순수\" / \"에 의해\": \"pure\" / \"by someone\"."
   },
-  "Never": {
-    "value": "결코",
-    "note": "Never → \"결코\": A bare suffix."
-  },
-  "ObsoleteFeatures": {
-    "value": "무용지물 기능",
-    "note": "Obsolete Features → \"무용지물 기능\": \"useless\": literal."
-  },
-  "OperatingActivities": {
-    "value": "운영 활동",
-    "note": "Operating activities / Financing activities → \"운영 활동\" / \"재정 활동\": The cash flow terms are \"영업활동\" / \"재무활동\"."
-  },
   "Rate": {
     "value": "률",
     "note": "Rate → \"률\": A bare suffix."
   },
-  "RealizedInvestmentGainsLosses": {
-    "value": "투자로 얻은 자본 이득",
-    "note": "Drops \"realized\" and the losses."
-  },
-  "Reference": {
-    "value": "참고사항",
-    "note": "Reference → \"참고사항\": remarks. Suggested: \"참조 번호\"."
-  },
   "ShareOfProfit": {
     "value": "이익배당금",
     "note": "Share of profit → \"이익배당금\": A dividend."
-  },
-  "ShowTotalsForThePeriod": {
-    "value": "기간 동안의 총합을 보여주세요",
-    "note": "Dictionary forms and sentences as labels."
-  },
-  "Suspense": {
-    "value": "미정계좌?",
-    "note": "The question mark is in the label, and \"계좌\" is a bank account. Suggested: \"가계정\"."
   },
   "TotalCost": {
     "value": "총 비용",

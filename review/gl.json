@@ -1,39 +1,11 @@
 {
-  "AccrualBasis": {
-    "value": "Réxime de competencia",
-    "note": "A Brazilian term. Suggested: \"Criterio de devindicación\"."
-  },
-  "AgedReceivables": {
-    "value": "Recebíveis antigos",
-    "note": "Portuguese, Aged Payables → \"Deudas antigas\" (Spanish \"deudas\"): \"old\", not aged. Suggested: \"Antigüidade das contas a cobrar\" / \"Antigüidade das contas a pagar\"."
-  },
-  "BillOfMaterials": {
-    "value": "Factura de materiais",
-    "note": "\"factura\" is an invoice. Suggested: \"Lista de materiais\"."
-  },
-  "CashBasis": {
-    "value": "Réxime de caixa",
-    "note": "But Show balances on cash basis → \"Amosar saldos na base de efectivo\"."
-  },
   "Cleared": {
     "value": "Resolto",
     "note": "Reads as \"solved\"; yet Cleared balance → \"Saldo liquidado\"."
   },
-  "ClosingBalance": {
-    "value": "Balance de cerre",
-    "note": "? / Closing balance → \"Balance de apertura\" / \"Balance de cerre\": Suggested: \"Saldo de apertura\" / \"Saldo de peche\"."
-  },
-  "Equity": {
-    "value": "Capital",
-    "note": "Reads as share capital and clashes with the capital accounts. Suggested: \"Patrimonio neto\"."
-  },
   "FreightIn": {
     "value": "Gastos de envío",
     "note": "Reads as outbound shipping costs."
-  },
-  "General_ledger": {
-    "value": "Borde xeral",
-    "note": "Reads as \"general edge\", nonsense. Suggested: \"Libro maior\" (General Ledger Summary is \"Resume xeral da contabilidade\")."
   },
   "Impersonate": {
     "value": "Impersonar",
@@ -47,37 +19,9 @@
     "value": "Liquidación negativa de inventario",
     "note": "Reads \"negative settlement of inventory\"."
   },
-  "NewRecurringSalesQuote": {
-    "value": "Nova cita de vendas recorrentes",
-    "note": "New Recurring Sales Quote → \"Nova cita de vendas recorrentes\": \"cita\" is an appointment."
-  },
-  "NewSalesQuote": {
-    "value": "Nova liña de producto",
-    "note": "New Sales Quote → \"Nova liña de producto\": reads as \"new product line\"."
-  },
   "ObscureMode": {
     "value": "Modo Oscuro",
     "note": "Reads as dark mode, a different feature; \"oscuro\" is also Spanish."
-  },
-  "Payee": {
-    "value": "Pagado",
-    "note": "Means \"paid\", and is identical to the status Paid → \"Pagado\". Suggested: \"Beneficiario\"."
-  },
-  "Quote": {
-    "value": "Nota",
-    "note": "Sales Quote / Sales Quotes / Quote → \"Nota de venta\" / \"Notas de venta\" / \"Nota\": A \"sales note\". Suggested: \"Orzamento de venda\" (Purchase Quote is already \"Orzamento de compra\")."
-  },
-  "ReverseCharged": {
-    "value": "Carga inversa",
-    "note": "The usual term is \"Inversión do suxeito pasivo\"."
-  },
-  "SalesQuote": {
-    "value": "Nota de venta",
-    "note": "Sales Quote / Sales Quotes / Quote → \"Nota de venta\" / \"Notas de venta\" / \"Nota\": A \"sales note\". Suggested: \"Orzamento de venda\" (Purchase Quote is already \"Orzamento de compra\")."
-  },
-  "SalesQuotes": {
-    "value": "Notas de venta",
-    "note": "Sales Quote / Sales Quotes / Quote → \"Nota de venta\" / \"Notas de venta\" / \"Nota\": A \"sales note\". Suggested: \"Orzamento de venda\" (Purchase Quote is already \"Orzamento de compra\")."
   },
   "Suspense": {
     "value": "Temporal",
@@ -86,13 +30,5 @@
   "TotalRate": {
     "value": "Paso a través (100%)",
     "note": "Pass-through (100%) → \"Paso a través (100%)\": word for word, meaningless."
-  },
-  "TrialBalance": {
-    "value": "Balance de proba",
-    "note": "Trial Balance → \"Balance de proba\": Suggested: \"Balance de comprobación\"."
-  },
-  "Vacuum": {
-    "value": "Vacío",
-    "note": "Spanish for \"empty\". Suggested: \"Compactar\"."
   }
 }

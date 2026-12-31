@@ -3,18 +3,6 @@
     "value": "العملاء",
     "note": "Accounts receivable / ? → \"العملاء\" / \"الموردون\": Identical to the Customers / Suppliers tabs. Standard: «الذمم المدينة» / «الذمم الدائنة» (Manager uses these in the aged reports). Reported by every translator."
   },
-  "ActualBalance": {
-    "value": "الرصيد الحالي",
-    "note": "Actual balance → \"الرصيد الحالي\": reads as \"current balance\"."
-  },
-  "BatchOperations": {
-    "value": "إنشاء دفعة",
-    "note": "Batch Operations → \"إنشاء دفعة\": identical to Batch Create."
-  },
-  "BillOfMaterials": {
-    "value": "فاتورة مواد التصنيع",
-    "note": "Bill of materials → \"فاتورة مواد التصنيع\": reads as \"invoice\"; standard «قائمة المواد»."
-  },
   "Cleared": {
     "value": "مدفوع",
     "note": "Cleared → \"مدفوع\": reads as \"paid\"."
@@ -26,10 +14,6 @@
   "Earnings": {
     "value": "العوائد",
     "note": "Earnings → \"العوائد\": reads as \"yields\"; usual «الاستحقاقات»."
-  },
-  "EnforceMultifactorAuthentication": {
-    "value": "فرض المصادقة",
-    "note": "Enforce multi-factor authentication → \"فرض المصادقة\": drops \"multi-factor\"."
   },
   "ExpenseClaim": {
     "value": "مصروفات عهدة نقدية",
@@ -51,24 +35,8 @@
     "value": "اسم الحقل",
     "note": "Label → \"اسم الحقل\": reads as \"field name\"."
   },
-  "OrderAmount": {
-    "value": "كمية الطلب",
-    "note": "Reads as \"order quantity\", but it is a money value."
-  },
-  "ProfitAndLossStatementGroup": {
-    "value": "تجميع مستويات الحسابات في قائمة الدخل",
-    "note": "Correct but much longer than the English; it is a column heading."
-  },
-  "QtyOnOrder": {
-    "value": "الكمية المعلقة",
-    "note": "Qty on order → \"الكمية المعلقة\": reads as \"pending quantity\"."
-  },
   "Themes": {
     "value": "الواجهات",
     "note": "Themes → \"الواجهات\": reads as \"interfaces\"."
-  },
-  "ValidFor": {
-    "value": "صالح حتى",
-    "note": "Reads as \"valid until\", but the field is a number of days."
   }
 }

@@ -1,55 +1,7 @@
 {
-  "AccountingMethod": {
-    "value": "Método contabilista",
-    "note": "Accounting method → \"Método contabilista\": reads as \"contabilístico\"."
-  },
-  "ActualBalance": {
-    "value": "Balanço Atual",
-    "note": "\"balanço\" is the balance sheet, \"atual\" is current. Suggested: \"Saldo real\"."
-  },
-  "AgedReceivables": {
-    "value": "Recebimentos por Vencimento",
-    "note": "\"recebimentos\" are receipts of money."
-  },
-  "Alias": {
-    "value": "Aliás",
-    "note": "Alias → \"Aliás\": means \"by the way\"."
-  },
-  "BatchRecode": {
-    "value": "Recode em Lote",
-    "note": "Batch Recode → \"Recode em Lote\": half English."
-  },
   "By": {
     "value": "Por",
     "note": "Net / By → \"Líquido\" / \"Por\": Wrong sense."
-  },
-  "Cleared": {
-    "value": "Validado",
-    "note": "The banking word is \"compensado\"."
-  },
-  "ClearedBalance": {
-    "value": "Saldo liberado",
-    "note": "The banking word is \"compensado\"."
-  },
-  "ClosingBalanceAsPerBalanceSheet": {
-    "value": "Saldo de fecho conforme balancete",
-    "note": "\"balancete\" is the trial balance."
-  },
-  "DisposedIntangibleAsset": {
-    "value": "Ativos fixos alienado",
-    "note": "Says fixed assets, bad agreement."
-  },
-  "EmployerContribution": {
-    "value": "Contribuição de funcionário",
-    "note": "Employer contribution → \"Contribuição de funcionário\": employee."
-  },
-  "ExpenseClaimsPayer": {
-    "value": "Sacado",
-    "note": "Payee / Payer → \"Sacador\" / \"Sacado\": Bill of exchange terms (drawer / drawee), and the wrong way round. Suggested: \"Beneficiário\" / \"Pagador\"."
-  },
-  "Fixed_assets_at_cost": {
-    "value": "Mais valias fixas, a custo",
-    "note": "\"mais-valias\" are capital gains. Suggested: \"Ativos fixos, ao custo\"."
   },
   "General_ledger": {
     "value": "Registos Gerais",
@@ -62,14 +14,6 @@
   "Layout": {
     "value": "Esboço",
     "note": "Layout → \"Esboço\": sketch."
-  },
-  "LiabilityAccount": {
-    "value": "Conta de Responsabilidade",
-    "note": "Liability account → \"Conta de Responsabilidade\": reads as \"Conta de passivo\"."
-  },
-  "LockDate": {
-    "value": "Bloquear Data",
-    "note": "A verb phrase. Suggested: \"Data de bloqueio\"."
   },
   "NegativeInventoryClearing": {
     "value": "Limpeza de inventário negativo",
@@ -91,10 +35,6 @@
     "value": "Pago Por",
     "note": "\"paid by\": in effect swapped."
   },
-  "Payee": {
-    "value": "Sacador",
-    "note": "Payee / Payer → \"Sacador\" / \"Sacado\": Bill of exchange terms (drawer / drawee), and the wrong way round. Suggested: \"Beneficiário\" / \"Pagador\"."
-  },
   "ProfitAndLossStatement": {
     "value": "Relatório de Despesas e Proveitos",
     "note": "Profit and Loss Statement → \"Relatório de Despesas e Proveitos\": not the profession's terms."
@@ -107,33 +47,13 @@
     "value": "Quantidade em estoque",
     "note": "Reads as \"in stock\", hard to tell from Qty on hand → \"Quantidade existente\"."
   },
-  "Role": {
-    "value": "Regra",
-    "note": "Role → \"Regra\": means \"rule\". Suggested: \"Função\"."
-  },
-  "RoundingExpense": {
-    "value": "Arredondamento de despesa",
-    "note": "Rounding expense → \"Arredondamento de despesa\": word order reversed."
-  },
   "ShowPassword": {
     "value": "Mostrar senha",
     "note": "Says \"senha\" (Brazilian) while the Password label says \"Palavra-passe\" (European). The file mixes both varieties."
   },
-  "StatementBalance": {
-    "value": "Saldo Contabilistico",
-    "note": "The book balance, the opposite. Suggested: \"Saldo do extrato\"."
-  },
-  "StatementOfChangesInEquity": {
-    "value": "Extrato das Alterações no Capital Social",
-    "note": "Share capital, not equity (\"Capital Próprio\")."
-  },
   "Suspense": {
     "value": "Indefinido",
     "note": "Unclear as an account name."
-  },
-  "TaxReconciliation": {
-    "value": "Imposto de Reconciliação",
-    "note": "Tax Reconciliation → \"Imposto de Reconciliação\": word order reversed."
   },
   "WriteOff": {
     "value": "Liquidar",

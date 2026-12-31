@@ -1,115 +1,15 @@
 {
-  "Accepted": {
-    "value": "ޚުލާސާ",
-    "note": "Accepted → \"ޚުލާސާ\": means \"summary\"."
-  },
-  "Action": {
-    "value": "ކުރިއްޔާ",
-    "note": "Action → \"ކުރިއްޔާ\": reads as \"if (you) do\"."
-  },
-  "AmountsAreTaxExclusive": {
-    "value": "އެމައުންޓްތައް ޓެކްސް އެކްޝުސިވެ އެއް ނޫން",
-    "note": "Says the amounts are not tax exclusive, the opposite."
-  },
-  "AnyAmount": {
-    "value": "އެއްވެސް މުދާނެއް",
-    "note": "Any amount → \"އެއްވެސް މުދާނެއް\": reads as \"any goods\"."
-  },
   "ComingDue": {
     "value": "ކަނޑުގައި ޖެހިދާނެ",
     "note": "Coming due → \"ކަނޑުގައި ޖެހިދާނެ\": reads as \"may hit at sea\"."
-  },
-  "CreateNewBusiness": {
-    "value": "އެހެން ބިޒިނެސެއް ހެދުމަށް",
-    "note": "Create New Business → \"އެހެން ބިޒިނެސެއް ހެދުމަށް\": reads as \"to make another business\"."
-  },
-  "Currency": {
-    "value": "ފައިސާ",
-    "note": "Currency → \"ފައިސާ\": means \"money\". Suggested: \"ކަރަންސީ\"."
-  },
-  "Custom": {
-    "value": "ކަސްޓަމް",
-    "note": "This family of labels looked machine-translated; several did not make sense."
-  },
-  "CustomAccess": {
-    "value": "އެކްސެސް ބެލުނު",
-    "note": "This family of labels looked machine-translated; several did not make sense."
-  },
-  "CustomColumns": {
-    "value": "އަލަފު ކޮލަމްނެއް",
-    "note": "This family of labels looked machine-translated; several did not make sense."
-  },
-  "CustomCreditNoteTitle": {
-    "value": "ތިރީގައިވާ ކްރެޑިޓް ނޯޓް ސަބުން — މަގްދޫޢާއި ރަޤަފުޠިލަން ދަތުރުފުހުން",
-    "note": "This family of labels looked machine-translated; several did not make sense."
-  },
-  "CustomExpenseAccount": {
-    "value": "އަންނަން ބާވަތް ޝަނދައެޅި",
-    "note": "This family of labels looked machine-translated; several did not make sense."
-  },
-  "CustomField": {
-    "value": "ކަސްޓަމް ފީލްޑް",
-    "note": "This family of labels looked machine-translated; several did not make sense."
-  },
-  "CustomFields": {
-    "value": "ކަސްޓަމް ފީލްޑްސްތައް",
-    "note": "This family of labels looked machine-translated; several did not make sense."
-  },
-  "CustomIncomeAccount": {
-    "value": "އަދަނީ އާއިކަންކާމިންތަ ހުސްނުނުގެ ޝިހާމްނުތައް",
-    "note": "This family of labels looked machine-translated; several did not make sense."
-  },
-  "CustomInventoryLocation": {
-    "value": "ކޮސްޓަމް އިންވެންޓަރީ ލޮކޭޝަން",
-    "note": "This family of labels looked machine-translated; several did not make sense."
-  },
-  "CustomInventoryLocations": {
-    "value": "އަމިއްލަ މަހަކު ބާވަތް ލޯކޭޝަންތައް",
-    "note": "This family of labels looked machine-translated; several did not make sense."
-  },
-  "CustomRate": {
-    "value": "އަދައިގެ %",
-    "note": "This family of labels looked machine-translated; several did not make sense."
-  },
-  "CustomReport": {
-    "value": "ކަސްޓަމް ރިޕޯޓު",
-    "note": "This family of labels looked machine-translated; several did not make sense."
-  },
-  "CustomReports": {
-    "value": "ކަސްޓަމް ރިޕޯޓްތައް",
-    "note": "This family of labels looked machine-translated; several did not make sense."
-  },
-  "CustomSalesInvoiceTitle": {
-    "value": "އެއްޗެހެނދަން ބެލެހެ ސެއްލްސް ފެސްވޯސް ޓައިޓަލް",
-    "note": "This family of labels looked machine-translated; several did not make sense."
-  },
-  "CustomTemplate": {
-    "value": "ފަހުރާ ޓެމްޕްލެޓް",
-    "note": "This family of labels looked machine-translated; several did not make sense."
-  },
-  "CustomTitle": {
-    "value": "އަންނަން ބަދަލުކޮށްފައިވާ ސުރުހީ",
-    "note": "This family of labels looked machine-translated; several did not make sense."
   },
   "Deduction": {
     "value": "ކަނޑާ",
     "note": "Deduction → \"ކަނޑާ\": is a different word."
   },
-  "Deductions": {
-    "value": "ބައްދަލުތައް",
-    "note": "Deductions → \"ބައްދަލުތައް\": means \"meetings\"."
-  },
-  "DeliveryStatus": {
-    "value": "ދިވެހިބަހި ހާލަތު",
-    "note": "Delivery Status → \"ދިވެހިބަހި ހާލަތު\": reads as \"Divehi-language status\"."
-  },
   "FindAndRecode": {
     "value": "ހޯދާ އަދި ރެކޯޑުކުރޭ",
     "note": "Find & recode → \"ހޯދާ އަދި ރެކޯޑުކުރޭ\": reads as \"find and record\"."
-  },
-  "FixedTotal": {
-    "value": "އެއްވެސް ޖުމްލައް",
-    "note": "Fixed total → \"އެއްވެސް ޖުމްލައް\": reads as \"any total\"."
   },
   "Growth": {
     "value": "ވަރަށް",
@@ -119,26 +19,6 @@
     "value": "ނުވަތަ ބެންކު އެކައުންޓު އެއްޓަށް ތެރޭގައި:",
     "note": "If bank account is: → \"ނުވަތަ ބެންކު އެކައުންޓު އެއްޓަށް ތެރޭގައި:\": starts with \"or\"."
   },
-  "Image": {
-    "value": "ފޮތު",
-    "note": "Image → \"ފޮތު\": means \"book\"."
-  },
-  "InvalidAuthenticationCode": {
-    "value": "އަގުތީވާ އެޑޭންޓިފިކެޝަން ކޯޑް",
-    "note": "This family of labels looked machine-translated; several did not make sense."
-  },
-  "InvalidPassword": {
-    "value": "ރައިގަނުން ނުވަތަ ބާރޯގެ ކަލައެއް",
-    "note": "This family of labels looked machine-translated; several did not make sense."
-  },
-  "InvalidPasswordOrAuthenticationCode": {
-    "value": "ރަނގަޅު ކަލިމާތުގެ އަދި ސަތޭކަށް ގޮތުގެ ކޯޑު",
-    "note": "This family of labels looked machine-translated; several did not make sense."
-  },
-  "InvalidUsername": {
-    "value": "ނުލާބުވެސް ޔޫސަރނަމް",
-    "note": "This family of labels looked machine-translated; several did not make sense."
-  },
   "InvalidUsernameOrPassword": {
     "value": "ޔޫސާނަން ނުވަތަ ޕާސްވޯޑް ރަގަޅެއްނޫން. އަލުން ލިޔޭ",
     "note": "This family of labels looked machine-translated; several did not make sense."
@@ -147,173 +27,17 @@
     "value": "އިންވެންޓްރީ - އަގު",
     "note": "Inventory - cost → \"އިންވެންޓްރީ - އަގު\": reads as \"price\", not cost."
   },
-  "Line": {
-    "value": "ގޯތެއް",
-    "note": "Line → \"ގޯތެއް\": reads as \"a plot of land\"."
-  },
-  "Lines": {
-    "value": "ގޮތު",
-    "note": "Lines → \"ގޮތު\": and."
-  },
-  "NewCustomer": {
-    "value": "އައު ކަސްޓަމަރުން",
-    "note": "Plural where one is meant."
-  },
-  "NewRecurringInterAccountTransfer": {
-    "value": "އައު ޑިވާށަބެހޭ އެކައުންޓެއްޗެއް ތަރަންސްފަރު",
-    "note": "This family of labels looked machine-translated; several did not make sense."
-  },
-  "NewRecurringJournalEntry": {
-    "value": "އަލުން އެންމެވެސް ޖަރނަލް އެންޓްރީ",
-    "note": "This family of labels looked machine-translated; several did not make sense."
-  },
-  "NewRecurringPayment": {
-    "value": "އައު ދެވިއެގެ ފައިސ",
-    "note": "This family of labels looked machine-translated; several did not make sense."
-  },
-  "NewRecurringPayslip": {
-    "value": "އައު ރިކަރިންގ ޕޭސްލިޕް",
-    "note": "This family of labels looked machine-translated; several did not make sense."
-  },
-  "NewRecurringPurchaseInvoice": {
-    "value": "އަލުން ދުވުރުވެސް ހިނގުމުންތައް ބީލު",
-    "note": "This family of labels looked machine-translated; several did not make sense."
-  },
-  "NewRecurringPurchaseOrder": {
-    "value": "އަލު ދުވަހަކުރާ ނިވަނީ ޖައްށުވަނަ އަދައިގެން",
-    "note": "This family of labels looked machine-translated; several did not make sense."
-  },
-  "NewRecurringReceipt": {
-    "value": "އައު ޖަރީމާވެއްޖައި ރިސީން",
-    "note": "This family of labels looked machine-translated; several did not make sense."
-  },
-  "NewRecurringSalesInvoice": {
-    "value": "އައު ރިކަރިންގ ސޭލްސް އިންވޮއިސް",
-    "note": "This family of labels looked machine-translated; several did not make sense."
-  },
-  "NewRecurringSalesOrder": {
-    "value": "އައު ދުވަހުވާ ވިލާސް އޯޑަރ",
-    "note": "This family of labels looked machine-translated; several did not make sense."
-  },
-  "NewRecurringSalesQuote": {
-    "value": "އަލުން ބާވަތް ބެހޭ ވިލުންތެރިންނަތައް",
-    "note": "This family of labels looked machine-translated; several did not make sense."
-  },
-  "NewSupplier": {
-    "value": "އައު ސަޕްލަޔަރުން",
-    "note": "Plural where one is meant."
-  },
-  "ProfitLoss": {
-    "value": "އަނބު (ހާނިއީސް)",
-    "note": "The first word reads \"mango\", the second is meaningless."
-  },
   "QtyDelivered": {
     "value": "ދިނުން މިކްދާރު",
-    "note": "Doubtful; the other quantity labels in this file were nonsense and were removed."
-  },
-  "QtyDesired": {
-    "value": "ބޭނުން ކޮށްލެވޭ މިކްދާރު",
     "note": "Doubtful; the other quantity labels in this file were nonsense and were removed."
   },
   "QtyOwned": {
     "value": "އިސްކުރެވިފައިވާ މިކްދާރު",
     "note": "Doubtful; the other quantity labels in this file were nonsense and were removed."
   },
-  "QtyToInvoice": {
-    "value": "އިންވޯސަށް ދެނެއަނީ ގިނަ މިކްދާރު",
-    "note": "Doubtful; the other quantity labels in this file were nonsense and were removed."
-  },
-  "QtyToOrder": {
-    "value": "އޮޑަރު ކުރެވޭ މިންގަނޑަ",
-    "note": "Doubtful; the other quantity labels in this file were nonsense and were removed."
-  },
-  "RecurringInterAccountTransfers": {
-    "value": "އެކައުންޓުން އެކައުންޓަށް ދެވިފައިވާ ތަންސްފަރުތައް",
-    "note": "This family of labels looked machine-translated; several did not make sense."
-  },
-  "RecurringJournalEntries": {
-    "value": "ދެވެހި ޖެނުއަރަލް އެންޓްރީތައް",
-    "note": "This family of labels looked machine-translated; several did not make sense."
-  },
-  "RecurringJournalEntry": {
-    "value": "ދެއުނަ ޖަރނާލް އެންޓްރީ",
-    "note": "This family of labels looked machine-translated; several did not make sense."
-  },
-  "RecurringPayment": {
-    "value": "ދެއްކޮށްފައިވާ ބިލްލާނު",
-    "note": "This family of labels looked machine-translated; several did not make sense."
-  },
-  "RecurringPayments": {
-    "value": "ދެވެހި ބަންލައިގެނެވޭ ޕޭމެންތުތައް",
-    "note": "This family of labels looked machine-translated; several did not make sense."
-  },
-  "RecurringPayslip": {
-    "value": "ރިކަރިންގ ޕޭސްލިޕް",
-    "note": "This family of labels looked machine-translated; several did not make sense."
-  },
-  "RecurringPayslips": {
-    "value": "ރިކަރިންގ ޕޭސްލިޕްތައް",
-    "note": "This family of labels looked machine-translated; several did not make sense."
-  },
-  "RecurringPurchaseInvoice": {
-    "value": "އަދިއެއް ޞެއް ޝިއުމަށް ނެތް ފާސްވެރިވާ އިންވޯސް",
-    "note": "This family of labels looked machine-translated; several did not make sense."
-  },
-  "RecurringPurchaseInvoices": {
-    "value": "ދެވިހިބަސް މަސައްކަތުގެ ޖައާރީ ފަސްޓިރު",
-    "note": "This family of labels looked machine-translated; several did not make sense."
-  },
-  "RecurringPurchaseOrder": {
-    "value": "އަލުންއަށް ހުންކުރާ ނިއުމުގެ ރާސްމު",
-    "note": "This family of labels looked machine-translated; several did not make sense."
-  },
-  "RecurringPurchaseOrders": {
-    "value": "އަލިބާރުން ހުދުމުގެ ޢަދަނި",
-    "note": "This family of labels looked machine-translated; several did not make sense."
-  },
-  "RecurringReceipt": {
-    "value": "ރީކުރިންގް ރިސީޕްޓް",
-    "note": "This family of labels looked machine-translated; several did not make sense."
-  },
-  "RecurringReceipts": {
-    "value": "ދެވިނެހުންދާ ރީސީޓުތައް",
-    "note": "This family of labels looked machine-translated; several did not make sense."
-  },
-  "RecurringSalesInvoice": {
-    "value": "ރިކަރިންގ ސޭލްސް އިންވޮއިސް",
-    "note": "This family of labels looked machine-translated; several did not make sense."
-  },
-  "RecurringSalesInvoices": {
-    "value": "ރިކަރިންގ ސޭލްސް އިންވޮއިސްތައް",
-    "note": "This family of labels looked machine-translated; several did not make sense."
-  },
-  "RecurringSalesOrder": {
-    "value": "ދެވެހިއްޔާ ހުޅުވިފަހުރި ވިލާލެއް",
-    "note": "This family of labels looked machine-translated; several did not make sense."
-  },
-  "RecurringSalesOrders": {
-    "value": "ފުރިހަމަ ވެސް ބޭނުންވާ ޑައިވެހި ޖަމާވެ",
-    "note": "This family of labels looked machine-translated; several did not make sense."
-  },
-  "RecurringSalesQuote": {
-    "value": "ރީކަރުރިން ލިބުނުގެ ޤަދުވެގެން",
-    "note": "This family of labels looked machine-translated; several did not make sense."
-  },
-  "RecurringSalesQuotes": {
-    "value": "ލިބިގެން ވިލާތުރު ބާވަ އެލާމާތު",
-    "note": "This family of labels looked machine-translated; several did not make sense."
-  },
-  "RecurringTransactions": {
-    "value": "ދެވިހިރުން ޓްރާންސެކްޝަންތައް",
-    "note": "This family of labels looked machine-translated; several did not make sense."
-  },
   "RemoveBusiness": {
     "value": "ބިޒްނެސް ފުރަތަމަ ނުވަތަ ފޮހެލާ",
     "note": "Roughly \"business first or delete\"."
-  },
-  "Timestamp": {
-    "value": "ވަގުތުން ފިޔަވަޅު",
-    "note": "Timestamp → \"ވަގުތުން ފިޔަވަޅު\": reads as \"immediate step\"."
   },
   "Until": {
     "value": "އަށް",

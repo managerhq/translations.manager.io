@@ -1,28 +1,4 @@
 {
-  "AutomaticReference": {
-    "value": "Автоматическая ссылка",
-    "note": "A hyperlink. Suggested: «Номер», «Автоматическая нумерация»."
-  },
-  "BatchView": {
-    "value": "Просмотр партии",
-    "note": "Batch View → \"Просмотр партии\": A batch of goods."
-  },
-  "ClearedBalance": {
-    "value": "Снятый баланс",
-    "note": "Cleared balance → \"Снятый баланс\": reads as \"withdrawn balance\". Suggested: «Подтверждённый остаток»."
-  },
-  "ConsiderationReceived": {
-    "value": "Полученное вознаграждение",
-    "note": "Consideration received → \"Полученное вознаграждение\": reads as «возмещение»."
-  },
-  "ControlAccount": {
-    "value": "Субсчёт",
-    "note": "A sub-account, the opposite. Plural is «Контрольные счета», New Control Account is «Новый контрольный аккаунт»."
-  },
-  "CostOfSales": {
-    "value": "Сумма продаж",
-    "note": "Cost of sales → \"Сумма продаж\": reads as \"sales amount\". Suggested: «Себестоимость продаж»."
-  },
   "CustomerStatements": {
     "value": "Отчеты по Покупателям",
     "note": "The statement reports use different words for \"statement\" from one label to the next."
@@ -35,69 +11,13 @@
     "value": "Выписки клиентов (неоплаченные счета-фактуры)",
     "note": "The statement reports use different words for \"statement\" from one label to the next."
   },
-  "ExpenseClaimPayers": {
-    "value": "Получатели возмещаемых расходов",
-    "note": "Reads as \"recipients\", but New Expense Claim Payer → «Новый плательщик по заявкам на расходы»."
-  },
-  "FormDefaults": {
-    "value": "Формы по умолчанию",
-    "note": "Reads as \"default forms\". Suggested: «Значения по умолчанию»."
-  },
-  "Impersonate": {
-    "value": "Притворяться",
-    "note": "Impersonate → \"Притворяться\": reads as \"to pretend\"."
-  },
-  "Manual": {
-    "value": "Руководство",
-    "note": "Manual → \"Руководство\": A handbook. Suggested: «Вручную»."
-  },
   "Name": {
     "value": "Имя",
     "note": "Fits persons; things need «Название»."
   },
-  "Net": {
-    "value": "В",
-    "note": "Net / From → \"В\" / \"От\": Bare prepositions."
-  },
-  "NewTotal": {
-    "value": "Обновленный итог",
-    "note": "New Total → \"Обновленный итог\": reads as \"updated total\"."
-  },
-  "Overdue": {
-    "value": "Превышено",
-    "note": "Overdue → \"Превышено\": reads as \"exceeded\". Suggested: «Просрочено»."
-  },
-  "QtyOnHand": {
-    "value": "Кол-во на руках",
-    "note": "Qty on hand → \"Кол-во на руках\": reads as «в наличии»."
-  },
   "QtyOnOrder": {
     "value": "Количество на заказ",
     "note": "Qty on order → \"Количество на заказ\": reads \"to order\"."
-  },
-  "Rate": {
-    "value": "Расценка",
-    "note": "Rate → \"Расценка\": reads as «Ставка»."
-  },
-  "RealizedInvestmentGainsLosses": {
-    "value": "Капитальная прибыль от инвестиций",
-    "note": "Drops \"realized\" and the losses."
-  },
-  "Reconciled": {
-    "value": "Обработано",
-    "note": "Reconciled → \"Обработано\": reads as \"processed\". Suggested: «Сверено»."
-  },
-  "RoundingExpense": {
-    "value": "Округляемые расходы",
-    "note": "Rounding expense → \"Округляемые расходы\": reads as \"expenses being rounded\"."
-  },
-  "SettlementAmount": {
-    "value": "Сумма расчитки",
-    "note": "Settlement amount → \"Сумма расчитки\": not a Russian word."
-  },
-  "StatementBalance": {
-    "value": "Остаток на счете",
-    "note": "Statement balance → \"Остаток на счете\": each loses a word."
   },
   "SupplierStatements": {
     "value": "Взаиморасчеты с поставщиками",
@@ -111,32 +31,8 @@
     "value": "Выписки поставщиков (неоплаченные счета)",
     "note": "The statement reports use different words for \"statement\" from one label to the next."
   },
-  "TaxPayable": {
-    "value": "Оплачиваемые налоги",
-    "note": "Tax payable → \"Оплачиваемые налоги\": reads as «Налоги к уплате»."
-  },
-  "TotalCost": {
-    "value": "Итоговая сумма",
-    "note": "Total cost → \"Итоговая сумма\": each loses a word."
-  },
   "TotalRate": {
     "value": "Проход (100%)",
     "note": "Pass-through (100%) → \"Проход (100%)\": meaningless."
-  },
-  "Undo": {
-    "value": "аннулировать",
-    "note": "Undo → \"аннулировать\": lower case."
-  },
-  "UntilFurtherNotice": {
-    "value": "До следующего уведомления",
-    "note": "Until further notice → \"До следующего уведомления\": reads as «Бессрочно»."
-  },
-  "ValidFor": {
-    "value": "Действителен для",
-    "note": "Valid for → \"Действителен для\": reads as «Срок действия»."
-  },
-  "WithholdingTaxReceivable": {
-    "value": "Налог к получению",
-    "note": "Withholding tax receivable → \"Налог к получению\": each loses a word."
   }
 }

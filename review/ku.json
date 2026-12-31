@@ -7,29 +7,9 @@
     "value": "کۆ",
     "note": "Add → \"کۆ\": reads as \"sum\"."
   },
-  "Alias": {
-    "value": "ناوی بەکارهێنەر",
-    "note": "Alias → \"ناوی بەکارهێنەر\": reads as \"user name\"."
-  },
   "Assets": {
     "value": "سەرمایەکان",
     "note": "Means \"capital\". Should be \"داراییەکان\". Same word in Fixed Assets → \"سەرمایە جێگیرەکان\" and Intangible Assets → \"سەرمایەی نابەرجەستە\", and it reads like Capital Accounts."
-  },
-  "AvailableCredit": {
-    "value": "قەرزی هەبوو",
-    "note": "Available credit → \"قەرزی هەبوو\": reads as \"existing debt\"."
-  },
-  "BalanceSheet": {
-    "value": "میزانییەی گشتی - لیستی هەژمارەکان",
-    "note": "Carries an explanatory tail, \"list of accounts\"."
-  },
-  "BillingAddress": {
-    "value": "ناونیشانی کڕیار",
-    "note": "Billing address → \"ناونیشانی کڕیار\": reads as \"customer address\"."
-  },
-  "BookValue": {
-    "value": "نرخی کاتی کڕین",
-    "note": "Reads as \"price at the time of purchase\", which is cost. Suggested: \"بەهای دەفتەری\"."
   },
   "ClearedBalance": {
     "value": "بڕی پوختەکراو",
@@ -67,14 +47,6 @@
     "value": "تێبینی",
     "note": "Reads as \"note\", the same word as in Delivery Note → \"تێبینی گەیاندن\"."
   },
-  "Discrepancy": {
-    "value": "جیاکاری",
-    "note": "Reads as \"discrimination\". Same word in Division Exception Report → \"ڕاپۆرتی جیاکاری بەش\"."
-  },
-  "Earnings": {
-    "value": "قازانجەکان",
-    "note": "Earnings → \"قازانجەکان\": reads as \"profits\"."
-  },
   "EnforceMultifactorAuthentication": {
     "value": "ڕەسەنایەتی فرە فاکتەری جێبەجێ بکە",
     "note": "Enforce multi-factor authentication → \"ڕەسەنایەتی فرە فاکتەری جێبەجێ بکە\": \"authenticity\" instead of authentication."
@@ -91,10 +63,6 @@
     "value": "باجی دواکەوتنی پارەدان",
     "note": "Calls the fee a \"tax\"."
   },
-  "Manual": {
-    "value": "دەستکرد",
-    "note": "Manual → \"دەستکرد\": reads as \"handmade\"."
-  },
   "MultipleRates": {
     "value": "باجی فرەجۆر",
     "note": "Multiple rates → \"باجی فرەجۆر\": reads as \"various tax\"."
@@ -107,10 +75,6 @@
     "value": "بڕی پاشەکەوتکراو",
     "note": "Qty reserved → \"بڕی پاشەکەوتکراو\": reads as \"saved quantity\"."
   },
-  "RemoveBusiness": {
-    "value": "سڕینەوەی بازرگانی",
-    "note": "Reads as \"delete business\", the same verb as Delete."
-  },
   "RequestForQuotation": {
     "value": "داواکاری بۆ بەپسووڵەکردن",
     "note": "Request for quotation → \"داواکاری بۆ بەپسووڵەکردن\": reads as \"request for invoicing\"."
@@ -119,24 +83,12 @@
     "value": "قازانجی پێداچوونەوە",
     "note": "Revised profit → \"قازانجی پێداچوونەوە\": reads as \"profit of review\"."
   },
-  "StatementOfChangesInEquity": {
-    "value": "دەرخستەی گۆڕانکاییەکان لە بەهای موڵک",
-    "note": "\"property value\" instead of equity (Equity alone → \"مایە\"), and \"گۆڕانکاییەکان\" is misspelt."
-  },
   "ValidFor": {
     "value": "بڕوا پێکراوە تا",
     "note": "Reads as \"trusted until\", but the field is a number of days."
   },
-  "ValuationMethod": {
-    "value": "پێویستی بە هەڵسەنگاندنە",
-    "note": "Valuation method → \"پێویستی بە هەڵسەنگاندنە\": reads as \"needs valuation\"."
-  },
   "WithholdingTaxPayable": {
     "value": "باجی هەڵگیراوە لەبری کارمەند",
     "note": "Adds \"on behalf of the employee\"."
-  },
-  "WithholdingTaxReceipts": {
-    "value": "پسووڵەکانی هەڵگرتنەوەی کاش",
-    "note": "Withholding Tax Receipts → \"پسووڵەکانی هەڵگرتنەوەی کاش\": reads as \"cash withdrawal receipts\"."
   }
 }

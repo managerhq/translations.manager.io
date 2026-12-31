@@ -3,61 +3,17 @@
     "value": "Biaya Akuisisi",
     "note": "Acquisition cost → \"Biaya Akuisisi\": literal. Suggested: \"harga perolehan\"."
   },
-  "AmortizationEntries": {
-    "value": "Tambahkan Amortisasi",
-    "note": "Depreciation Entries / Amortization Entries → \"Tambahkan Penyusutan\" / \"Tambahkan Amortisasi\": An imperative (\"add ...\") as a tab name."
-  },
   "BalanceDue": {
     "value": "Saldo Jatuh Tempo",
     "note": "Balance due → \"Saldo Jatuh Tempo\": reads as \"Sisa Tagihan\"."
-  },
-  "BankRules": {
-    "value": "Pengaturan Akun Bank",
-    "note": "Reads as \"bank account settings\" (Edit Bank Rule is \"Sunting Aturan Bank\")."
-  },
-  "BusinessDetails": {
-    "value": "Detil Bisnis",
-    "note": "Business Details → \"Detil Bisnis\": Spelling."
   },
   "ClearedBalance": {
     "value": "Saldo Bersih",
     "note": "Cleared balance → \"Saldo Bersih\": net balance."
   },
-  "ClosedInvoice": {
-    "value": "Tutup Faktur",
-    "note": "Closed invoice → \"Tutup Faktur\": imperative."
-  },
-  "Column": {
-    "value": "Nama Kolom",
-    "note": "Column → \"Nama Kolom\": reads as \"column name\"."
-  },
-  "ConsiderationReceived": {
-    "value": "Pertimbangan diterima",
-    "note": "Consideration as deliberation. Suggested: \"Imbalan diterima\"."
-  },
   "Count": {
     "value": "Hitung",
     "note": "A verb (\"to count\"); the label is the name of a total."
-  },
-  "DepreciationEntries": {
-    "value": "Tambahkan Penyusutan",
-    "note": "Depreciation Entries / Amortization Entries → \"Tambahkan Penyusutan\" / \"Tambahkan Amortisasi\": An imperative (\"add ...\") as a tab name."
-  },
-  "EmployeeClearingAccount": {
-    "value": "Ayat Silang - Gaji",
-    "note": "Employee clearing account → \"Ayat Silang - Gaji\": obscure."
-  },
-  "Fixed_assets_at_cost": {
-    "value": "Aset tetap, dalam biaya",
-    "note": "Fixed assets, at cost → \"Aset tetap, dalam biaya\": literal. Suggested: \"harga perolehan\"."
-  },
-  "Folder": {
-    "value": "Berkas",
-    "note": "\"Berkas\" means file; other labels say \"Folder\"."
-  },
-  "Folders": {
-    "value": "Berkas-Berkas",
-    "note": "Folder / Folders → \"Berkas\" / \"Berkas-Berkas\": \"berkas\" is a file."
   },
   "FormDefaults": {
     "value": "Formulir Default",
@@ -83,45 +39,9 @@
     "value": "Penjurnalan",
     "note": "Journal Entry / Journal Entries → \"Penjurnalan\": The act of journalising. Suggested: \"Entri Jurnal\"."
   },
-  "Net": {
-    "value": "Netto, Bersih",
-    "note": "Two alternatives in one label."
-  },
-  "NewFolder": {
-    "value": "Buat Berkas Baru",
-    "note": "\"Berkas\" means file; other labels say \"Folder\"."
-  },
-  "Overdue": {
-    "value": "Jatuh Tempo",
-    "note": "Due, not overdue (\"Lewat Jatuh Tempo\"); clashes with Coming due → \"Akan Jatuh Tempo\"."
-  },
-  "PaidInAdvance": {
-    "value": "Uang Muka",
-    "note": "Paid in advance → \"Uang Muka\": not statuses."
-  },
-  "QtyOnOrder": {
-    "value": "Jumlah sesuai pesanan",
-    "note": "Qty on order → \"Jumlah sesuai pesanan\": reads as \"according to order\"."
-  },
-  "QtyReserved": {
-    "value": "Jumlah sudah dipesan",
-    "note": "Qty reserved → \"Jumlah sudah dipesan\": reads as \"already ordered\"."
-  },
-  "Rate": {
-    "value": "Kurs",
-    "note": "An exchange rate, wrong for a tax rate (\"Tarif\")."
-  },
   "ReverseCharged": {
     "value": "Tagihan dibalik",
     "note": "Reverse charged → \"Tagihan dibalik\": literal."
-  },
-  "StatementBalance": {
-    "value": "Neraca",
-    "note": "The balance sheet. Suggested: \"Saldo rekening koran\"."
-  },
-  "Tabs": {
-    "value": "Tabulasi",
-    "note": "Tabs → \"Tabulasi\": \"berkas\" is a file."
   },
   "TotalRate": {
     "value": "Melewati (100%)",
@@ -130,21 +50,5 @@
   "Vacuum": {
     "value": "Vakum",
     "note": "Vacuum → \"Vakum\": literal."
-  },
-  "ValidFor": {
-    "value": "Berlaku Sampai",
-    "note": "Reads as \"valid until\", but the field is a number of days."
-  },
-  "WithholdingTax": {
-    "value": "Potongan Pajak Penghasilan",
-    "note": "Withholding tax → \"Potongan Pajak Penghasilan\": narrowed to income tax."
-  },
-  "WithholdingTaxReceipts": {
-    "value": "Bukti Potong Pajak Penghasilan",
-    "note": "Withholding Tax Receipts → \"Bukti Potong Pajak Penghasilan\": narrowed to income tax."
-  },
-  "WrittenOff": {
-    "value": "Penghapusan (nilai pembukuan)",
-    "note": "Written-off → \"Penghapusan (nilai pembukuan)\": not statuses."
   }
 }

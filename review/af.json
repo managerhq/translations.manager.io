@@ -3,14 +3,6 @@
     "value": "Plus",
     "note": "Not a verb. Suggested: \"Voeg by\"."
   },
-  "Are_you_sure": {
-    "value": "Is u seker?",
-    "note": "Are you sure? → \"Is u seker?\": formal \"u\"."
-  },
-  "BillableExpense": {
-    "value": "Wisselbare uitgawe",
-    "note": "Billable expense → \"Wisselbare uitgawe\": reads as \"exchangeable expense\"."
-  },
   "Cleared": {
     "value": "Opgeklaar",
     "note": "Cleared → \"Opgeklaar\": reads as \"cleared up\"."
@@ -19,89 +11,17 @@
     "value": "Skoongemaakte balans",
     "note": "Cleared balance → \"Skoongemaakte balans\": reads as \"cleaned balance\"."
   },
-  "ConsiderationReceived": {
-    "value": "Oorweging ontvang",
-    "note": "Reads as \"deliberation received\". Suggested: \"Teenprestasie ontvang\"."
-  },
-  "CurrencyGainsLosses": {
-    "value": "Buitelandse valuta verdienste (verliese)",
-    "note": "\"verdienste\" is earnings. Suggested: \"Valutawinste (-verliese)\"."
-  },
-  "Customize": {
-    "value": "Aanpassing",
-    "note": "Customize → \"Aanpassing\": A noun."
-  },
-  "Discrepancy": {
-    "value": "'n Verskil",
-    "note": "An article inside a label."
-  },
-  "DisposalDate": {
-    "value": "Ontslagdatum",
-    "note": "Date of disposal → \"Ontslagdatum\": reads as \"dismissal date\". Suggested: \"Vervreemdingsdatum\"."
-  },
   "EmployeeClearingAccount": {
     "value": "Werknemer aansuiweringsrekening",
     "note": "Employee clearing account → \"Werknemer aansuiweringsrekening\": reads as \"adjustment account\". Suggested: \"Werknemerverrekeningsrekening\"."
-  },
-  "Extensions": {
-    "value": "Verlengings",
-    "note": "Extensions → \"Verlengings\": reads as \"prolongations\". Suggested: \"Uitbreidings\"."
-  },
-  "Footer": {
-    "value": "Voetnota",
-    "note": "Reads as \"footnote\"; the tab Footers is \"Voetskrifte\"."
   },
   "FreightIn": {
     "value": "Goedere-in",
     "note": "Reads as \"goods in\". Suggested: \"Inkomende vrag\"."
   },
-  "GroupsToCollapse": {
-    "value": "Groepe om ineen te stort",
-    "note": "\"collapse\" as of a building. Suggested: \"Groepe om in te vou\"."
-  },
-  "HasOrderBy": {
-    "value": "Bestel Volgens",
-    "note": "\"bestel\" is to place an order. Suggested: \"Sorteer volgens\"."
-  },
-  "Label": {
-    "value": "Ettiketteer",
-    "note": "A misspelt verb. Suggested: \"Etiket\"."
-  },
-  "Manual": {
-    "value": "Handleiding",
-    "note": "An instruction manual. Suggested: \"Handmatig\"."
-  },
   "NegativeInventoryClearing": {
     "value": "Negatiewe voorraad skoonmaak",
     "note": "Reads as \"cleaning\". Suggested: \"Verreken\", \"Verrekende saldo\"."
-  },
-  "Paid": {
-    "value": "Betaal",
-    "note": "Reads as the imperative \"pay\"."
-  },
-  "RealizedInvestmentGainsLosses": {
-    "value": "Kapitaalwins op beleggings",
-    "note": "Drops \"realized\" and the losses."
-  },
-  "Reconciliation": {
-    "value": "Vergelyking",
-    "note": "Reconciliation → \"Vergelyking\": reads as \"comparison\". Suggested: \"Rekonsiliasie\"."
-  },
-  "ReorderPoint": {
-    "value": "Herkommandeer punt",
-    "note": "Reorder point → \"Herkommandeer punt\": reads as \"re-command point\". Suggested: \"Herbestelpunt\"."
-  },
-  "RoundDecimals": {
-    "value": "Ronde desimale",
-    "note": "The adjective \"round\". Suggested: \"Rond desimale af\"."
-  },
-  "Suspense": {
-    "value": "Opskort",
-    "note": "The verb \"suspend\". Suggested: \"Afwagrekening\"."
-  },
-  "Undo": {
-    "value": "Herdoen",
-    "note": "Undo → \"Herdoen\": means \"redo\". Suggested: \"Ontdoen\"."
   },
   "Vacuum": {
     "value": "Vakuum",

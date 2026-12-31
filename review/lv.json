@@ -1,40 +1,4 @@
 {
-  "AccountsPayable": {
-    "value": "Apmaksājami konti",
-    "note": "Reads as \"accounts to be paid\". Usual: \"Kreditoru parādi\"."
-  },
-  "AccountsReceivable": {
-    "value": "Pieprasījumi",
-    "note": "Accounts receivable → \"Pieprasījumi\": reads as \"requests\". Usual: \"Debitoru parādi\"."
-  },
-  "AccrualBasis": {
-    "value": "Uzkrājuma pamatā",
-    "note": "Accrual basis / Cash basis → \"Uzkrājuma pamatā\" / \"Skaidras naudas pamatā\": Literal. Usual: \"uzkrāšanas princips\" / \"kases princips\"."
-  },
-  "ActualBalance": {
-    "value": "Faktiskais bilance",
-    "note": "\"bilance\" is the balance sheet; an account balance is \"atlikums\"."
-  },
-  "AddLine": {
-    "value": "Pievienot līniju",
-    "note": "A drawn line; a document line is \"rinda\"."
-  },
-  "AgedPayables": {
-    "value": "Termiņa norādījumi par parādiem",
-    "note": "Reads as \"term instructions about debts\", meaningless."
-  },
-  "AgedReceivables": {
-    "value": "Vecākie parādi",
-    "note": "Aged Receivables → \"Vecākie parādi\": reads as \"older debts\"."
-  },
-  "Are_you_sure": {
-    "value": "Vai tu esi pārliecināts?",
-    "note": "Are you sure? → \"Vai tu esi pārliecināts?\": informal address."
-  },
-  "Balance": {
-    "value": "Bilance",
-    "note": "\"bilance\" is the balance sheet; an account balance is \"atlikums\"."
-  },
   "BillableExpense": {
     "value": "Apināms izdevums",
     "note": "Not Latvian words; \"saskaņoti\" means \"agreed\", not invoiced."
@@ -42,22 +6,6 @@
   "Billable_expenses": {
     "value": "Apskaitāmie izdevumi",
     "note": "Billable expenses → \"Apskaitāmie izdevumi\": reads as \"accountable expenses\"."
-  },
-  "Billable_expenses_invoiced": {
-    "value": "Apgrozsāmie izdevumi - saskaņoti",
-    "note": "Not Latvian words; \"saskaņoti\" means \"agreed\", not invoiced."
-  },
-  "Billable_time": {
-    "value": "Apmaksātais laiks",
-    "note": "Reads as \"paid time\" (the tab Billable Time is \"Apmaksājams laiks\")."
-  },
-  "BillingAddress": {
-    "value": "Juridiskā adrese",
-    "note": "Billing address → \"Juridiskā adrese\": reads as \"registered address\"."
-  },
-  "CashBasis": {
-    "value": "Skaidras naudas pamatā",
-    "note": "Accrual basis / Cash basis → \"Uzkrājuma pamatā\" / \"Skaidras naudas pamatā\": Literal. Usual: \"uzkrāšanas princips\" / \"kases princips\"."
   },
   "Cleared": {
     "value": "Aizskaidrots",
@@ -67,85 +15,13 @@
     "value": "Atrisināta bilance",
     "note": "Cleared balance → \"Atrisināta bilance\": reads as \"solved balance sheet\"."
   },
-  "ConsiderationReceived": {
-    "value": "Saņemtais apsvērums",
-    "note": "Consideration received → \"Saņemtais apsvērums\": \"consideration\" as a thought."
-  },
-  "CorruptDatabase": {
-    "value": "Korumpēta datubāze",
-    "note": "Corrupt Database → \"Korumpēta datubāze\": corrupt as in bribery."
-  },
-  "CostOfSales": {
-    "value": "Pārdošanas izmaksas",
-    "note": "Cost of sales → \"Pārdošanas izmaksas\": reads as \"selling expenses\"."
-  },
-  "CreditNote": {
-    "value": "Kredīta piezīme",
-    "note": "\"Kredīta piezīme\" is a literal rendering; \"kredītrēķins\" is the usual accounting term."
-  },
-  "Debit": {
-    "value": "Debits",
-    "note": "The standard word is \"Debets\"."
-  },
   "DebitNote": {
     "value": "Debeta piezīme",
     "note": "Credit Note / Debit Note / Delivery Note → \"Kredīta piezīme\" / \"Debeta piezīme\" / \"Piegādes piezīme\": \"piezīme\" is a remark. Usual: \"kredītrēķins\", \"pavadzīme\"."
   },
-  "DeliveryNote": {
-    "value": "Piegādes piezīme",
-    "note": "Credit Note / Debit Note / Delivery Note → \"Kredīta piezīme\" / \"Debeta piezīme\" / \"Piegādes piezīme\": \"piezīme\" is a remark. Usual: \"kredītrēķins\", \"pavadzīme\"."
-  },
-  "DisposalDate": {
-    "value": "Izvešanas datums",
-    "note": "Date of disposal → \"Izvešanas datums\": reads as \"date of carting away\"."
-  },
-  "DisposedFixedAsset": {
-    "value": "Iz disposed nekustamais īpašums",
-    "note": "Half English, and \"nekustamais īpašums\" is real estate."
-  },
-  "FixedAssets": {
-    "value": "Ilgtermiņa aktīvi",
-    "note": "Fixed Assets → \"Ilgtermiņa aktīvi\": usual: \"Pamatlīdzekļi\"."
-  },
-  "FixedAssetsLossOnDisposal": {
-    "value": "Ilgtermiņa aktīvi - zaudējums no iznīcināšanas",
-    "note": "Fixed assets - loss on disposal → \"Ilgtermiņa aktīvi - zaudējums no iznīcināšanas\": reads as \"destruction\"."
-  },
-  "General_ledger": {
-    "value": "Galvenā grāmata",
-    "note": "General Ledger → \"Galvenā grāmata\": usual: \"Virsgrāmata\"."
-  },
   "If_paid_within": {
     "value": "Ja samaksāts laikā",
     "note": "If paid within → \"Ja samaksāts laikā\": reads as \"if paid on time\"."
-  },
-  "Impersonate": {
-    "value": "Izlīdzināt",
-    "note": "Impersonate → \"Izlīdzināt\": reads as \"to level out\"."
-  },
-  "Intangible_assets_at_cost": {
-    "value": "Negribamie aktīvi, pēc izmaksām",
-    "note": "Intangible assets, at cost → \"Negribamie aktīvi, pēc izmaksām\": reads as \"unwanted assets\"."
-  },
-  "InterdivisionalLoan": {
-    "value": "Starppadomju aizdevums",
-    "note": "Reads as \"inter-council loan\". Suggested: \"Starpnodaļu aizdevums\"."
-  },
-  "InventoryOnHand": {
-    "value": "Rokas inventarizācija",
-    "note": "Inventory on hand → \"Rokas inventarizācija\": reads as \"manual stock-take\". Suggested: \"Krājumi\"."
-  },
-  "InventoryWriteOffs": {
-    "value": "Krājumu Nodokļi",
-    "note": "Reads as \"inventory taxes\". The singular is \"Inventāra Norakstīšana\"."
-  },
-  "Line": {
-    "value": "Līnija",
-    "note": "A drawn line; a document line is \"rinda\"."
-  },
-  "LineNumber": {
-    "value": "Līnijas numurs",
-    "note": "A drawn line; a document line is \"rinda\"."
   },
   "Manual": {
     "value": "Rokasgrāmata",
@@ -155,10 +31,6 @@
     "value": "Vārds",
     "note": "A person's first name; for a business or item \"Nosaukums\"."
   },
-  "Narration": {
-    "value": "Narācija",
-    "note": "Narration → \"Narācija\": not a usual word."
-  },
   "NegativeInventoryClearing": {
     "value": "Negatīvās krājumu tīrīšana",
     "note": "Negative inventory clearing → \"Negatīvās krājumu tīrīšana\": reads as \"cleaning\", and ungrammatical."
@@ -167,60 +39,16 @@
     "value": "Tīrs",
     "note": "Net → \"Tīrs\": reads as \"clean\"."
   },
-  "Next": {
-    "value": "Nākamais",
-    "note": "Reads as \"the next one\"; for a button \"Tālāk\"."
-  },
-  "Payee": {
-    "value": "Maksātājs",
-    "note": "Means \"payer\", the opposite, and identical to Payer. Suggested: \"Saņēmējs\"."
-  },
-  "RealizedInvestmentGainsLosses": {
-    "value": "Ieguldījumu kapitāla ieņēmumi",
-    "note": "Drops \"realized\" and the losses."
-  },
   "Receipts": {
     "value": "Ieņēmumi",
     "note": "Reads as \"income\"; the same word as Income and Earnings, while Receipt → \"Kvīts\"."
-  },
-  "ReorderPoint": {
-    "value": "Pārkārtošanas punkts",
-    "note": "Reorder point → \"Pārkārtošanas punkts\": reads as \"rearranging point\"."
-  },
-  "Retained_earnings": {
-    "value": "Nerealizētais peļņa",
-    "note": "Reads as \"unrealised profit\", with a gender error. Usual: \"Nesadalītā peļņa\"."
-  },
-  "StartingBalances": {
-    "value": "Sākuma Bilances",
-    "note": "\"bilance\" is the balance sheet; an account balance is \"atlikums\"."
-  },
-  "StatementBalance": {
-    "value": "Izraksta bilance",
-    "note": "\"bilance\" is the balance sheet; an account balance is \"atlikums\"."
   },
   "SubgroupOf": {
     "value": "Apgroupa no",
     "note": "Subgroup of → \"Apgroupa no\": not a word."
   },
-  "Suspense": {
-    "value": "Aizkavēšanās",
-    "note": "Suspense → \"Aizkavēšanās\": reads as \"delay\". Suggested: \"Pagaidu konts\"."
-  },
   "TotalRate": {
     "value": "Iziet cauri (100%)",
     "note": "Pass-through (100%) → \"Iziet cauri (100%)\": reads as \"walks through\"."
-  },
-  "ValidFor": {
-    "value": "Derīgs līdz",
-    "note": "Reads as \"valid until\", but the field takes a number of days."
-  },
-  "WriteOff": {
-    "value": "Nodosinājums",
-    "note": "Write-off → \"Nodosinājums\": not Latvian words."
-  },
-  "WrittenOff": {
-    "value": "Nokrājots",
-    "note": "Written-off → \"Nokrājots\": not Latvian words."
   }
 }

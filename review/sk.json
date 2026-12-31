@@ -1,47 +1,11 @@
 {
-  "CreditNote": {
-    "value": "Prijatý dobropis",
-    "note": "Credit Note / Credit Notes → \"Prijatý dobropis\" / \"Prijaté dobropisy\": \"received\": reversed, it is issued to a customer. Suggested: \"Dobropis\" / \"Vydané dobropisy\"."
-  },
-  "CreditNotes": {
-    "value": "Prijaté dobropisy",
-    "note": "Credit Note / Credit Notes → \"Prijatý dobropis\" / \"Prijaté dobropisy\": \"received\": reversed, it is issued to a customer. Suggested: \"Dobropis\" / \"Vydané dobropisy\"."
-  },
-  "CustomCreditNoteTitle": {
-    "value": "Iný názov pre tento nákupný dobropis",
-    "note": "Custom credit note title → \"Iný názov pre tento nákupný dobropis\": reads as \"nákupný\" (purchase) is wrong."
-  },
-  "DebitNote": {
-    "value": "Vydaný dobropis",
-    "note": "Debit Note / Debit Notes → \"Vydaný dobropis\" / \"Vydané dobropisy\": \"issued credit note\": reversed. Suggested: \"Ťarchopis\"."
-  },
-  "DebitNotes": {
-    "value": "Vydané dobropisy",
-    "note": "Debit Note / Debit Notes → \"Vydaný dobropis\" / \"Vydané dobropisy\": \"issued credit note\": reversed. Suggested: \"Ťarchopis\"."
-  },
   "Deposit": {
     "value": "Vklad",
     "note": "A bank deposit, not a customer deposit (\"Záloha\")."
   },
-  "DisposalDate": {
-    "value": "Dátum likvidácie",
-    "note": "Does not fit a sale. Suggested: \"Vyradený\", \"Dátum vyradenia\"."
-  },
-  "Disposed": {
-    "value": "Likvidovaný",
-    "note": "Does not fit a sale. Suggested: \"Vyradený\", \"Dátum vyradenia\"."
-  },
   "Expenses": {
     "value": "Výdavky",
     "note": "Income / Expenses → \"Príjmy\" / \"Výdavky\": Cash words. Accounting terms: \"Výnosy\" / \"Náklady\"."
-  },
-  "FixedAssetDepreciation": {
-    "value": "Odpis nehmotného majetku",
-    "note": "Fixed Asset Depreciation → \"Odpis nehmotného majetku\": says intangible asset."
-  },
-  "FixedAssetsLossOnDisposal": {
-    "value": "Dlhodobý majetok - strata pri odpise",
-    "note": "\"odpis\" is depreciation. Suggested: \"strata pri vyradení\"."
   },
   "Hours": {
     "value": "Hodín",
@@ -51,18 +15,6 @@
     "value": "Príjmy",
     "note": "Income / Expenses → \"Príjmy\" / \"Výdavky\": Cash words. Accounting terms: \"Výnosy\" / \"Náklady\"."
   },
-  "InventoryCost": {
-    "value": "Inventár - náklady",
-    "note": "Inventory - sales / Inventory - cost → \"Inventár - predaj\" / \"Inventár - náklady\": \"inventár\" is fixtures; Inventory on hand is \"Skladové zásoby\"."
-  },
-  "InventorySales": {
-    "value": "Inventár - predaj",
-    "note": "Inventory - sales / Inventory - cost → \"Inventár - predaj\" / \"Inventár - náklady\": \"inventár\" is fixtures; Inventory on hand is \"Skladové zásoby\"."
-  },
-  "Liabilities": {
-    "value": "Pasíva",
-    "note": "Liabilities → \"Pasíva\": \"pasíva\" includes equity. Suggested: \"Záväzky\"."
-  },
   "Minutes": {
     "value": "Minút",
     "note": "Hours / Minutes → \"Hodín\" / \"Minút\": Genitive plural as field labels."
@@ -71,31 +23,11 @@
     "value": "Meno",
     "note": "Fits persons only; accounts, items and reports need \"Názov\"."
   },
-  "NewCreditNote": {
-    "value": "Nový Nákupný Dobropis",
-    "note": "Sales and purchase sides swapped."
-  },
-  "NewDebitNote": {
-    "value": "Nový Predajný Dobropis",
-    "note": "Sales and purchase sides swapped."
-  },
-  "NewUserPermissions": {
-    "value": "Povolenia Nového Používateľa",
-    "note": "Reads as \"permissions of a new user\"."
-  },
   "PaidBy": {
     "value": "Zaplatené od",
     "note": "Paid by → \"Zaplatené od\": ungrammatical."
   },
-  "RealizedInvestmentGainsLosses": {
-    "value": "Kapitálové zisky z investícií",
-    "note": "Drops \"realized\" and the losses."
-  },
   "To": {
-    "value": "Do",
-    "note": "Wrong for a recipient (\"Komu\")."
-  },
-  "ToDate": {
     "value": "Do",
     "note": "Wrong for a recipient (\"Komu\")."
   },
@@ -110,9 +42,5 @@
   "Vacuum": {
     "value": "Vákuum",
     "note": "Vacuum → \"Vákuum\": the physical vacuum."
-  },
-  "ValidFor": {
-    "value": "Platné pre",
-    "note": "Valid for → \"Platné pre\": A duration (\"Platnosť\")."
   }
 }

@@ -1,8 +1,4 @@
 {
-  "ActualBalance": {
-    "value": "Saldo Actual",
-    "note": "Reads as \"current balance\". Suggested: \"Saldo real\"."
-  },
   "AgedPayables": {
     "value": "Cuentas por pagar vencidas",
     "note": "Aged Receivables / Aged Payables → \"Cuentas a cobrar vencidas\" / \"Cuentas por pagar vencidas\": Overdue, not aged; \"a cobrar\" next to \"por pagar\"."
@@ -11,45 +7,9 @@
     "value": "Cuentas a cobrar vencidas",
     "note": "Aged Receivables / Aged Payables → \"Cuentas a cobrar vencidas\" / \"Cuentas por pagar vencidas\": Overdue, not aged; \"a cobrar\" next to \"por pagar\"."
   },
-  "BillOfMaterials": {
-    "value": "Factura de Materiales",
-    "note": "\"factura\" is an invoice. Suggested: \"Lista de materiales\"."
-  },
-  "ClassicCustomFields": {
-    "value": "Campos personalizados clásico",
-    "note": "Classic Custom Fields → \"Campos personalizados clásico\": Grammar."
-  },
-  "ConsiderationReceived": {
-    "value": "Prestación recibida",
-    "note": "Consideration received → \"Prestación recibida\": Should be \"Contraprestación recibida\"."
-  },
-  "CustomExpenseAccount": {
-    "value": "Cuento de gasto personalizada",
-    "note": "Custom expense account → \"Cuento de gasto personalizada\": Grammar."
-  },
-  "Disposed": {
-    "value": "Movido",
-    "note": "Means \"moved\". Suggested: \"Dado de baja\"."
-  },
-  "Drawings": {
-    "value": "Repartos",
-    "note": "Drawings → \"Repartos\": distributions. Suggested: \"Retiros\"."
-  },
   "Earnings": {
     "value": "Ganancias",
     "note": "Earnings → \"Ganancias\": profits."
-  },
-  "ExpenseClaimsPayer": {
-    "value": "Deudor",
-    "note": "Payee / Payer → \"Acreedor\" / \"Deudor\": Creditor / debtor. Suggested: \"Beneficiario\" / \"Pagador\"."
-  },
-  "FormDefaults": {
-    "value": "Formulario por Defecto",
-    "note": "Form Defaults → \"Formulario por Defecto\": reads \"default form\"."
-  },
-  "HasWhere": {
-    "value": "Dónde",
-    "note": "Where → \"Dónde\": reads as \"Donde\"."
   },
   "Impersonate": {
     "value": "Impersonar",
@@ -59,25 +19,9 @@
     "value": "Inventario físico",
     "note": "Inventory on hand → \"Inventario físico\": A physical stock count."
   },
-  "LineDescription": {
-    "value": "Descripción línea",
-    "note": "Line description → \"Descripción línea\": Grammar."
-  },
-  "NewAmortizationEntry": {
-    "value": "Nueva registro de Amortización",
-    "note": "New Amortization Entry → \"Nueva registro de Amortización\": Grammar."
-  },
-  "NewSalesQuote": {
-    "value": "Nuevo cotización de venta",
-    "note": "New Sales Quote → \"Nuevo cotización de venta\": Grammar."
-  },
   "ObscureMode": {
     "value": "Modo oscuro",
     "note": "Reads as dark mode, a different feature."
-  },
-  "Payee": {
-    "value": "Acreedor",
-    "note": "Payee / Payer → \"Acreedor\" / \"Deudor\": Creditor / debtor. Suggested: \"Beneficiario\" / \"Pagador\"."
   },
   "Placement": {
     "value": "Localización",
@@ -91,28 +35,8 @@
     "value": "Reversar cargo",
     "note": "Reverse charged → \"Reversar cargo\": imperative."
   },
-  "RoundingExpense": {
-    "value": "Gasto por diferencial cambiario",
-    "note": "An exchange difference expense. Suggested: \"Gasto por redondeo\"."
-  },
-  "SettlementAmount": {
-    "value": "Monto Negociado",
-    "note": "Reads as \"negotiated amount\". Suggested: \"Importe de liquidación\"."
-  },
-  "StatementBalance": {
-    "value": "Estado de Cuenta",
-    "note": "An account statement. Suggested: \"Saldo del extracto\"."
-  },
   "Suspense": {
     "value": "Sin clasificar",
     "note": "Not an accounting term, and close to Uncategorized → \"Sin categorizar\". Suggested: \"Cuenta transitoria\"."
-  },
-  "TestEmailSettings": {
-    "value": "Ajustes para el mensaje de prueba",
-    "note": "A heading, not an action. Suggested: \"Probar configuración de correo\"."
-  },
-  "Vacuum": {
-    "value": "Vacío",
-    "note": "Vacuum → \"Vacío\": means \"empty\". Suggested: \"Compactar\"."
   }
 }

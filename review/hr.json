@@ -1,59 +1,19 @@
 {
-  "Actual": {
-    "value": "Trenutno",
-    "note": "Actual → \"Trenutno\": reads as \"currently\"."
-  },
   "AgedReceivables": {
     "value": "Potraživanja u dospjeću",
     "note": "Aged Receivables → \"Potraživanja u dospjeću\": reads as \"receivables falling due\"."
-  },
-  "BalanceSheet": {
-    "value": "BILANCA",
-    "note": "All capitals, unlike every other label."
   },
   "BillOfMaterials": {
     "value": "Kartica materijala",
     "note": "\"kartica\" is also the word for a tab."
   },
-  "BillableTimeSummary": {
-    "value": "Sažetak fakturiranog vremena",
-    "note": "Billable Time Summary → \"Sažetak fakturiranog vremena\": Suggested: \"Naplativo vrijeme\" throughout."
-  },
-  "Billable_time": {
-    "value": "Naplaćeno vrijeme",
-    "note": "Reads as \"time already charged\", the opposite of billable."
-  },
-  "Billable_time_invoiced": {
-    "value": "Rok dospijeća - naplaćeno",
-    "note": "Reads as \"due date - charged\". Suggested: \"Naplativo vrijeme - fakturirano\"."
-  },
-  "Budget": {
-    "value": "Proračun",
-    "note": "Budget → \"Proračun\": A government budget."
-  },
   "ClearedBalance": {
     "value": "Očišćeni saldo",
     "note": "Cleared balance → \"Očišćeni saldo\": \"čišćenje\" is cleaning."
   },
-  "CustomCreditNoteTitle": {
-    "value": "Naslov prilagođene kreditne napomene",
-    "note": "Reads as \"title of the customized invoice\", and \"kreditna napomena\" (\"credit remark\") is not the name of a credit note."
-  },
-  "Disposed": {
-    "value": "Raspolagao",
-    "note": "A verb form, \"he had at his disposal\". Suggested: \"Otuđeno\"."
-  },
   "DisposedFixedAsset": {
     "value": "Otpisana osnovna sredstva",
     "note": "Disposed fixed asset → \"Otpisana osnovna sredstva\": and."
-  },
-  "ExpenseClaimPayers": {
-    "value": "Plaćanje potraživanja troškova",
-    "note": "Expense Claim Payers → \"Plaćanje potraživanja troškova\": reads as \"payment of\", not \"payers\"."
-  },
-  "Fixed_assets_at_cost": {
-    "value": "Nepokretna imovina, po cijeni",
-    "note": "\"nepokretna imovina\" is real estate; \"po cijeni\" is \"at price\". Suggested: \"po trošku nabave\"."
   },
   "Impersonate": {
     "value": "Pretvarati se",
@@ -71,10 +31,6 @@
     "value": "Naziv artikla",
     "note": "\"artikl\" is a stock item, but these also label payslip lines and fixed assets."
   },
-  "LockDate": {
-    "value": "Datum izvršenja",
-    "note": "Means \"execution date\". Suggested: \"Datum zaključavanja\"."
-  },
   "Manual": {
     "value": "Priručnik",
     "note": "Manual → \"Priručnik\": A handbook. Suggested: \"Ručno\"."
@@ -87,80 +43,16 @@
     "value": "Negativno čišćenje zaliha",
     "note": "Negative inventory clearing → \"Negativno čišćenje zaliha\": and."
   },
-  "NewBillableTime": {
-    "value": "Novo vrijeme naplaćeno utrošeno vrijeme",
-    "note": "New Billable Time → \"Novo vrijeme naplaćeno utrošeno vrijeme\": garbled."
-  },
   "ObscureMode": {
     "value": "Nejasan način",
     "note": "Obscure Mode → \"Nejasan način\": reads as \"unclear way\"."
-  },
-  "OpeningBalance": {
-    "value": "Početna bilanca",
-    "note": "Reads as \"opening balance sheet\". Suggested: \"Početno stanje\"."
-  },
-  "PaidFrom": {
-    "value": "Račun terećenja",
-    "note": "Received in / Paid from → \"Račun odobrenja\" / \"Račun terećenja\": Unclear bank jargon (\"credit account\" / \"debit account\")."
-  },
-  "ProfitAndLossStatementAccount": {
-    "value": "Račun dobiti i gubitka",
-    "note": "Identical to the name of the report; the word for \"account\" is missing."
-  },
-  "RealizedInvestmentGainsLosses": {
-    "value": "Kapitalni dobici na investicijama",
-    "note": "Realized investment gains (losses) → \"Kapitalni dobici na investicijama\": drops \"realized\" and \"(losses)\"."
-  },
-  "ReceivedIn": {
-    "value": "Račun odobrenja",
-    "note": "Received in / Paid from → \"Račun odobrenja\" / \"Račun terećenja\": Unclear bank jargon (\"credit account\" / \"debit account\")."
-  },
-  "RestrictedUser": {
-    "value": "Korisnik nema pravo pristupa",
-    "note": "An error message (\"user has no access right\"), not a role name. Suggested: \"Ograničeni korisnik\"."
-  },
-  "RoundingExpense": {
-    "value": "Zaokruženi trošak",
-    "note": "Rounding expense → \"Zaokruženi trošak\": reads as \"rounded expense\"."
   },
   "SalesInvoiceTotalsByCustomer": {
     "value": "Ukupni prihodi po kupcu",
     "note": "And by Item, by Custom Field: \"total income\"."
   },
-  "SettlementAmount": {
-    "value": "Iznos nagodbe",
-    "note": "A legal settlement. Suggested: \"Iznos podmirenja\"."
-  },
   "SpecialAccounts": {
     "value": "Analitička konta",
     "note": "In bookkeeping this means any subledger account."
-  },
-  "Suspense": {
-    "value": "Prijelazni konto",
-    "note": "The usual word for a clearing or transit account."
-  },
-  "TaxPayable": {
-    "value": "Obveze za porez na dodanu vrijednost",
-    "note": "Tax payable → \"Obveze za porez na dodanu vrijednost\": narrows tax to VAT."
-  },
-  "TrialBalance": {
-    "value": "Probna bilanca",
-    "note": "Trial Balance → \"Probna bilanca\": usual: \"bruto bilanca\"."
-  },
-  "UncategorizedPayments": {
-    "value": "Nekategorizirane uplate",
-    "note": "\"uplate\" are money received. Suggested: \"Nekategorizirane isplate\"."
-  },
-  "WagesAndSalaries": {
-    "value": "Obveze prema zaposlenima i druge obveze",
-    "note": "Reads as \"liabilities to employees and other liabilities\", a liability name on an expense account."
-  },
-  "WithholdingTaxPayable": {
-    "value": "Plaćanje poreza po odbitku",
-    "note": "Reads as \"payment of withholding tax\". Suggested: \"Obveze za porez po odbitku\"."
-  },
-  "WithholdingTaxReceipts": {
-    "value": "Primitci poreza po odbitku",
-    "note": "Reads as \"takings of withholding tax\". Suggested: \"Potvrde o porezu po odbitku\"."
   }
 }

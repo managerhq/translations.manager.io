@@ -1,95 +1,11 @@
 {
-  "AdjustedClosingBalanceAsPerBank": {
-    "value": "Pankin tilauslaskelman mukainen säädetty loppusaldo",
-    "note": "\"tilauslaskelma\" is not a bank statement."
-  },
-  "AgedPayables": {
-    "value": "Erääntyneet ostovelat",
-    "note": "Aged Receivables / Aged Payables → \"Erääntyneet myyntisaamiset\" / \"Erääntyneet ostovelat\": Overdue, not aged."
-  },
-  "AgedReceivables": {
-    "value": "Erääntyneet myyntisaamiset",
-    "note": "Aged Receivables / Aged Payables → \"Erääntyneet myyntisaamiset\" / \"Erääntyneet ostovelat\": Overdue, not aged."
-  },
-  "BankReconciliationStatement": {
-    "value": "Pankkitiliotteen tarkastuslomake",
-    "note": "Doubtful wording for a bank reconciliation report."
-  },
-  "BankReconciliations": {
-    "value": "Bankin Sovitukset",
-    "note": "Bank Reconciliations → \"Bankin Sovitukset\": \"Bankin\" is misspelt (Pankin)."
-  },
-  "BillOfMaterials": {
-    "value": "Tuoteluettelo",
-    "note": "Bill of materials → \"Tuoteluettelo\": A product catalogue."
-  },
-  "Business": {
-    "value": "Liiketoiminta",
-    "note": "Business → \"Liiketoiminta\": and."
-  },
-  "BusinessDetails": {
-    "value": "Lisätiedot",
-    "note": "Business Details → \"Lisätiedot\": reads as \"additional information\"."
-  },
-  "ClosingBalance": {
-    "value": "Päättävä tase",
-    "note": "Closing balance → \"Päättävä tase\": reads as \"closing balance sheet\"."
-  },
-  "Contributions": {
-    "value": "Osallistumiset",
-    "note": "Contributions → \"Osallistumiset\": reads as \"participations\"."
-  },
   "CostOfSales": {
     "value": "Myyntikustannukset",
     "note": "Cost of sales → \"Myyntikustannukset\": reads as \"selling costs\"."
   },
-  "DisposalDate": {
-    "value": "Poistopäivämäärä",
-    "note": "Date of disposal → \"Poistopäivämäärä\": reads \"depreciation date\"."
-  },
-  "Disposed": {
-    "value": "Hävitetty",
-    "note": "Disposed → \"Hävitetty\": reads as \"destroyed\"."
-  },
-  "Earnings": {
-    "value": "Tulot",
-    "note": "Earnings → \"Tulot\": reads as \"income\"."
-  },
-  "ExpenseClaims": {
-    "value": "Kulutilit",
-    "note": "Expense Claims → \"Kulutilit\": means \"expense accounts\"."
-  },
-  "Expense_claims": {
-    "value": "Kulukorvausta",
-    "note": "A partitive form, not a name."
-  },
-  "Fixed_assets_depreciation": {
-    "value": "Pysyvät vastaavat - arvonalentuminen",
-    "note": "Fixed assets - depreciation → \"Pysyvät vastaavat - arvonalentuminen\": impairment, not depreciation."
-  },
   "From": {
     "value": "Alkaen",
     "note": "Reads as \"starting from\", wrong for a place or a sender."
-  },
-  "FromDate": {
-    "value": "Alkaen",
-    "note": "Reads as \"starting from\", wrong for a place or a sender."
-  },
-  "HideTotalAmount": {
-    "value": "Piilota kokonaismäärä",
-    "note": "\"määrä\" is a quantity (Amount → \"Summa\")."
-  },
-  "Impersonate": {
-    "value": "Esittää",
-    "note": "Impersonate → \"Esittää\": reads as \"to perform\"."
-  },
-  "Investments": {
-    "value": "Investoinnit",
-    "note": "Capital spending; securities are \"sijoitukset\"."
-  },
-  "InvoiceAmount": {
-    "value": "Laskun määrä",
-    "note": "\"määrä\" is a quantity (Amount → \"Summa\")."
   },
   "IssueDate": {
     "value": "Julkaisupäivä",
@@ -99,37 +15,9 @@
     "value": "Kentän nimi",
     "note": "Label → \"Kentän nimi\": reads as \"field name\"."
   },
-  "LineDescription": {
-    "value": "Viivan kuvaus",
-    "note": "A drawn line (Line → \"Rivi\")."
-  },
   "Manual": {
     "value": "Käsikirja",
     "note": "Manual → \"Käsikirja\": A handbook."
-  },
-  "MultipleRates": {
-    "value": "Useita korkoja",
-    "note": "Multiple rates → \"Useita korkoja\": reads as \"several interest rates\"."
-  },
-  "Narration": {
-    "value": "Kertomus",
-    "note": "Narration → \"Kertomus\": reads as \"story\"."
-  },
-  "NewBankReconciliation": {
-    "value": "Uusi Pankkien Vastakkainasettelu",
-    "note": "New Bank Reconciliation → \"Uusi Pankkien Vastakkainasettelu\": reads as \"new confrontation of banks\"."
-  },
-  "NewRecurringSalesQuote": {
-    "value": "Uudet toistuvat myyntitilaukset",
-    "note": "Reads as \"new recurring sales orders\", and plural (Recurring Sales Quote → \"Toistuva myyntitarjous\")."
-  },
-  "ObscureModeIsOnFinancialFiguresAreConcealed": {
-    "value": "Epäselvä tilanne - Taloudelliset luvut salataan.",
-    "note": "Obscure mode is on. Financial figures are concealed. → \"Epäselvä tilanne - Taloudelliset luvut salataan.\": reads as \"unclear situation\"."
-  },
-  "OperatingActivities": {
-    "value": "Toiminnalliset aktiviteetit",
-    "note": "Operating activities → \"Toiminnalliset aktiviteetit\": usual: \"Liiketoiminnan rahavirta\"."
   },
   "PayslipItems": {
     "value": "Palkkalaskelman tiedot",
@@ -139,30 +27,6 @@
     "value": "Aste",
     "note": "Rate → \"Aste\": reads as \"degree\"."
   },
-  "RealizedGain": {
-    "value": "Todellinen Voitto",
-    "note": "Realized Gain → \"Todellinen Voitto\": reads as \"actual profit\"."
-  },
-  "RealizedInvestmentGainsLosses": {
-    "value": "Sijoitusten pääomavoitot",
-    "note": "Realized investment gains (losses) → \"Sijoitusten pääomavoitot\": drops \"realized\" and \"(losses)\"."
-  },
-  "ReorderPoint": {
-    "value": "Uudelleenjärjestyspiste",
-    "note": "Reorder point → \"Uudelleenjärjestyspiste\": reads as \"re-sorting point\"."
-  },
-  "RestoreBusiness": {
-    "value": "Palauta liiketoiminta",
-    "note": "Reads as \"business activity\"; a business in the list is \"yritys\"."
-  },
-  "Sales": {
-    "value": "Myyntilaskut",
-    "note": "Means \"sales invoices\", identical to the Sales Invoices tab. Suggested: \"Myynti\"."
-  },
-  "SettlementAmount": {
-    "value": "Maksusummanen",
-    "note": "Settlement amount → \"Maksusummanen\": not a word."
-  },
   "Suspense": {
     "value": "Aputili",
     "note": "Suspense → \"Aputili\": reads as \"auxiliary account\"."
@@ -170,9 +34,5 @@
   "TaxCodes": {
     "value": "Arvonlisäverot",
     "note": "Means \"value added taxes\", not tax codes. Possibly deliberate."
-  },
-  "TaxTransactions": {
-    "value": "Verotus",
-    "note": "Tax Transactions → \"Verotus\": reads as \"taxation\"."
   }
 }

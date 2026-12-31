@@ -1,24 +1,4 @@
 {
-  "ActualBalance": {
-    "value": "Saldo attuale",
-    "note": "Actual balance → \"Saldo attuale\": current."
-  },
-  "Amortization": {
-    "value": "Amortamento",
-    "note": "Amortization → \"Amortamento\": Typos."
-  },
-  "Are_you_sure": {
-    "value": "Sei sicuro?",
-    "note": "Singular for a plural tab: informal."
-  },
-  "BatchUpdate": {
-    "value": "Carica in Blocco",
-    "note": "Bulk upload (Bulk Update is \"Aggiorna in Blocco\")."
-  },
-  "Budget": {
-    "value": "Bilancio",
-    "note": "The balance sheet / financial statements. Suggested: \"Budget\"."
-  },
   "BusinessDetails": {
     "value": "Dettagli Business",
     "note": "Singular for a plural tab."
@@ -26,14 +6,6 @@
   "By": {
     "value": "da",
     "note": "By → \"da\": Should be \"Entro il\"."
-  },
-  "CapitalAccounts": {
-    "value": "Conto CApitale",
-    "note": "Capital Accounts → \"Conto CApitale\": Typos."
-  },
-  "CashAndCashEquivalents": {
-    "value": "Disponibilità Liquide in Cassa",
-    "note": "\"in cassa\" excludes bank balances."
   },
   "Cleared": {
     "value": "Saldato",
@@ -43,109 +15,13 @@
     "value": "Saldo liquidato",
     "note": "Both mean \"settled\", and differ."
   },
-  "CustomerStatements": {
-    "value": "Situazione Cliente",
-    "note": "Customer and supplier statements are worded differently (\"Situazione\" / \"Estratti conto\")."
-  },
-  "Disposed": {
-    "value": "Smaltito",
-    "note": "Waste disposal but Disposed fixed asset → \"Bene fisso dismesso\"."
-  },
-  "Emails": {
-    "value": "Emails",
-    "note": "Emails → \"Emails\": Typos."
-  },
-  "FindAndRecode": {
-    "value": "Trova e riscrivi il codice",
-    "note": "Reads as rewriting source code."
-  },
-  "Fixed_assets_depreciation": {
-    "value": "Immobilizzazioni Materiali - svalutazione",
-    "note": "Fixed assets - depreciation → \"Immobilizzazioni Materiali - svalutazione\": impairment. Suggested: \"ammortamento\"."
-  },
-  "Footers": {
-    "value": "Piede di pagina",
-    "note": "Singular for a plural tab."
-  },
-  "IntangibleAssets": {
-    "value": "Immobilizzazione Immateriali",
-    "note": "Intangible Assets → \"Immobilizzazione Immateriali\": Typos."
-  },
-  "InventoryWriteOffs": {
-    "value": "Rimanenze di magazzino",
-    "note": "Closing stock. Also Inventory Write-off → \"Svalutazione dell'inventario\", New Write-off → \"Nuova Cancellazione\", Write-off → \"Stralcio\"."
-  },
-  "ItemCode": {
-    "value": "Articolo",
-    "note": "Item code → \"Articolo\": loses \"code\"."
-  },
-  "LockDate": {
-    "value": "Data di chiusura",
-    "note": "Reads as closing date (\"Data di blocco\")."
-  },
-  "MoreThan": {
-    "value": "Piu di",
-    "note": "More than → \"Piu di\": Typos."
-  },
-  "MultipleRates": {
-    "value": "Tassi multipli",
-    "note": "Multiple rates → \"Tassi multipli\": reads as \"Aliquota\"."
-  },
   "NegativeInventoryClearing": {
     "value": "Liquidazione negativa dell'inventario",
     "note": "Negative inventory clearing → \"Liquidazione negativa dell'inventario\": literal, meaningless."
   },
-  "OutOfBalance": {
-    "value": "Fuori bilancio",
-    "note": "Out of balance → \"Fuori bilancio\": off-balance-sheet. Suggested: \"Sbilancio\"."
-  },
-  "PayslipTotalsPerItemAndEmployee": {
-    "value": "Totali dello scontrino per articolo e dipendente",
-    "note": "\"scontrino\" is a till receipt."
-  },
-  "Payslips": {
-    "value": "Busta Paga",
-    "note": "Singular for a plural tab."
-  },
   "QtyToBeAvailable": {
     "value": "Quantità da rendere disponibile",
     "note": "Qty to be available → \"Quantità da rendere disponibile\": reads as \"to be made available\"."
-  },
-  "RealizedInvestmentGainsLosses": {
-    "value": "Guadagni di capitale sugli investimenti",
-    "note": "Drops \"realized\" and the losses."
-  },
-  "ReverseCharged": {
-    "value": "Addebito inverso",
-    "note": "Reverse charged → \"Addebito inverso\": standard: \"Inversione contabile\"."
-  },
-  "SalesOrder": {
-    "value": "Preventivo",
-    "note": "Sales Orders / Sales Order → \"Preventivi\" / \"Preventivo\": Means quotes. \"Ordini di vendita\" (New Sales Order is already \"Nuovo Ordine di Vendita\")."
-  },
-  "SalesOrders": {
-    "value": "Preventivi",
-    "note": "Sales Orders / Sales Order → \"Preventivi\" / \"Preventivo\": Means quotes. \"Ordini di vendita\" (New Sales Order is already \"Nuovo Ordine di Vendita\")."
-  },
-  "SalesQuotes": {
-    "value": "Vendite",
-    "note": "Means \"Sales\", identical to the Sales account. Suggested: \"Preventivi\"."
-  },
-  "StatementBalance": {
-    "value": "Saldo del conto",
-    "note": "Statement balance → \"Saldo del conto\": loses \"statement\"."
-  },
-  "StatementOfChangesInEquity": {
-    "value": "Nota integrativa del Patrimonio Netto",
-    "note": "The notes to the accounts. Suggested: \"Prospetto delle variazioni del patrimonio netto\"."
-  },
-  "Summary": {
-    "value": "Sommario",
-    "note": "A table of contents. Suggested: \"Riepilogo\"."
-  },
-  "SupplierStatements": {
-    "value": "Estratti conto Fornitori",
-    "note": "Customer and supplier statements are worded differently (\"Situazione\" / \"Estratti conto\")."
   },
   "TaxCode": {
     "value": "Aliquota Fiscale",
@@ -154,9 +30,5 @@
   "TotalRate": {
     "value": "Attraversamento (100%)",
     "note": "Pass-through (100%) → \"Attraversamento (100%)\": literal, meaningless."
-  },
-  "Vacuum": {
-    "value": "Vuoto",
-    "note": "Vacuum → \"Vuoto\": literal, meaningless."
   }
 }

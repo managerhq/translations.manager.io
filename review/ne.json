@@ -1,20 +1,4 @@
 {
-  "AccountsPayable": {
-    "value": "भुक्तानी गर्नुपर्ने",
-    "note": "Bare participles with no noun."
-  },
-  "AccountsReceivable": {
-    "value": "पाउनुपर्ने",
-    "note": "Bare participles with no noun."
-  },
-  "AccumulatedDepreciation": {
-    "value": "संचित ह्रासकट्टी",
-    "note": "Depreciation is worded two ways in this file (ह्रासकट्टी / मूल्यह्रास)."
-  },
-  "ActualBalance": {
-    "value": "खूद शेष",
-    "note": "Actual balance → \"खूद शेष\": reads as \"net balance\"."
-  },
   "AgedPayables": {
     "value": "बिलम्बित भुक्तानी",
     "note": "Aged Receivables / Aged Payables → \"बिलम्बित आम्दानी\" / \"बिलम्बित भुक्तानी\": \"delayed income\" / \"delayed payment\"."
@@ -22,18 +6,6 @@
   "AgedReceivables": {
     "value": "बिलम्बित आम्दानी",
     "note": "Aged Receivables / Aged Payables → \"बिलम्बित आम्दानी\" / \"बिलम्बित भुक्तानी\": \"delayed income\" / \"delayed payment\"."
-  },
-  "Amortization": {
-    "value": "मूल्याङ्कन",
-    "note": "Reads as \"valuation\". Also Intangible assets - amortization → \"अमूर्त सम्पत्ति - मूल्याङ्कन\", New Amortization Entry → \"नयाँ मूल्याङ्कन प्रविष्टी\". Suggested: \"परिशोधन\"."
-  },
-  "AvailableCredit": {
-    "value": "प्राप्त क्रेडिट",
-    "note": "Available credit → \"प्राप्त क्रेडिट\": reads as \"received credit\"."
-  },
-  "BillOfMaterials": {
-    "value": "सामानको बीजक",
-    "note": "Bill of materials → \"सामानको बीजक\": reads as \"invoice of goods\"."
   },
   "ClearedBalance": {
     "value": "उपलब्ध शेष",
@@ -43,65 +15,13 @@
     "value": "कलम",
     "note": "Reads as \"pen\" (Edit columns uses \"स्तम्भ\")."
   },
-  "ComingDue": {
-    "value": "दायको समय आउँदै",
-    "note": "Neither says overdue or due."
-  },
-  "ConsiderationReceived": {
-    "value": "याचिका प्राप्त भयो",
-    "note": "Consideration received → \"याचिका प्राप्त भयो\": reads as \"petition received\"."
-  },
-  "CopyTo": {
-    "value": "बोधार्थ",
-    "note": "The \"cc, for information\" of a letter."
-  },
-  "CorruptDatabase": {
-    "value": "भ्रष्ट डाटाबेस",
-    "note": "\"corrupt\" in the bribery sense."
-  },
-  "CostOfSales": {
-    "value": "विक्री खर्च",
-    "note": "Reads as \"selling expense\". Suggested: \"बिक्रीको लागत\"."
-  },
-  "DaysOverdue": {
-    "value": "दिनहरु अवधिसम्म",
-    "note": "Neither says overdue or due."
-  },
-  "Depreciation": {
-    "value": "ह्रासकट्टी",
-    "note": "Depreciation is worded two ways in this file (ह्रासकट्टी / मूल्यह्रास)."
-  },
   "Drawings": {
     "value": "झिकेको",
     "note": "Bare participles with no noun."
   },
-  "Equity": {
-    "value": "समता",
-    "note": "Reads as \"equality\" (yet \"इक्विटी\" in Statement of Changes in Equity)."
-  },
-  "ExactAmount": {
-    "value": "यकीन रकम",
-    "note": "Exact amount → \"यकीन रकम\": reads as \"certain amount\"."
-  },
-  "Exactly": {
-    "value": "ठिकै",
-    "note": "Exactly → \"ठिकै\": reads as \"so-so\"."
-  },
-  "FinishedInventoryItem": {
-    "value": "समाप्त वस्तु",
-    "note": "Finished item → \"समाप्त वस्तु\": reads as \"ended item\"."
-  },
-  "Footer": {
-    "value": "पादटिप्पणी",
-    "note": "Footer → \"पादटिप्पणी\": reads as \"footnote\"."
-  },
   "ForTaxPurposesThisIs": {
     "value": "कर उद्देश्यका लागि, यो हो",
     "note": "Fragments used as field labels."
-  },
-  "Forecast": {
-    "value": "भविष्यद्वाणी",
-    "note": "Forecast → \"भविष्यद्वाणी\": reads as \"prophecy\"."
   },
   "FormDefaults": {
     "value": "निर्धारित फाराम",
@@ -115,53 +35,21 @@
     "value": "हटाउनुपर्ने समूहहरू",
     "note": "Groups to collapse → \"हटाउनुपर्ने समूहहरू\": reads as \"groups to remove\"."
   },
-  "Intangible_assets_at_cost": {
-    "value": "अस्थीर सम्पत्ती, लागत",
-    "note": "Reads as \"unstable assets\". Manager's own \"अमूर्त सम्पत्ति\" is right."
-  },
   "InventoryTransfer": {
     "value": "सूचिगत सामान चलान",
     "note": "Reads as \"challan\" (a delivery slip). Suggested: \"स्थानान्तरण\"."
-  },
-  "Investments": {
-    "value": "गुढीपत्र लगानी",
-    "note": "\"गुढीपत्र\" is not a word, probably meant \"धितोपत्र\" (securities)."
   },
   "MessageBody": {
     "value": "पूर्ण म्यासेज",
     "note": "Message body → \"पूर्ण म्यासेज\": reads as \"full message\"."
   },
-  "Narration": {
-    "value": "बयान",
-    "note": "Narration → \"बयान\": reads as \"testimony\". Usual: \"विवरण\"."
-  },
-  "Net_profit_loss": {
-    "value": "कुल नाफा (नोक्सान)",
-    "note": "Reads as \"total profit\". Suggested: \"खुद नाफा (नोक्सान)\"."
-  },
   "Never": {
     "value": "कहिल्यै पनि छैन",
     "note": "Fragments used as field labels."
   },
-  "NewAdvancedQuery": {
-    "value": "नयाँ उन्नत प्रश्नोत्तर",
-    "note": "New Advanced Query → \"नयाँ उन्नत प्रश्नोत्तर\": reads as \"question and answer\"."
-  },
-  "NewRecurringSalesQuote": {
-    "value": "नयाँ आवर्ती बिक्री भन्सार",
-    "note": "New Recurring Sales Quote → \"नयाँ आवर्ती बिक्री भन्सार\": reads as \"customs\"."
-  },
-  "NewSalesInvoice": {
-    "value": "नयाँ कर विजक",
-    "note": "New Sales Invoice → \"नयाँ कर विजक\": reads as \"new tax invoice\"."
-  },
   "OutOfBalance": {
     "value": "ब्यालेन्सबाट बाहिर",
     "note": "Out of balance → \"ब्यालेन्सबाट बाहिर\": word for word."
-  },
-  "PaidBy": {
-    "value": "द्वारा तिरेको",
-    "note": "Fragments starting with a postposition."
   },
   "PaidFrom": {
     "value": "भुक्तानीकर्ता",
@@ -171,41 +59,13 @@
     "value": "लिने",
     "note": "Payee → \"लिने\": reads as \"taker\"."
   },
-  "Port": {
-    "value": "प्रवेशमार्ग",
-    "note": "Port → \"प्रवेशमार्ग\": reads as \"entrance way\"."
-  },
-  "RealizedInvestmentGainsLosses": {
-    "value": "लगानीमा पूंजी लाभ",
-    "note": "Realized investment gains (losses) → \"लगानीमा पूंजी लाभ\": drops \"realized\" and \"(losses)\"."
-  },
-  "Receipt": {
-    "value": "आम्दानी",
-    "note": "Means \"income\" (the tab Receipts is \"रसीदहरू\"). Same in Receipts & Payments Summary → \"भुक्तानी तथा आम्दानी सारांश\". Suggested: \"रसीद\"."
-  },
   "ReceivedIn": {
     "value": "मा प्राप्त",
     "note": "Fragments starting with a postposition."
   },
-  "ReorderPoint": {
-    "value": "पुनःक्रम बिंदु",
-    "note": "Reorder point → \"पुनःक्रम बिंदु\": reads as \"re-sequence point\"."
-  },
-  "RequestForQuotation": {
-    "value": "मूल्यांकनका लागि अनुरोध",
-    "note": "Request for quotation → \"मूल्यांकनका लागि अनुरोध\": reads as \"request for valuation\"."
-  },
-  "Retained_earnings": {
-    "value": "आर्जित आम्दानी",
-    "note": "Retained earnings → \"आर्जित आम्दानी\": reads as \"earned income\"."
-  },
   "ReverseCharged": {
     "value": "उल्टो शुल्क",
     "note": "Reverse charged → \"उल्टो शुल्क\": reads as \"upside-down fee\"."
-  },
-  "SettlementAmount": {
-    "value": "समाधान रकम",
-    "note": "Settlement amount → \"समाधान रकम\": reads as \"solution amount\"."
   },
   "SubgroupOf": {
     "value": "उपसमूह को",
@@ -214,25 +74,5 @@
   "Suspense": {
     "value": "नखुलेको",
     "note": "Bare participles with no noun."
-  },
-  "TaxAudit": {
-    "value": "कर हिसाब",
-    "note": "Tax Audit → \"कर हिसाब\": reads as \"tax calculation\"."
-  },
-  "UnrealizedGains": {
-    "value": "अन्यसिद्ध लाभ",
-    "note": "Not a word in use."
-  },
-  "Vacuum": {
-    "value": "निर्जलीकरण",
-    "note": "Vacuum → \"निर्जलीकरण\": reads as \"dehydration\"."
-  },
-  "ValidFor": {
-    "value": "मान्य छ",
-    "note": "Fragments used as field labels: \"is valid\"."
-  },
-  "WriteOff": {
-    "value": "दाखिल खारेज",
-    "note": "A land registry term. Suggested: \"अपलेखन\"."
   }
 }

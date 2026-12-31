@@ -1,16 +1,4 @@
 {
-  "AgedPayables": {
-    "value": "Zastarjele obaveze",
-    "note": "Aged Receivables / Aged Payables → \"Zastarjela potraživanja\" / \"Zastarjele obaveze\": Reads as \"statute-barred\". Suggested: \"Starosna struktura potraživanja / obaveza\"."
-  },
-  "AgedReceivables": {
-    "value": "Zastarjela potraživanja",
-    "note": "Aged Receivables / Aged Payables → \"Zastarjela potraživanja\" / \"Zastarjele obaveze\": Reads as \"statute-barred\". Suggested: \"Starosna struktura potraživanja / obaveza\"."
-  },
-  "AmountToPay": {
-    "value": "Iznos za uplatu",
-    "note": "\"uplata\" is money paid in. The singular Payment is \"Isplata\"."
-  },
   "AvailableCredit": {
     "value": "Dostupni saldo",
     "note": "Available credit → \"Dostupni saldo\": reads as \"available balance\"."
@@ -19,29 +7,9 @@
     "value": "Dospijeće salda",
     "note": "Balance due → \"Dospijeće salda\": reads as \"maturity of the balance\"."
   },
-  "BillOfMaterials": {
-    "value": "Trošak materijala",
-    "note": "Reads as \"cost of materials\". Suggested: \"Sastavnica\"."
-  },
-  "BillableTimeSummary": {
-    "value": "Sažetak fakturisanog vremena",
-    "note": "Billable Time Summary → \"Sažetak fakturisanog vremena\": reads as \"invoiced time\", not billable."
-  },
-  "BookValue": {
-    "value": "Vrijednost",
-    "note": "Book value → \"Vrijednost\": just \"value\"."
-  },
   "By": {
     "value": "od",
     "note": "By → \"od\": reads as \"from\"; should be \"do\"."
-  },
-  "CapitalAccounts": {
-    "value": "Kapitalni troškovi",
-    "note": "Reads as \"capital expenditure\". The singular Capital Account is \"Konto Kapitala\". Suggested: \"Konta kapitala\"."
-  },
-  "CashBasis": {
-    "value": "Novac i novčani ekvivalenti",
-    "note": "This is the Cash & cash equivalents label. Suggested: \"Gotovinska osnova\"."
   },
   "Cleared": {
     "value": "Očišćeno",
@@ -51,61 +19,17 @@
     "value": "Dospijeće roka",
     "note": "Coming due → \"Dospijeće roka\": reads as \"maturity of the term\"."
   },
-  "Disposed": {
-    "value": "Raspolagao",
-    "note": "Reads as \"he had at his disposal\"."
-  },
-  "DisposedIntangibleAsset": {
-    "value": "Odložena nematerijalna imovina",
-    "note": "Disposed intangible asset → \"Odložena nematerijalna imovina\": \"deferred\" or \"put away\"."
-  },
-  "Division": {
-    "value": "Podjela",
-    "note": "Division / Divisions → \"Podjela\" / \"Podjele\": Reads as \"splitting\". New Division is \"Nova Divizija\"."
-  },
-  "Divisions": {
-    "value": "Podjele",
-    "note": "Division / Divisions → \"Podjela\" / \"Podjele\": Reads as \"splitting\". New Division is \"Nova Divizija\"."
-  },
-  "Extension": {
-    "value": "Produžetak",
-    "note": "Extension → \"Produžetak\": A prolongation. Suggested: \"Ekstenzija\"."
-  },
-  "Fixed_assets_at_cost": {
-    "value": "Fiksna imovina, po cijeni",
-    "note": "Reads as \"at price\". Suggested: \"po nabavnoj vrijednosti\"."
-  },
   "FreightIn": {
     "value": "Špedicija u",
     "note": "Freight-in → \"Špedicija u\": reads as \"forwarding in\"."
-  },
-  "GroupsToCollapse": {
-    "value": "Grupe za srušiti",
-    "note": "Groups to collapse → \"Grupe za srušiti\": reads as \"groups to demolish\"."
   },
   "Impersonate": {
     "value": "Pretvarati se",
     "note": "Impersonate → \"Pretvarati se\": reads as \"to pretend\"."
   },
-  "InventoryOnHand": {
-    "value": "Lager",
-    "note": "Inventory on hand → \"Lager\": colloquial."
-  },
-  "InvestmentGainsLosses": {
-    "value": "Prihodi od investicija (gubici)",
-    "note": "Investment gains (losses) → \"Prihodi od investicija (gubici)\": reads as \"income\"."
-  },
   "Narration": {
     "value": "Istorija",
     "note": "Reads as \"history\", the same word as the History screen."
-  },
-  "NewCapitalAccount": {
-    "value": "Neto konto kapitala",
-    "note": "Reads as \"Neto\" (net) instead of \"Novi\" (new)."
-  },
-  "NewPayment": {
-    "value": "Nova Uplata",
-    "note": "\"uplata\" is money paid in. The singular Payment is \"Isplata\"."
   },
   "ObscureMode": {
     "value": "Nejasan način rada",
@@ -115,30 +39,6 @@
     "value": "Dugovanje",
     "note": "Overdue → \"Dugovanje\": reads as \"debt\"."
   },
-  "Overpaid": {
-    "value": "Pretplaćen",
-    "note": "Overpaid → \"Pretplaćen\": reads as \"subscribed\". Suggested: \"Preplaćeno\"."
-  },
-  "Payments": {
-    "value": "Uplate",
-    "note": "\"uplata\" is money paid in. The singular Payment is \"Isplata\"."
-  },
-  "PayslipSummary": {
-    "value": "Sažetak uplatnice",
-    "note": "Payslip Summary → \"Sažetak uplatnice\": reads as \"payment slip\"."
-  },
-  "QtyOnHand": {
-    "value": "Dostupne količine",
-    "note": "Reads as \"available quantities\", not on hand."
-  },
-  "RealizedInvestmentGainsLosses": {
-    "value": "Kapitalni dobici na investicijama",
-    "note": "Drops \"realized\" and the losses."
-  },
-  "Receipts": {
-    "value": "Računi",
-    "note": "Reads as \"invoices, accounts\"; collides with Sales Invoices → \"Prodajni računi\". The singular Receipt is \"Priznanica\". Suggested: \"Priznanice\"."
-  },
   "Reset": {
     "value": "Poništi",
     "note": "\"Poništi\" means cancel or undo; check that it fits a reset button."
@@ -147,21 +47,9 @@
     "value": "Obrnuto naplaćeno",
     "note": "Reverse charged → \"Obrnuto naplaćeno\": reads as \"charged backwards\"."
   },
-  "Suspense": {
-    "value": "Blokiraj nalog",
-    "note": "The command \"block the order\". Suggested: \"Prolazni konto\"."
-  },
-  "ToDate": {
-    "value": "Za",
-    "note": "Reads as \"for\"; the end of a period is \"Do\"."
-  },
   "TotalRate": {
     "value": "Prođi kroz (100%)",
     "note": "Pass-through (100%) → \"Prođi kroz (100%)\": the command \"walk through\"."
-  },
-  "UncategorizedPayments": {
-    "value": "Nekategorisane Uplate",
-    "note": "\"uplata\" is money paid in. The singular Payment is \"Isplata\"."
   },
   "UnitCost": {
     "value": "Cijena po jedinici",
@@ -170,13 +58,5 @@
   "Vacuum": {
     "value": "Usisavanje",
     "note": "Vacuum → \"Usisavanje\": vacuum cleaning."
-  },
-  "WithholdingTaxPayable": {
-    "value": "Plaćanje poreza po odbitku",
-    "note": "Reads as \"payment of withholding tax\". Suggested: \"Obaveza za porez po odbitku\"."
-  },
-  "WithholdingTaxReceipts": {
-    "value": "Prihodi od poreza po odbitku",
-    "note": "Reads as \"income from withholding tax\". Suggested: \"Potvrde o porezu po odbitku\"."
   }
 }

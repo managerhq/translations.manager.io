@@ -1,12 +1,4 @@
 {
-  "BatchRecode": {
-    "value": "Hromadné překládání",
-    "note": "Reads as \"bulk translating\". Suggested: \"Dávkové přeúčtování\"."
-  },
-  "CorruptDatabase": {
-    "value": "Neporušená databáze",
-    "note": "Means \"intact database\", the opposite. Suggested: \"Poškozená databáze\"."
-  },
   "Credit": {
     "value": "Kredit",
     "note": "The accounting terms are \"Má dáti\" / \"Dal\"."
@@ -15,57 +7,9 @@
     "value": "dny",
     "note": "Should be \"dní\" after a number of five or more."
   },
-  "Debit": {
-    "value": "Dluh",
-    "note": "Debit → \"Dluh\": means \"debt\"."
-  },
-  "DebitNote": {
-    "value": "Dobropis",
-    "note": "Identical to Credit Note → \"Dobropis\". Suggested: \"Vrubopis\"."
-  },
-  "DebitNotes": {
-    "value": "Dluhopisy",
-    "note": "Debit Notes → \"Dluhopisy\": means \"bonds\". Suggested: \"Vrubopisy\"."
-  },
-  "DivisionExceptionReport": {
-    "value": "Výjimečná zpráva o divizi",
-    "note": "Reads as \"exceptional report\"; suggested: \"Sestava výjimek divizí\"."
-  },
-  "From": {
-    "value": "Od",
-    "note": "Wrong prepositions for these uses."
-  },
-  "FromDate": {
-    "value": "Od",
-    "note": "Wrong prepositions for these uses."
-  },
-  "FundsContributed": {
-    "value": "Příspěvky na fondy",
-    "note": "Reads as \"contributions to funds\". Suggested: \"Vložené prostředky\"."
-  },
-  "GoodsReceipts": {
-    "value": "Příjmové doklady",
-    "note": "Cash receipt vouchers. Suggested: \"Příjemky\" (Goods Receipt → \"Příjem zboží\"; Also acts as goods receipt → \"Slouží také jako příjemka\")."
-  },
   "Impersonate": {
     "value": "Předstírat",
     "note": "Impersonate → \"Předstírat\": reads as \"pretend\"."
-  },
-  "IntangibleAssetsLossOnDisposal": {
-    "value": "Nejmateriální aktiva - ztráta při odpisu",
-    "note": "Reads as \"invisible assets\", a made-up word \"nejmateriální\", and \"loss on write-off\". Suggested: \"Nehmotný majetek\" throughout, \"ztráta z vyřazení\"."
-  },
-  "InterdivisionalLoan": {
-    "value": "Mezioddělový úvěr",
-    "note": "Reads as \"inter-departmental\", while Division → \"Divize\". Suggested: \"Mezidivizní půjčka\"."
-  },
-  "InventoryCost": {
-    "value": "Inventář - náklady",
-    "note": "Inventory - sales / Inventory - cost → \"Inventář - prodej\" / \"Inventář - náklady\": \"inventář\" is fixtures and fittings. Should be \"Zásoby\"."
-  },
-  "InventorySales": {
-    "value": "Inventář - prodej",
-    "note": "Inventory - sales / Inventory - cost → \"Inventář - prodej\" / \"Inventář - náklady\": \"inventář\" is fixtures and fittings. Should be \"Zásoby\"."
   },
   "Manual": {
     "value": "Manuál",
@@ -79,10 +23,6 @@
     "value": "Čistý",
     "note": "The \"net of deductions\" sense; the option reads \"Čistý 30 dny\"."
   },
-  "NewDebitNote": {
-    "value": "Nový debetní doklad",
-    "note": "New Debit Note → \"Nový debetní doklad\": is a third wording."
-  },
   "PaidBy": {
     "value": "Zaplaceno od",
     "note": "Wrong prepositions for these uses."
@@ -90,10 +30,6 @@
   "QtyToBeAvailable": {
     "value": "Množství k dispozici",
     "note": "Same meaning as Qty available → \"Dostupné množství\"."
-  },
-  "RealizedInvestmentGainsLosses": {
-    "value": "Kapitálové zisky z investic",
-    "note": "Realized investment gains (losses) → \"Kapitálové zisky z investic\": drops \"realized\" and \"(losses)\"."
   },
   "ReceivedIn": {
     "value": "Přijato v",
@@ -103,10 +39,6 @@
     "value": "Zprávy",
     "note": "\"Zprávy\" means messages or news; \"Sestavy\" or \"Přehledy\" is usual for reports in accounting software."
   },
-  "RestoreBusiness": {
-    "value": "Obnovit podnikání",
-    "note": "Reads as \"resume doing business\". Suggested: \"Obnovit firmu\"."
-  },
   "TaxReconciliation": {
     "value": "Daňové vyúčtování",
     "note": "A tax settlement. Suggested: \"Odsouhlasení daně\"."
@@ -114,14 +46,6 @@
   "To": {
     "value": "Do",
     "note": "Wrong prepositions for these uses."
-  },
-  "ToDate": {
-    "value": "Do",
-    "note": "Wrong prepositions for these uses."
-  },
-  "Undo": {
-    "value": "Zpět",
-    "note": "Undo → \"Zpět\": reads as \"back\"."
   },
   "UnitCost": {
     "value": "Jednotková cena",

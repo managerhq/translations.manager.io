@@ -3,129 +3,25 @@
     "value": "ชื่อเล่น",
     "note": "Alias → \"ชื่อเล่น\": nickname."
   },
-  "Balanced": {
-    "value": "สมดุลย์",
-    "note": "Balanced / Unbalanced → \"สมดุลย์\" / \"ไม่สมดุลย์\": Stray brackets and spacing: \"สมดุล\"."
-  },
-  "BankRules": {
-    "value": "กฎระเบียบของธนาคาร",
-    "note": "Bank Rules → \"กฎระเบียบของธนาคาร\": reads as \"the bank's regulations\". Suggested: \"กฎธนาคาร\"."
-  },
   "BatchRecode": {
     "value": "การเรียกคืนจำนวนมาก",
     "note": "Batch Recode → \"การเรียกคืนจำนวนมาก\": reads as \"bulk recall\"."
-  },
-  "BillableTime": {
-    "value": "วันที่เรียกเก็บเงิน",
-    "note": "Reads as \"billing date\". Also Billable time - invoiced → \"วันที่เรียกเก็บเงิน - แจ้งหนี้แล้ว\", New Billable Time → \"สร้างวันที่เรียกเก็บเงินใหม่\". Suggested: \"เวลาที่เรียกเก็บเงินได้\"."
-  },
-  "Billable_expenses": {
-    "value": "ค่าใช้จ่ายในการเรียกเก็บเงิน",
-    "note": "Reads as \"the cost of billing\". Suggested: \"ค่าใช้จ่ายที่เรียกเก็บได้\"."
   },
   "By": {
     "value": "โดย",
     "note": "By → \"โดย\": reads as \"by someone\"."
   },
-  "ClearedBalance": {
-    "value": "ยอดคงเหลือที่ชำระแล้ว",
-    "note": "Cleared balance → \"ยอดคงเหลือที่ชำระแล้ว\": reads as \"paid balance\"."
-  },
-  "ComingDue": {
-    "value": "ครบกำหนดชำระเงิน",
-    "note": "Coming due → \"ครบกำหนดชำระเงิน\": already due."
-  },
-  "ConsiderationReceived": {
-    "value": "ได้รับการพิจารณา",
-    "note": "Consideration received → \"ได้รับการพิจารณา\": reads as \"was considered\"."
-  },
-  "Contributions": {
-    "value": "การบริจาค",
-    "note": "Donations (singular Contribution → \"เงินสมทบ\" is right)."
-  },
-  "Copy_to_clipboard": {
-    "value": "คัดลอกไปยังเนื้อที่ในหน่วยความจำที่กันไว้เก็บข้อมูลชั่วคราว",
-    "note": "Copy to clipboard → \"คัดลอกไปยังเนื้อที่ในหน่วยความจำที่กันไว้เก็บข้อมูลชั่วคราว\": Dictionary definitions as labels."
-  },
-  "CostOfSales": {
-    "value": "ค่าใช้จ่ายในการขาย",
-    "note": "Cost of sales → \"ค่าใช้จ่ายในการขาย\": selling expenses. Suggested: \"ต้นทุนขาย\"."
-  },
-  "DaysOverdue": {
-    "value": "วันที่เกินกำหนด",
-    "note": "Days overdue → \"วันที่เกินกำหนด\": reads as \"overdue date\"."
-  },
-  "Deduction": {
-    "value": "รายจ่ายที่สามารถนำมาหักออกจากรายรับ",
-    "note": "Deduction → \"รายจ่ายที่สามารถนำมาหักออกจากรายรับ\": A tax-deductible expense."
-  },
-  "Disposed": {
-    "value": "ทิ้งไปแล้ว",
-    "note": "Disposed → \"ทิ้งไปแล้ว\": reads as \"thrown away\"."
-  },
-  "Download": {
-    "value": "การบรรจุข้อมูลลงเครื่อง",
-    "note": "Download → \"การบรรจุข้อมูลลงเครื่อง\": Dictionary definitions as labels."
-  },
   "FindAndRecode": {
     "value": "ค้นหาและบันทึกใหม่",
     "note": "Find & recode → \"ค้นหาและบันทึกใหม่\": reads as \"find and save again\"."
-  },
-  "FixedAssetsAccumulatedDepreciation": {
-    "value": "สินทรัพย์ถาวร,ค่าเสื่อมราคาสะสม",
-    "note": "Fixed assets, accumulated depreciation → \"สินทรัพย์ถาวร,ค่าเสื่อมราคาสะสม\": Stray brackets and spacing."
   },
   "FundsContributed": {
     "value": "เงินสมทบ",
     "note": "Funds contributed → \"เงินสมทบ\": the payroll word."
   },
-  "GrossPay": {
-    "value": "รายจ่ายรวม",
-    "note": "Gross pay → \"รายจ่ายรวม\": reads as \"total expenses\"."
-  },
-  "HasOrderBy": {
-    "value": "สั่งโดย",
-    "note": "Order by → \"สั่งโดย\": reads as \"ordered by someone\"."
-  },
-  "History": {
-    "value": "ประวัติศาสตร์",
-    "note": "History as a school subject (\"ประวัติ\")."
-  },
   "Impersonate": {
     "value": "แอบอ้างตัวเองว่าเป็น",
     "note": "Impersonate → \"แอบอ้างตัวเองว่าเป็น\": literal."
-  },
-  "InventoryCost": {
-    "value": "สินค้าคงคลัง - มูลค่า",
-    "note": "Inventory - cost → \"สินค้าคงคลัง - มูลค่า\": reads as \"value\", not cost."
-  },
-  "InventoryKit": {
-    "value": "ชุดอุปกรณ์ที่ใช้จัดการกับสินค้าคงคลัง",
-    "note": "Inventory Kits / Inventory kit → \"ชุดอุปกรณ์ที่ใช้จัดการกับสินค้าคงคลัง\": Reads as \"equipment used to manage inventory\". Suggested: \"ชุดสินค้า\"."
-  },
-  "InventoryKits": {
-    "value": "ชุดอุปกรณ์ที่ใช้จัดการกับสินค้าคงคลัง",
-    "note": "Inventory Kits / Inventory kit → \"ชุดอุปกรณ์ที่ใช้จัดการกับสินค้าคงคลัง\": Reads as \"equipment used to manage inventory\". Suggested: \"ชุดสินค้า\"."
-  },
-  "InventoryWriteOffs": {
-    "value": "การปรับปรุงสินค้าคงคลัง",
-    "note": "Inventory Write-offs → \"การปรับปรุงสินค้าคงคลัง\": reads as \"adjustment\". Suggested: \"ตัดจำหน่าย\"."
-  },
-  "Investments": {
-    "value": "ลงทุน",
-    "note": "Investments → \"ลงทุน\": the verb \"invest\"."
-  },
-  "IssueDate": {
-    "value": "วันที่ส่งออกไป",
-    "note": "Issue date → \"วันที่ส่งออกไป\": reads as \"date sent out\"."
-  },
-  "JournalEntry": {
-    "value": "รายการปกติของกิจการ",
-    "note": "Reads as \"ordinary items of the business\". \"รายการบันทึกบัญชี\" (the tab is \"บันทึกบัญชี\")."
-  },
-  "LockDate": {
-    "value": "วันที่ถูกกำหนด",
-    "note": "Reads as \"the date that was set\". Suggested: \"วันที่ล็อก\"."
   },
   "Manual": {
     "value": "คู่มือ",
@@ -135,76 +31,12 @@
     "value": "ไม่เคย",
     "note": "Never → \"ไม่เคย\": reads as \"has never\"."
   },
-  "NewCreditNote": {
-    "value": "(สร้าง)ใบลดหนี้ใหม่",
-    "note": "New Credit Note → \"(สร้าง)ใบลดหนี้ใหม่\": Stray brackets and spacing."
-  },
-  "NewInventoryWriteOff": {
-    "value": "การแก้ไขข้อผิดพลาดทางการบัญชีใหม่",
-    "note": "New Write-off → \"การแก้ไขข้อผิดพลาดทางการบัญชีใหม่\": reads as \"accounting error correction\"."
-  },
-  "OrderNumber": {
-    "value": "จำนวนการสั่งซื้อ",
-    "note": "Reads as \"order quantity\", and identical to Order Amount."
-  },
-  "Port": {
-    "value": "Port ของ TCP/IP ในการสื่อสาร",
-    "note": "Port → \"Port ของ TCP/IP ในการสื่อสาร\": Dictionary definitions as labels."
-  },
-  "Protocol": {
-    "value": "พิธีสาร",
-    "note": "Protocol → \"พิธีสาร\": diplomatic."
-  },
-  "RealizedInvestmentGainsLosses": {
-    "value": "กำไรทุนจากการลงทุน",
-    "note": "Drops \"realized\" and the losses."
-  },
-  "ReceiptRules": {
-    "value": "กฎการรับรอง",
-    "note": "Receipt Rules → \"กฎการรับรอง\": reads as \"certification rules\"."
-  },
-  "ReceivedIn": {
-    "value": "ได้รับจาก",
-    "note": "Reads as \"received from\", the opposite sense. Suggested: \"รับเข้าบัญชี\"."
-  },
   "ReverseCharged": {
     "value": "คิดค่าบริการย้อนกลับ",
     "note": "Reverse charged → \"คิดค่าบริการย้อนกลับ\": literal."
   },
-  "RoundDecimals": {
-    "value": "กลมทศนิยม",
-    "note": "Round decimals → \"กลมทศนิยม\": literal."
-  },
-  "SalePrice": {
-    "value": "ลดราคา",
-    "note": "Sales price → \"ลดราคา\": reads as \"discount\". Suggested: \"ราคาขาย\"."
-  },
-  "SpecialAccount": {
-    "value": "บัญชีออมเพื่อเกษียณอายุ",
-    "note": "Special Account / Special Accounts → \"บัญชีออมเพื่อเกษียณอายุ\" / \"บัญชีออมเพื่อเกษียณอายุหลายอัน\": Reads as \"retirement savings account\". Suggested: \"บัญชีพิเศษ\"."
-  },
-  "SpecialAccounts": {
-    "value": "บัญชีออมเพื่อเกษียณอายุหลายอัน",
-    "note": "Special Account / Special Accounts → \"บัญชีออมเพื่อเกษียณอายุ\" / \"บัญชีออมเพื่อเกษียณอายุหลายอัน\": Reads as \"retirement savings account\". Suggested: \"บัญชีพิเศษ\"."
-  },
-  "Tabs": {
-    "value": "จุดตั้งระยะ",
-    "note": "The tab stops of a word processor. Suggested: \"แท็บ\"."
-  },
-  "TaxInclusiveTotal": {
-    "value": "ยอดรวมรวมภาษี",
-    "note": "Newly translated; correct but reads awkwardly (\"รวมรวม\")."
-  },
   "TotalRate": {
     "value": "ผ่านทาง (100%)",
     "note": "Pass-through (100%) → \"ผ่านทาง (100%)\": literal."
-  },
-  "Unbalanced": {
-    "value": "ไม่สมดุลย์",
-    "note": "Balanced / Unbalanced → \"สมดุลย์\" / \"ไม่สมดุลย์\": Stray brackets and spacing: \"สมดุล\"."
-  },
-  "WeightedAverageCost": {
-    "value": "ค่าใช้จ่ายเฉลี่ยถ่วงน้ำหนัก",
-    "note": "Weighted average cost → \"ค่าใช้จ่ายเฉลี่ยถ่วงน้ำหนัก\": reads as \"expense\", not cost (\"ต้นทุน\")."
   }
 }

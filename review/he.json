@@ -3,18 +3,6 @@
     "value": "מקובל",
     "note": "Accepted → \"מקובל\": reads as \"customary\"."
   },
-  "BalanceDue": {
-    "value": "יתרה עד",
-    "note": "Balance due → \"יתרה עד\": cut short."
-  },
-  "Bank_account": {
-    "value": "מס' חשבון בנק",
-    "note": "Bank account → \"מס' חשבון בנק\": reads as \"bank account no.\"."
-  },
-  "BillOfMaterials": {
-    "value": "חשבונית של חומרים",
-    "note": "Reads as \"invoice of materials\". Suggested: \"עץ מוצר\"."
-  },
   "By": {
     "value": "על ידי",
     "note": "By → \"על ידי\": \"by\" a person."
@@ -31,189 +19,21 @@
     "value": "מאוזן נקי",
     "note": "Cleared balance → \"מאוזן נקי\": meaningless."
   },
-  "ComingDue": {
-    "value": "התקנה בקרוב",
-    "note": "Coming due → \"התקנה בקרוב\": reads as \"installation soon\"."
-  },
-  "Contributions": {
-    "value": "תרומות",
-    "note": "Contributions → \"תרומות\": donations; suggested: \"הפרשות מעסיק\"."
-  },
-  "CreditNote": {
-    "value": "שטר אשראי",
-    "note": "Credit Note → \"שטר אשראי\": reads as \"credit bill\"."
-  },
-  "CreditNotes": {
-    "value": "אשראי זמין",
-    "note": "Means \"available credit\", identical to the label Available credit."
-  },
-  "CurrencyGainsLosses": {
-    "value": "רווחים (הפסדים) ממרחקי החליפין",
-    "note": "Reads as \"from the distances of exchange\". Suggested: \"מהפרשי שער\"."
-  },
-  "DebitNote": {
-    "value": "פתק חיוב",
-    "note": "Debit Note → \"פתק חיוב\": reads as \"debit slip of paper\"."
-  },
-  "DeliveryNote": {
-    "value": "הערה למשלוח",
-    "note": "Delivery Note → \"הערה למשלוח\": reads as \"comment for shipment\"."
-  },
-  "DisposalDate": {
-    "value": "תאריך של ביטול",
-    "note": "Reads as \"cancellation\". Suggested: \"גריעה\" or \"מימוש\"."
-  },
-  "Disposed": {
-    "value": "הושמד",
-    "note": "Disposed → \"הושמד\": reads as \"destroyed\"."
-  },
-  "DisposedFixedAsset": {
-    "value": "נכס קבוע שהושלך",
-    "note": "Disposed fixed asset → \"נכס קבוע שהושלך\": reads as \"thrown away\"."
-  },
-  "DisposedIntangibleAsset": {
-    "value": "נכס בלתי מוחשי שהושהה",
-    "note": "Disposed intangible asset → \"נכס בלתי מוחשי שהושהה\": reads as \"suspended\"."
-  },
-  "Division": {
-    "value": "חלוקה",
-    "note": "Division → \"חלוקה\": reads as \"distribution\"."
-  },
-  "DivisionExceptionReport": {
-    "value": "דוח חריגים של המחלקה",
-    "note": "Four words for one thing. Suggested: \"חטיבה\"."
-  },
-  "Divisions": {
-    "value": "חֲלָקוֹת",
-    "note": "With vowel points; Suggested: \"plots of land\"."
-  },
-  "DueDate": {
-    "value": "עד תאריך",
-    "note": "Due date → \"עד תאריך\": reads as \"until date\"."
-  },
-  "EmployeeClearingAccount": {
-    "value": "חשבון ניכיון של עובד",
-    "note": "\"ניכיון\" is bill discounting. Suggested: \"חשבון מעבר עובדים\"."
-  },
-  "FixedAssetsLossOnDisposal": {
-    "value": "נכסים קבועים - הפסד בהפקעה",
-    "note": "Fixed assets - loss on disposal → \"נכסים קבועים - הפסד בהפקעה\": reads as \"expropriation\"."
-  },
-  "Fixed_assets_depreciation": {
-    "value": "נכסים קבועים - פשיטה",
-    "note": "Fixed assets - depreciation → \"נכסים קבועים - פשיטה\": \"פשיטה\" is a raid."
-  },
   "ForecastProfitAndLossStatement": {
     "value": "תחזית דוח רווחים והפסדים",
     "note": "The profit and loss statement is named two ways across these labels."
-  },
-  "Forecasts": {
-    "value": "חזיות",
-    "note": "Forecasts → \"חזיות\": reads as \"fronts\", or \"bras\"."
-  },
-  "GeneralLedgerSummary": {
-    "value": "סה\"כ מס",
-    "note": "Means \"tax total\" and is identical to Tax Summary."
-  },
-  "General_ledger": {
-    "value": "מאזן בוחן",
-    "note": "This is the usual Hebrew term for a trial balance. Suggested: \"ספר ראשי\" or \"כרטסת\"."
   },
   "HasWhere": {
     "value": "איפה…",
     "note": "Where → \"איפה…\": same as Received."
   },
-  "HourlyRate": {
-    "value": "שכר שעתי",
-    "note": "An hourly wage, not a billing rate."
-  },
-  "IntangibleAssetsLossOnDisposal": {
-    "value": "נכסים בלתי מוחשיים - הפסד מהתמחור",
-    "note": "Intangible assets - loss on disposal → \"נכסים בלתי מוחשיים - הפסד מהתמחור\": reads as \"pricing\"."
-  },
-  "InterdivisionalLoan": {
-    "value": "הלוואה בין מחלקותית",
-    "note": "Four words for one thing. Suggested: \"חטיבה\"."
-  },
-  "InventoryWriteOff": {
-    "value": "קילוף מלאי",
-    "note": "Inventory Write-off → \"קילוף מלאי\": reads as \"peeling\"."
-  },
-  "InventoryWriteOffs": {
-    "value": "המחקות מלאי",
-    "note": "Inventory Write-offs → \"המחקות מלאי\": not a word."
-  },
-  "Manual": {
-    "value": "מדריך",
-    "note": "Manual → \"מדריך\": A guide; suggested: \"ידני\"."
-  },
-  "NewBankReconciliation": {
-    "value": "פיקוח חשבון בנק חדש",
-    "note": "New Bank Reconciliation → \"פיקוח חשבון בנק חדש\": reads as \"supervision\"."
-  },
-  "NewCreditNote": {
-    "value": "הערת אשראי חדשה",
-    "note": "Reads as \"new credit comment\". Suggested: \"הודעת זיכוי\" / \"הודעות זיכוי\"."
-  },
-  "NewDebitNote": {
-    "value": "הערת חיוב חדשה",
-    "note": "New Debit Note → \"הערת חיוב חדשה\": reads as \"comment\". Suggested: \"הודעת חיוב\"."
-  },
-  "NewDeliveryNote": {
-    "value": "הערה חדשה",
-    "note": "Reads as \"new comment\". Manager itself has Also acts as delivery note → \"משמש גם כתעודת משלוח\". Suggested: \"תעודת משלוח\"."
-  },
   "NewDivision": {
     "value": "חטיבה חדשה",
     "note": "Four words for one thing. Suggested: \"חטיבה\"."
   },
-  "NewForecast": {
-    "value": "חזית חדשה",
-    "note": "Reads as \"new front\", while Forecast → \"תחזית\" is right."
-  },
-  "NewInventoryWriteOff": {
-    "value": "פסד חדש",
-    "note": "First letter missing. Suggested: \"מחיקת מלאי\"."
-  },
-  "None": {
-    "value": "אף אחד",
-    "note": "None → \"אף אחד\": reads as \"nobody\"."
-  },
-  "ObscureModeIsOnFinancialFiguresAreConcealed": {
-    "value": "מצב מוסתר מופעל. המספרים הכלכליים מוסתרים.",
-    "note": "Reads as \"economic numbers\"; should be \"כספיים\"."
-  },
-  "OperatingActivities": {
-    "value": "פעילות המבצע",
-    "note": "Reads as \"activity of the operation\"; suggested: \"פעילות שוטפת\"."
-  },
-  "Overdue": {
-    "value": "פג תוקף אתמול",
-    "note": "Overdue → \"פג תוקף אתמול\": reads as \"expired yesterday\"."
-  },
   "PaidFrom": {
     "value": "שולם מאת",
     "note": "The sender sense, wrong for locations and date ranges."
-  },
-  "PartiallyInvoiced": {
-    "value": "חשבונית חלקית",
-    "note": "Partially Invoiced → \"חשבונית חלקית\": A noun, \"partial invoice\"."
-  },
-  "Payslip": {
-    "value": "שטר שכר",
-    "note": "Payslip / Payslips → \"שטר שכר\" / \"שטרי שכר\": Reads as \"wage bill of exchange\"."
-  },
-  "PayslipItems": {
-    "value": "פריטים בשכר תלוש",
-    "note": "Garbled word order. Suggested: \"תלוש שכר\", \"תלושי שכר\", \"רכיבי שכר\"."
-  },
-  "Payslips": {
-    "value": "שטרי שכר",
-    "note": "Payslip / Payslips → \"שטר שכר\" / \"שטרי שכר\": Reads as \"wage bill of exchange\"."
-  },
-  "Port": {
-    "value": "נמל",
-    "note": "Port → \"נמל\": A sea port."
   },
   "ProfitAndLossStatementAccount": {
     "value": "חשבון דוח הרווחים וההפסדים",
@@ -227,92 +47,12 @@
     "value": "קבוצת דוחות רווחים והפסדים",
     "note": "The profit and loss statement is named two ways across these labels."
   },
-  "PurchaseOrder": {
-    "value": "הזמנה רכש",
-    "note": "Purchase Order → \"הזמנה רכש\": ungrammatical."
-  },
-  "PurchaseOrders": {
-    "value": "הזמנות",
-    "note": "Drops \"purchase\", same as Orders."
-  },
-  "PurchaseQuotes": {
-    "value": "ציטוטים לרכישה",
-    "note": "Purchase Quotes → \"ציטוטים לרכישה\": and."
-  },
-  "Quotes": {
-    "value": "ציטוטים",
-    "note": "Quotes → \"ציטוטים\": citations from a text."
-  },
   "ReceivedIn": {
     "value": "התקבל",
     "note": "Received in → \"התקבל\": same as Received."
   },
-  "Reconciliation": {
-    "value": "פיוס",
-    "note": "Reconciliation → \"פיוס\": making peace."
-  },
-  "Retained_earnings": {
-    "value": "רווחים מוחזקים",
-    "note": "Word for word; usual: \"עודפים\"."
-  },
-  "StartingBalance": {
-    "value": "מאזן התחלתי",
-    "note": "\"מאזן\" is a balance sheet (New Starting Balance → \"יתרה התחלתית חדשה\" has the right word). Suggested: \"יתרות פתיחה\". Same error in Statement balance → \"מאזן דוחות\"."
-  },
-  "StartingBalances": {
-    "value": "מאזנים תחילתיים",
-    "note": "\"מאזן\" is a balance sheet (New Starting Balance → \"יתרה התחלתית חדשה\" has the right word). Suggested: \"יתרות פתיחה\". Same error in Statement balance → \"מאזן דוחות\"."
-  },
-  "Subject": {
-    "value": "נושה",
-    "note": "Reads as \"creditor\", a typo for \"נושא\"."
-  },
-  "Suspense": {
-    "value": "מושהה",
-    "note": "An adjective, \"suspended\". Usual: \"חשבון מעבר\"."
-  },
-  "TaxReconciliation": {
-    "value": "איזון מסים",
-    "note": "Tax Reconciliation → \"איזון מסים\": reads as \"balancing of taxes\"."
-  },
-  "TaxablePurchasesPerSupplier": {
-    "value": "רכישות מס על פי ספק",
-    "note": "Taxable Purchases per Supplier → \"רכישות מס על פי ספק\": reads as \"tax purchases\"."
-  },
   "TotalRate": {
     "value": "עבירה (100%)",
     "note": "Pass-through (100%) → \"עבירה (100%)\": reads as \"offence\"."
-  },
-  "TrialBalance": {
-    "value": "מאזן מדד",
-    "note": "Reads as \"index balance\", not a term. Suggested: \"מאזן בוחן\". Together with the line above, the two reports are effectively swapped."
-  },
-  "UnitCost": {
-    "value": "עלויות יחידה",
-    "note": "Unit cost → \"עלויות יחידה\": plural."
-  },
-  "WithholdingTax": {
-    "value": "מס שהוזז",
-    "note": "Withholding tax → \"מס שהוזז\": reads as \"tax that was moved\"."
-  },
-  "WithholdingTaxPayable": {
-    "value": "מס המכנס לתשלום",
-    "note": "Five different wrong renderings. Suggested: \"ניכוי מס במקור\"."
-  },
-  "WithholdingTaxReceipt": {
-    "value": "קבלה על מס שנשאר",
-    "note": "Five different wrong renderings. Suggested: \"ניכוי מס במקור\"."
-  },
-  "WithholdingTaxReceipts": {
-    "value": "קבלות מס שנשמר",
-    "note": "Five different wrong renderings. Suggested: \"ניכוי מס במקור\"."
-  },
-  "WithholdingTaxReceivable": {
-    "value": "מס שנשמר לקבלה",
-    "note": "Five different wrong renderings. Suggested: \"ניכוי מס במקור\"."
-  },
-  "WrittenOff": {
-    "value": "נכתב",
-    "note": "Written-off → \"נכתב\": reads as \"was written\"."
   }
 }

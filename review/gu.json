@@ -7,204 +7,20 @@
     "value": "પ્રાપ્ત કરવાની રકમો",
     "note": "Aged Receivables / Aged Payables → \"પ્રાપ્ત કરવાની રકમો\" / \"ચૂકવવાની રકમો\": \"aged\" is lost."
   },
-  "AlsoActsAsGoodsReceipt": {
-    "value": "ખરીદી માલ સજર તરીકે પણ કામ કરે છે",
-    "note": "\"સજર\" is not a word."
-  },
-  "Amortization": {
-    "value": "મૂલ્યહ્રાસ",
-    "note": "The usual word is \"ઘસારો\"."
-  },
-  "Are_you_sure": {
-    "value": "શું તમે ખાતરી છો?",
-    "note": "Are you sure? → \"શું તમે ખાતરી છો?\": ungrammatical."
-  },
-  "BankReconciliationStatement": {
-    "value": "બેંક મેળખપાત નિવેદન",
-    "note": "Doubtful wording (Invoices looks singular)."
-  },
-  "BillableTime_Movement": {
-    "value": "બિલબલ સમય - ચલણ",
-    "note": "Billable time - movement → \"બિલબલ સમય - ચલણ\": \"ચલણ\" is currency."
-  },
-  "BookValue": {
-    "value": "પુસ્તક મૂલ્ય",
-    "note": "Book value → \"પુસ્તક મૂલ્ય\": A physical book."
-  },
   "By": {
     "value": "દ્વારા",
     "note": "By → \"દ્વારા\": the agent \"by\"."
-  },
-  "Cleared": {
-    "value": "સફાયી",
-    "note": "Cleared → \"સફાયી\": reads as \"cleaning\"."
-  },
-  "ClearedBalance": {
-    "value": "સપાટી બેલેન્સ",
-    "note": "Cleared balance → \"સપાટી બેલેન્સ\": reads as \"surface balance\"."
-  },
-  "CloudEdition": {
-    "value": "મેઘ આવૃત્તિ",
-    "note": "Cloud Edition → \"મેઘ આવૃત્તિ\": A rain cloud."
-  },
-  "ConsiderationReceived": {
-    "value": "વિચાર મેળવ્યો",
-    "note": "Consideration received → \"વિચાર મેળવ્યો\": reads as \"received a thought\"."
-  },
-  "CustomFields": {
-    "value": "વૈવિધ્યપૂર્ણ ક્ષેત્રો",
-    "note": "Custom Fields → \"વૈવિધ્યપૂર્ણ ક્ષેત્રો\": reads as \"diverse areas\"."
-  },
-  "DeliveryNotes": {
-    "value": "વહેલી નોંધો",
-    "note": "Delivery Notes → \"વહેલી નોંધો\": reads as \"early notes\"."
-  },
-  "DisposedIntangibleAsset": {
-    "value": "વેચાણ અસ્પષ્ટ સંપત્તિ",
-    "note": "Disposed intangible asset → \"વેચાણ અસ્પષ્ટ સંપત્તિ\": reads as \"sale unclear asset\"."
-  },
-  "Drawings": {
-    "value": "નિકાસી",
-    "note": "Drawings → \"નિકાસી\": reads as \"export\"."
-  },
-  "EmployeeClearingAccount": {
-    "value": "કર્મચારી સ્પષ્ટ ખાતું",
-    "note": "Employee clearing account → \"કર્મચારી સ્પષ્ટ ખાતું\": reads as \"obvious account\"."
-  },
-  "Every": {
-    "value": "દરરોજ",
-    "note": "Every → \"દરરોજ\": reads as \"every day\"."
-  },
-  "GoodsReceipts": {
-    "value": "વસ્ત્રો રસીદી",
-    "note": "\"વસ્ત્રો\" means clothes; it stands where \"goods\" or \"item\" is meant."
-  },
-  "HasOrderBy": {
-    "value": "ઓર્ડર દ્વારા ...",
-    "note": "Order by → \"ઓર્ડર દ્વારા ...\": purchase order."
-  },
-  "HasWhere": {
-    "value": "ક્યાં…",
-    "note": "Where → \"ક્યાં…\": the question word."
-  },
-  "HideItemNameOnPrintedDocuments": {
-    "value": "છાપેલા દસ્તાવેજોપર વસ્ત્રોનું નામ છુપાવો",
-    "note": "\"વસ્ત્રો\" means clothes; it stands where \"goods\" or \"item\" is meant."
   },
   "IntangibleAssets": {
     "value": "અસ્પર્શી સંપત્તિ",
     "note": "Intangible Assets → \"અસ્પર્શી સંપત્તિ\": reads as \"untouchable\"; usual \"અમૂર્ત\"."
   },
-  "InventorySales": {
-    "value": "ઇન્વેન્ટોરી - વેચાણ",
-    "note": "Inventory rendered differently in each label."
-  },
-  "Investment": {
-    "value": "આવેશ",
-    "note": "Investment → \"આવેશ\": reads as \"rage\"."
-  },
-  "InvestmentGainsLosses": {
-    "value": "નિવેશ આકરા (બંધ પરાવાર)",
-    "note": "Investment gains (losses) → \"નિવેશ આકરા (બંધ પરાવાર)\": meaningless."
-  },
-  "InvestmentMarketPrices": {
-    "value": "બિનમુલ્યવાન બજારના ભાવ",
-    "note": "Investment Market Prices → \"બિનમુલ્યવાન બજારના ભાવ\": reads as \"worthless market prices\"."
-  },
-  "Invoices": {
-    "value": "ભરતિયું",
-    "note": "Doubtful wording (Invoices looks singular)."
-  },
-  "LatePaymentFee": {
-    "value": "અંતિમ ચુકવણીની ફી",
-    "note": "Late Payment Fee → \"અંતિમ ચુકવણીની ફી\": reads as \"final payment fee\"."
-  },
-  "LockDate": {
-    "value": "તાલી તારીખ",
-    "note": "Reads as \"clap date\". Suggested: \"લૉક તારીખ\"."
-  },
-  "NewGoodsReceipt": {
-    "value": "નવી વસ્ત્રી રસીદ",
-    "note": "\"વસ્ત્રો\" means clothes; it stands where \"goods\" or \"item\" is meant."
-  },
-  "NewSalesQuote": {
-    "value": "નવું વેચાણ ભાવ",
-    "note": "New Sales Quote → \"નવું વેચાણ ભાવ\": reads as \"new selling price\"."
-  },
-  "NewWithholdingTaxReceipt": {
-    "value": "નવીન વિભાજન કર રસીદ",
-    "note": "New Withholding Tax Receipt → \"નવીન વિભાજન કર રસીદ\": reads as \"division tax\"."
-  },
-  "NonInventoryItems": {
-    "value": "ગેર-ઇન્વેન્ટોરી આઇટમ્સ",
-    "note": "But Non-inventory Item → \"બિન-ઇન્વેન્ટોરી વસ્તુ\"."
-  },
-  "Payee": {
-    "value": "પેઈ",
-    "note": "Payee → \"પેઈ\": transliteration."
-  },
-  "PayslipTotalsPerItemAndEmployee": {
-    "value": "વસ્ત્રો અને કર્મચારી પ્રમાણે પેસ્લિપ કુલ",
-    "note": "\"વસ્ત્રો\" means clothes; it stands where \"goods\" or \"item\" is meant."
-  },
-  "PurchaseQuote": {
-    "value": "ખરીદી ભાવનું અવલોકન",
-    "note": "Purchase Quote → \"ખરીદી ભાવનું અવલોકન\": reads as \"review of purchase price\"."
-  },
   "RealizedGain": {
     "value": "અસલી લાભ",
     "note": "Realized Gain → \"અસલી લાભ\": reads as \"genuine gain\"."
   },
-  "ReceiveRepliesAtADifferentAddressThanYouSendFrom": {
-    "value": "તમે મોકલી રહ્યાં છો તે સરખા સરનામાઓ ઉપર ઈમેઇલ પ્રતિસાદો મેળવો",
-    "note": "Says \"the same addresses\", the opposite."
-  },
-  "Reference": {
-    "value": "હવાલો",
-    "note": "In accounting a transfer entry while Automatic reference → \"સ્વચાલિત સંદર્ભ\"."
-  },
-  "ReorderPoint": {
-    "value": "પુનઃક્રમાંકન બિંદુ",
-    "note": "Reorder point → \"પુનઃક્રમાંકન બિંદુ\": reads as \"renumbering point\"."
-  },
   "Retained_earnings": {
     "value": "અનામત આવક",
     "note": "Retained earnings → \"અનામત આવક\": reads as \"reserve income\"."
-  },
-  "RoundDecimals": {
-    "value": "દશાંશને ફેરવો",
-    "note": "Round decimals → \"દશાંશને ફેરવો\": reads as \"turn the decimals\"."
-  },
-  "RoundingExpense": {
-    "value": "ગોલ ખર્ચ",
-    "note": "Rounding expense → \"ગોલ ખર્ચ\": reads as \"round-shaped expense\"."
-  },
-  "SettlementAmount": {
-    "value": "થીજોગ રકમ",
-    "note": "Settlement amount → \"થીજોગ રકમ\": not a word."
-  },
-  "Suspense": {
-    "value": "અવનિહિત",
-    "note": "Not a word. Suggested: \"ઉપલક ખાતું\"."
-  },
-  "TaxPayable": {
-    "value": "ચૂકવવાયેલ કર",
-    "note": "Malformed, reads \"tax paid\". Suggested: \"ચૂકવવાપાત્ર કર\"."
-  },
-  "Undo": {
-    "value": "રદ કરો",
-    "note": "Undo → \"રદ કરો\": reads as \"cancel\"."
-  },
-  "WeightedAverageCost": {
-    "value": "વજનદાર સરેરાશ ખર્ચ",
-    "note": "Weighted average cost → \"વજનદાર સરેરાશ ખર્ચ\": reads as \"heavy\"."
-  },
-  "WithholdingTaxReceipt": {
-    "value": "ટેક્સ રિસીટ ગ્રાહકો",
-    "note": "Withholding tax receipt → \"ટેક્સ રિસીટ ગ્રાહકો\": reads as \"tax receipt customers\"."
-  },
-  "WriteOff": {
-    "value": "લેખાજોખામાં છોડી દેવું",
-    "note": "Four unrelated renderings, none usable."
   }
 }

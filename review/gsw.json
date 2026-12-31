@@ -1,20 +1,4 @@
 {
-  "AgedPayables": {
-    "value": "betagte Verbindlichkeiten",
-    "note": "Aged Receivables / Aged Payables → \"Betagte Forderungen\" / \"betagte Verbindlichkeiten\": \"betagt\" means elderly. Suggested: \"Fälligkeitsliste Debitoren / Kreditoren\"."
-  },
-  "AgedReceivables": {
-    "value": "Betagte Forderungen",
-    "note": "Aged Receivables / Aged Payables → \"Betagte Forderungen\" / \"betagte Verbindlichkeiten\": \"betagt\" means elderly. Suggested: \"Fälligkeitsliste Debitoren / Kreditoren\"."
-  },
-  "Amortization": {
-    "value": "Tilgung",
-    "note": "Amortization → \"Tilgung\": loan repayment. Suggested: \"Amortisation\"."
-  },
-  "AmortizationRate": {
-    "value": "Amortisationsrate",
-    "note": "Amortization rate → \"Amortisationsrate\": \"Satz\" / \"Sätze\"."
-  },
   "Assets": {
     "value": "Vermögen",
     "note": "The Swiss heading is \"Aktiven\"."
@@ -27,22 +11,6 @@
     "value": "Finanzaufwand",
     "note": "Finance costs in general. Suggested: \"Bankspesen\"."
   },
-  "BillableTime_Movement": {
-    "value": "verrechenbare Zeit - Reisekosten",
-    "note": "Reads as \"travel costs\". Suggested: \"... - Veränderung\"."
-  },
-  "Business": {
-    "value": "Geschäftlich",
-    "note": "Business → \"Geschäftlich\": adjective."
-  },
-  "By": {
-    "value": "durch",
-    "note": "By → \"durch\": Both should be \"bis\"."
-  },
-  "Cancelled": {
-    "value": "Abgesagt",
-    "note": "Cancelled → \"Abgesagt\": reads as \"Storniert\"."
-  },
   "Cleared": {
     "value": "Freigegeben",
     "note": "Cleared → \"Freigegeben\": reads as \"released\"."
@@ -51,113 +19,33 @@
     "value": "Ausgeglichener Saldo",
     "note": "Reads as \"settled balance\". Suggested: \"Verbucht\" / \"Verbuchter Saldo\"."
   },
-  "ClosingBalance": {
-    "value": "Schlussbilanz",
-    "note": "\"Bilanz\" is a statement, not a balance. Suggested: \"Eröffnungssaldi\", \"Schlusssaldo\"."
-  },
   "CostOfSales": {
     "value": "Verkaufskosten",
     "note": "Cost of sales → \"Verkaufskosten\": selling expenses. Suggested: \"Warenaufwand\"."
-  },
-  "CreateAndAddAnother": {
-    "value": "erstellen & hinzufügen",
-    "note": "Create & add another → \"erstellen & hinzufügen\": loses \"another\"."
-  },
-  "CreditLimit": {
-    "value": "Kredithöhe",
-    "note": "Credit limit → \"Kredithöhe\": reads as \"Kreditlimite\"."
-  },
-  "CustomIncomeAccount": {
-    "value": "Benutzerdefiniertes Einkommenskonto",
-    "note": "Custom income account → \"Benutzerdefiniertes Einkommenskonto\": reads as \"Ertragskonto\"."
-  },
-  "Customize": {
-    "value": "benutzerdefiniert",
-    "note": "Customize → \"benutzerdefiniert\": adjective; Suggested: \"Anpassen\"."
-  },
-  "DisposedIntangibleAsset": {
-    "value": "verfallene immaterielle Vermögen",
-    "note": "Disposed intangible asset → \"verfallene immaterielle Vermögen\": reads as \"expired\", and ungrammatical."
-  },
-  "Drawings": {
-    "value": "Graphiken",
-    "note": "Drawings → \"Graphiken\": pictures. Suggested: \"Privatbezüge\"."
   },
   "Earnings": {
     "value": "Einnahmen",
     "note": "Earnings → \"Einnahmen\": reads as \"receipts\"."
   },
-  "FixedAssetDisposal": {
-    "value": "Entsorgung von Anlagevermögen",
-    "note": "Fixed Asset Disposal → \"Entsorgung von Anlagevermögen\": reads as \"waste disposal\"."
-  },
   "Fixed_asset": {
     "value": "Anlagevermögen",
     "note": "Fixed asset → \"Anlagevermögen\": A collective noun (\"Anlagegut\")."
-  },
-  "Impersonate": {
-    "value": "Benutzer ausführen ...",
-    "note": "Reads as \"execute user\". Suggested: \"Als Benutzer anmelden\"."
   },
   "Investments": {
     "value": "Investitionen",
     "note": "Capital spending; securities are meant (\"Wertschriften\", \"Finanzanlagen\")."
   },
-  "Item": {
-    "value": "Artikel",
-    "note": "Item → \"Artikel\": A product."
-  },
   "Liabilities": {
     "value": "Passiven",
     "note": "In Swiss usage includes equity (\"Fremdkapital\")."
-  },
-  "LockDate": {
-    "value": "Daten sichern",
-    "note": "Means \"back up data\". Suggested: \"Sperrdatum\"."
-  },
-  "Manual": {
-    "value": "Handbuch",
-    "note": "Manual → \"Handbuch\": A handbook. Suggested: \"Manuell\"."
-  },
-  "ObscureModeIsOnFinancialFiguresAreConcealed": {
-    "value": "Obskure Modus ist aktiviert. Finanzielle Figuren sind verborgen.",
-    "note": "Word for word; \"Figuren\" are shapes or characters."
   },
   "PaidFrom": {
     "value": "bezahlt durch",
     "note": "Reads as \"paid by\", next to Paid by → \"Bezahlt von\"."
   },
-  "ProfitAndLossStatementAccount": {
-    "value": "Gewinn und Verlustrechnung Konto",
-    "note": "Uses \"Gewinn und Verlustrechnung\" while the report itself is called \"Erfolgsrechnung\"."
-  },
-  "ProfitAndLossStatementGroup": {
-    "value": "Gewinn und Verlustrechnung Gruppe",
-    "note": "Uses \"Gewinn und Verlustrechnung\" while the report itself is called \"Erfolgsrechnung\"."
-  },
-  "Rate": {
-    "value": "Bewertung",
-    "note": "Rate → \"Bewertung\": reads as \"valuation\"."
-  },
-  "RealizedInvestmentGainsLosses": {
-    "value": "Kapitalgewinne aus Kapitalanlagen",
-    "note": "Realized investment gains (losses) → \"Kapitalgewinne aus Kapitalanlagen\": drops \"realized\" and \"(losses)\"."
-  },
-  "RequestForQuotation": {
-    "value": "Angebot Anfrage",
-    "note": "Request for quotation → \"Angebot Anfrage\": reads as \"Offertanfrage\"."
-  },
-  "Retained_earnings": {
-    "value": "Rückstellungen",
-    "note": "Means provisions, a liability. Suggested: \"Gewinnvortrag\" or \"Gewinnreserven\"."
-  },
   "ReverseCharged": {
     "value": "Umgekehrt belastet",
     "note": "Reverse charged → \"Umgekehrt belastet\": literal, unclear."
-  },
-  "ShowBalancesForSpecifiedPeriod": {
-    "value": "zeige Abrechnungen für den angegebenen Zeitraum",
-    "note": "\"Abrechnungen\" are settlements or bills. Suggested: \"Saldi\"."
   },
   "StartingBalances": {
     "value": "Eröffnungsbilanzen",
@@ -167,20 +55,8 @@
     "value": "Durchgang (100%)",
     "note": "Pass-through (100%) → \"Durchgang (100%)\": literal, unclear."
   },
-  "UnitCost": {
-    "value": "Stückekost",
-    "note": "Unit cost → \"Stückekost\": not a word. Suggested: \"Stückkosten\"."
-  },
   "Vacuum": {
     "value": "Vakuum",
     "note": "Vacuum → \"Vakuum\": literal."
-  },
-  "WithholdingTax": {
-    "value": "Abgeltungssteuer",
-    "note": "A German tax on investment income. \"Quellensteuer\", which Manager uses in Withholding tax payable → \"Zu zahlende Quellensteuer\"."
-  },
-  "WithholdingTaxReceivable": {
-    "value": "Abgeltungssteuer Forderungen",
-    "note": "A German tax on investment income. \"Quellensteuer\", which Manager uses in Withholding tax payable → \"Zu zahlende Quellensteuer\"."
   }
 }
