@@ -10,7 +10,19 @@ to `main`. This repository is where translations are changed; Manager takes them
 | `/<code>/` | every label of one language beside the English, with the missing ones marked |
 | `/<code>.json` | the language file itself, as Manager reads it |
 | `/en/`, `/en.json` | the English text, generated from Manager's `Strings.cs` |
-| `/index.json` | list of the languages, with a SHA-256 hash of each file so unchanged ones can be skipped |
+| `/translations.zip` | every language file in one archive, for Manager's build to download |
+
+## Downloading
+
+Manager's build takes all the translations in one request:
+
+```
+https://translations.manager.io/translations.zip
+```
+
+The archive holds one file per language at its top level (`af.json`, `ar.json`, … `zh-tw.json`), in the form
+Manager embeds them. There is no `en.json` in it: Manager has the English in `Strings.cs`. The same
+translations always give the same bytes, so the archive changes only when a translation does.
 
 ## Translating
 
@@ -97,6 +109,7 @@ translations/     the language files: the only thing translators change
 scripts/english.mjs reads the English text from Manager's Strings.cs
 scripts/check.mjs the checks
 scripts/build.mjs writes _site/
+scripts/zip.mjs   writes translations.zip
 scripts/serve.mjs local preview
 public/           style sheet, script and icons, copied as they are
 netlify.toml      Netlify build settings

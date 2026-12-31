@@ -5,15 +5,15 @@
 //   /<code>/          every label of one language beside the English
 //   /<code>.json      the language file itself: what Manager downloads
 //   /en.json          the English text in the same form, generated from Strings.cs
-//   /index.json       list of the languages, with a hash of each file so unchanged ones can be skipped
+//   /translations.zip every language file in one archive: what Manager's build downloads
 //
 // Run "node scripts/check.mjs" first (npm run build does): this script assumes the files are sound.
 
 import fs from 'node:fs';
 import path from 'node:path';
-import crypto from 'node:crypto';
 import { fileURLToPath } from 'node:url';
 import { english as fetchEnglish, stringsPage } from './english.mjs';
+import { zip } from './zip.mjs';
 
 const root = path.join(path.dirname(fileURLToPath(import.meta.url)), '..');
 const source = path.join(root, 'translations');
@@ -46,7 +46,7 @@ const files = fs.readdirSync(source).filter(x => x.endsWith('.json')).map(file =
 
 // English is listed with the translations so that it gets a page and a file of its own.
 const languages = [['en', english], ...files].map(([code, language]) => {
-    // Published in one fixed form, so the hash does not depend on the line endings of the checkout.
+    // Published in one fixed form, so the files do not depend on the line endings of the checkout.
     const json = JSON.stringify(language, null, 2) + '\n';
     const translated = keys.filter(key => typeof language.strings[key] === 'string').length;
     return {
@@ -56,7 +56,6 @@ const languages = [['en', english], ...files].map(([code, language]) => {
         direction: language.direction,
         strings: language.strings,
         json,
-        sha256: crypto.createHash('sha256').update(json).digest('hex'),
         translated,
         missing: keys.length - translated,
         percent: Math.floor(translated / keys.length * 100),
@@ -101,7 +100,7 @@ ${content}
             <a href="${site.guides}">Guides</a>
             <a href="${site.forum}">Forum</a>
             <a href="${site.repository}">GitHub</a>
-            <a href="/index.json">index.json</a>
+            <a href="/translations.zip">translations.zip</a>
         </div>
     </footer>
 </body>
@@ -216,19 +215,11 @@ for (const language of languages) {
     write(`${language.code}.json`, language.json);
 }
 
-write('index.json', JSON.stringify({
-    labels: keys.length,
-    english: site.strings,
-    languages: languages.filter(x => x.code !== 'en').map(x => ({
-        code: x.code,
-        englishName: x.englishName,
-        nativeName: x.nativeName,
-        direction: x.direction,
-        translated: x.translated,
-        url: `${site.url}/${x.code}.json`,
-        sha256: x.sha256,
-    })),
-}, null, 2) + '\n');
+// Every translation in one archive, files at its top level, named as Manager embeds them.
+// English is left out: Manager has it in Strings.cs.
+const translations = languages.filter(x => x.code !== 'en');
+const archive = zip(translations.map(x => ({ name: `${x.code}.json`, data: x.json })));
+write('translations.zip', archive);
 
 write('sitemap.xml', `<?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
@@ -236,4 +227,4 @@ ${['/', ...languages.map(x => `/${x.code}/`)].map(url => `    <url><loc>${site.u
 </urlset>
 `);
 
-console.log(`Built ${languages.length} languages, ${keys.length} labels each, into _site/`);
+console.log(`Built ${languages.length} languages, ${keys.length} labels each, into _site/ (translations.zip: ${Math.round(archive.length / 1024)} KB)`);
