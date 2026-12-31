@@ -9,6 +9,7 @@ to `main`. This repository is where translations are changed; Manager takes them
 | `/` | every language, with how much of it is translated |
 | `/<code>/` | every label of one language beside the English, with the missing ones marked |
 | `/<code>.json` | the language file itself, as Manager reads it |
+| `/en/`, `/en.json` | the English text, generated from Manager's `Strings.cs` |
 | `/index.json` | list of the languages, with a SHA-256 hash of each file so unchanged ones can be skipped |
 
 ## Translating
@@ -31,9 +32,14 @@ To correct or add a translation, open the language on the site and choose **Edit
 file here), change the text on the right of the colon, and propose the change. Once it is merged the site
 is rebuilt.
 
-- **`en.json` is the source.** Its keys are the labels Manager has; a key that is not in `en.json` is an error.
+- **English is not translated here.** The authoritative English text is in Manager's source code,
+  [`Strings.cs`](https://github.com/managerhq/Manager/blob/main/ManagerServer/Globalization/Strings.cs).
+  There is no `en.json` in this repository: the build reads the English from that file. See [English](#english).
+- **A key that is not a label in `Strings.cs` is an error.** Delete it.
 - **Never change a key** (the text on the left). Only the value is translated.
-- **A missing label is shown in English.** To add one, copy its line from `en.json` and translate the value.
+- **A missing label is shown in English.** To add one, take its key from the
+  language's page on the site (or from [`/en.json`](https://translations.manager.io/en.json)) and add a line
+  with the translation.
   If you are unsure of a translation, leave the key out rather than guess.
 - **Keep placeholders.** `{0}`, `{1}` stand for values Manager fills in. The translation must have the same
   ones as the English, in whatever order suits the language.
@@ -51,7 +57,7 @@ npm test         # check the translations only
 npm run fix      # repair the defects that have only one possible repair
 ```
 
-`scripts/check.mjs` finds mechanical defects only: invalid JSON, unknown keys, empty values, broken
+`scripts/check.mjs` finds mechanical defects only: invalid JSON, keys Manager does not have, empty values, broken
 placeholders, stray whitespace, invisible or lost characters. It does not judge wording. A defect fails the
 build, so a broken file is never deployed and the site keeps serving the last good one.
 
@@ -60,16 +66,35 @@ build, so a broken file is never deployed and the site keeps serving the last go
 Add `translations/<code>.json` with `englishName`, `nativeName`, `direction` (`ltr` or `rtl`) and `strings`.
 The code is lower case, as Manager uses it: `de`, `gsw`, `zh-tw`. Nothing else needs changing.
 
-## Adding or changing a label
+## English
 
-Labels come from Manager. A new one is added to `en.json` first; each language shows it in English until it
-is translated. When the English wording of a label changes its meaning, delete that key from the other
-languages so they fall back to English instead of saying the old thing.
+The authoritative source of the English text is
+[`ManagerServer/Globalization/Strings.cs`](https://github.com/managerhq/Manager/blob/main/ManagerServer/Globalization/Strings.cs)
+in the Manager repository. Every label is a property there, named by its key, with the English wording as
+its fallback:
+
+```csharp
+public static string AccessToken => Get(nameof(AccessToken)) ?? "Access Token";
+```
+
+Manager shows that English text whenever a language has no translation for the key, and for English itself,
+so it needs no English file and this repository has none. `scripts/english.mjs` fetches `Strings.cs` from
+GitHub whenever the translations are checked or the site is built, and the English on the site (`/en/`,
+`/en.json`) is generated from it. If GitHub cannot be reached, the copy fetched last (`.cache/`) is used.
+
+- **To change English wording or add a label,** change `Strings.cs` in Manager and push it. The site shows
+  it from its next build; a push to Manager does not rebuild this site by itself.
+- **To check against a `Strings.cs` that is not pushed yet,** set the environment variable `STRINGS_CS` to
+  its path.
+- **A new label** is shown in English in every language until it is translated.
+- **When the English wording of a label changes its meaning,** delete that key from the other languages so
+  they fall back to English instead of saying the old thing.
 
 ## Layout
 
 ```
 translations/     the language files: the only thing translators change
+scripts/english.mjs reads the English text from Manager's Strings.cs
 scripts/check.mjs the checks
 scripts/build.mjs writes _site/
 scripts/serve.mjs local preview

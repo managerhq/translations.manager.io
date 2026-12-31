@@ -11,6 +11,7 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
+import { english as fetchEnglish } from './english.mjs';
 
 const dir = path.join(path.dirname(fileURLToPath(import.meta.url)), '..', 'translations');
 const fix = process.argv.includes('--fix');
@@ -20,7 +21,8 @@ const fix = process.argv.includes('--fix');
 const zeroWidthSpaceAllowed = new Set(['km', 'lo', 'my', 'th']);
 
 const read = file => JSON.parse(fs.readFileSync(path.join(dir, file), 'utf8'));
-const english = read('en.json').strings;
+// English comes from Manager's Strings.cs, not from a file here (see english.mjs).
+const english = await fetchEnglish();
 const placeholders = text => (text.match(/\{\d+\}/g) || []).sort().join(' ');
 const hasQuote = text => /["“”„«»]/.test(text);
 
@@ -108,13 +110,16 @@ for (const file of fs.readdirSync(dir).filter(x => x.endsWith('.json')).sort()) 
         report(null, 'needs strings');
         continue;
     }
-    if (code === 'en') continue;
+    if (code === 'en') {
+        report(null, 'does not belong here: English comes from Strings.cs in Manager (see README.md, "English")');
+        continue;
+    }
 
     let dirty = false;
     for (const [key, original] of Object.entries(language.strings)) {
         const en = english[key];
         if (en === undefined) {
-            report(key, 'is not a key in en.json');
+            report(key, 'is not a label in Manager (Strings.cs): delete the key');
             continue;
         }
         if (typeof original !== 'string') {

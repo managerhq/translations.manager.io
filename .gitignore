@@ -1,2 +1,4 @@
 node_modules/
 _site/
+# Strings.cs as last fetched from the Manager source, used when GitHub cannot be reached
+.cache/

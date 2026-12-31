@@ -1,8 +1,10 @@
-// Builds the site into _site/ from translations/*.json. No dependencies.
+// Builds the site into _site/ from translations/*.json and the English text in Manager's Strings.cs
+// (see english.mjs). No dependencies.
 //
 //   /                 every language with how much of it is translated
 //   /<code>/          every label of one language beside the English
 //   /<code>.json      the language file itself: what Manager downloads
+//   /en.json          the English text in the same form, generated from Strings.cs
 //   /index.json       list of the languages, with a hash of each file so unchanged ones can be skipped
 //
 // Run "node scripts/check.mjs" first (npm run build does): this script assumes the files are sound.
@@ -11,6 +13,7 @@ import fs from 'node:fs';
 import path from 'node:path';
 import crypto from 'node:crypto';
 import { fileURLToPath } from 'node:url';
+import { english as fetchEnglish, stringsPage } from './english.mjs';
 
 const root = path.join(path.dirname(fileURLToPath(import.meta.url)), '..');
 const source = path.join(root, 'translations');
@@ -24,6 +27,7 @@ const site = {
     guides: 'https://guides.manager.io',
     repository: 'https://github.com/managerhq/translations.manager.io',
     branch: 'main',
+    strings: stringsPage,
 };
 
 const escape = text => String(text).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
@@ -35,12 +39,13 @@ const write = (file, content) => {
 
 // ---------- Read ----------
 
-const english = JSON.parse(fs.readFileSync(path.join(source, 'en.json'), 'utf8'));
+const english = { englishName: 'English', nativeName: 'English', direction: 'ltr', strings: await fetchEnglish() };
 const keys = Object.keys(english.strings);
 
-const languages = fs.readdirSync(source).filter(x => x.endsWith('.json')).map(file => {
-    const code = file.slice(0, -5);
-    const language = JSON.parse(fs.readFileSync(path.join(source, file), 'utf8'));
+const files = fs.readdirSync(source).filter(x => x.endsWith('.json')).map(file => [file.slice(0, -5), JSON.parse(fs.readFileSync(path.join(source, file), 'utf8'))]);
+
+// English is listed with the translations so that it gets a page and a file of its own.
+const languages = [['en', english], ...files].map(([code, language]) => {
     // Published in one fixed form, so the hash does not depend on the line endings of the checkout.
     const json = JSON.stringify(language, null, 2) + '\n';
     const translated = keys.filter(key => typeof language.strings[key] === 'string').length;
@@ -121,7 +126,8 @@ function home() {
         url: '/',
         content: `        <h1>Translations of Manager.io</h1>
         <p class="lead">Manager is translated into ${translations.length} languages by its users. Each language has ${keys.length.toLocaleString('en')} labels. Pick a language to see what it says and what is still missing; a label without a translation is shown in English.</p>
-        <p>To correct or add a translation, open the language and choose <strong>Edit on GitHub</strong>. <a href="${site.repository}#translating">How translating works</a> · <a href="/en/">English labels</a></p>
+        <p>To correct or add a translation, open the language and choose <strong>Edit on GitHub</strong>. <a href="${site.repository}#translating">How translating works</a></p>
+        <p>The English text is not translated here: it comes from Manager's source code, <a href="${site.strings}"><code>Strings.cs</code></a>, which is the authority on what each label says. <a href="/en/">English labels</a></p>
 
         <div class="toolbar">
             <input type="search" id="filter" placeholder="Find a language" aria-label="Find a language" autocomplete="off">
@@ -152,7 +158,7 @@ function languagePage(language) {
     }).join('\n');
 
     const status = isEnglish
-        ? `${keys.length.toLocaleString('en')} labels. English is the source every other language is translated from.`
+        ? `${keys.length.toLocaleString('en')} labels. English is the language every other language is translated from.`
         : language.missing === 0
             ? `All ${keys.length.toLocaleString('en')} labels are translated.`
             : `${language.translated.toLocaleString('en')} of ${keys.length.toLocaleString('en')} labels are translated (${language.percent}%). ${language.missing.toLocaleString('en')} missing, shown in English in Manager.`;
@@ -164,9 +170,13 @@ function languagePage(language) {
         content: `        <p class="crumbs"><a href="/">All languages</a></p>
         <h1>${escape(language.englishName)}${sameName ? '' : ` <span class="native" lang="${language.code}" dir="${language.direction}">${escape(language.nativeName)}</span>`}</h1>
         <p class="lead">${status}</p>
-        ${isEnglish ? '' : `<p>${bar(language)}</p>`}
+        ${isEnglish
+            ? `<p>The authoritative English text is in Manager's source code, in <a href="${site.strings}"><code>Strings.cs</code></a>. This page and <a href="/en.json"><code>en.json</code></a> are generated from it on every build; there is no English file to edit here. To change English wording or add a label, change <code>Strings.cs</code>.</p>`
+            : `<p>${bar(language)}</p>`}
         <p class="actions">
-            <a class="btn btn-primary" href="${site.repository}/edit/${site.branch}/translations/${language.code}.json">Edit on GitHub</a>
+            ${isEnglish
+                ? `<a class="btn btn-primary" href="${site.strings}">Strings.cs on GitHub</a>`
+                : `<a class="btn btn-primary" href="${site.repository}/edit/${site.branch}/translations/${language.code}.json">Edit on GitHub</a>`}
             <a class="btn" href="/${language.code}.json">${language.code}.json</a>
             <a class="btn" href="${site.repository}/commits/${site.branch}/translations/${language.code}.json">History</a>
         </p>
@@ -207,9 +217,9 @@ for (const language of languages) {
 }
 
 write('index.json', JSON.stringify({
-    source: 'en',
     labels: keys.length,
-    languages: languages.map(x => ({
+    english: site.strings,
+    languages: languages.filter(x => x.code !== 'en').map(x => ({
         code: x.code,
         englishName: x.englishName,
         nativeName: x.nativeName,
