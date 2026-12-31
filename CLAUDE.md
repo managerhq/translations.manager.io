@@ -57,7 +57,7 @@ the rules for keys and placeholders, and the commands. This file adds only what 
 - Run `npm run fix`, then `npm test`. It must pass: a defect fails the Netlify build.
 - The checks are mechanical only and do not judge wording. Passing does not mean the translation is good.
 - Report what you translated, what you left out and why.
-- One language per commit. A push to `main` deploys; do not push unless asked.
+- A push to `main` deploys; do not push unless asked.
 
 ## Scripts
 
