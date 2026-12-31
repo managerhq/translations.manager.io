@@ -71,6 +71,10 @@
     "value": "Codsiga Canshuurta Cusub",
     "note": "Looked wrong when the file was reviewed."
   },
+  "PasswordResetCodeSent": {
+    "value": "Waxaan iimayl kuugu soo dirnay koodhka dib-u-dejinta erayga sirta. Hoos ku geli isaga iyo eraygaaga sirta cusub. Koodhku wuxuu ku dhacayaa 1 saac gudaheed.",
+    "note": "Translated with low confidence; please check the grammar of the sentence."
+  },
   "PurchaseInvoice": {
     "value": "Qaan sheegta Soo iib-sashada",
     "note": "Invoice is worded many different ways in this file."
@@ -110,6 +114,10 @@
   "TaxPayable": {
     "value": "Canshuur la bixi karo",
     "note": "Reads as \"tax that can be paid\"."
+  },
+  "TooManyResetAttempts": {
+    "value": "Isku dayo badan oo dib-u-dejinta erayga sirta ah ayaa la farsameynayaa. Fadlan sug wax yar oo isku day mar kale.",
+    "note": "Translated with low confidence; please check the grammar of the sentence."
   },
   "TotalRate": {
     "value": "Mareegga (100%)",

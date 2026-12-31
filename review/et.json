@@ -3,6 +3,14 @@
     "value": "Maksetähtaja ületanud ostuarved",
     "note": "Reads as \"overdue purchase invoices\", but the report lists all unpaid ones."
   },
+  "BankFeedProvider": {
+    "value": "Pangaandmete teenusepakkuja",
+    "note": "Translated with low confidence: \"bank feed\" is rendered as \"bank data\" (pangaandmed); please confirm the usual term."
+  },
+  "BankFeedProviders": {
+    "value": "Pangaandmete teenusepakkujad",
+    "note": "Translated with low confidence: \"bank feed\" is rendered as \"bank data\" (pangaandmed); please confirm the usual term."
+  },
   "Cleared": {
     "value": "Korrastatud",
     "note": "Cleared / Cleared balance → \"Korrastatud\" / \"Korrastatud saldo\": Reads as \"tidied\"."
@@ -11,9 +19,17 @@
     "value": "Korrastatud saldo",
     "note": "Cleared / Cleared balance → \"Korrastatud\" / \"Korrastatud saldo\": Reads as \"tidied\"."
   },
+  "ConnectToBankFeedProvider": {
+    "value": "Ühenda pangaandmete teenusepakkujaga",
+    "note": "Translated with low confidence: \"bank feed\" is rendered as \"bank data\" (pangaandmed); please confirm the usual term."
+  },
   "CustomerStatement": {
     "value": "Müügireskontro",
     "note": "Customer Statement → \"Müügireskontro\": the sales ledger."
+  },
+  "DisconnectFromBankFeedProvider": {
+    "value": "Katkesta ühendus pangaandmete teenusepakkujaga",
+    "note": "Translated with low confidence: \"bank feed\" is rendered as \"bank data\" (pangaandmed); please confirm the usual term."
   },
   "Drawings": {
     "value": "Sularaha väljamaksed omanikele",
@@ -38,6 +54,10 @@
   "Manual": {
     "value": "Kasutusjuhend",
     "note": "Manual → \"Kasutusjuhend\": A user manual. Suggested: \"Käsitsi\"."
+  },
+  "NewBankFeedProvider": {
+    "value": "Uus pangaandmete teenusepakkuja",
+    "note": "Translated with low confidence: \"bank feed\" is rendered as \"bank data\" (pangaandmed); please confirm the usual term."
   },
   "NonInventoryItem": {
     "value": "Teenuste artikkel",

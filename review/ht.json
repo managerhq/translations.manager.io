@@ -3,6 +3,22 @@
     "value": "Non lòt",
     "note": "Alias → \"Non lòt\": Word-for-word."
   },
+  "CashFlowStatement": {
+    "value": "Eta flou trezori",
+    "note": "Translated with low confidence: \"Eta flou trezori\" is modelled on the French \"état des flux de trésorerie\"; please confirm the accounting term."
+  },
+  "CashFlowStatementGroup": {
+    "value": "Gwoup eta flou trezori",
+    "note": "Translated with low confidence: \"Eta flou trezori\" is modelled on the French \"état des flux de trésorerie\"; please confirm the accounting term."
+  },
+  "CashFlowStatementGroups": {
+    "value": "Gwoup eta flou trezori",
+    "note": "Translated with low confidence: \"Eta flou trezori\" is modelled on the French \"état des flux de trésorerie\"; please confirm the accounting term."
+  },
+  "CashTransactionForCashFlowStatementPurposes": {
+    "value": "Tranzaksyon lajan kach pou eta flou trezori",
+    "note": "Translated with low confidence: \"Eta flou trezori\" is modelled on the French \"état des flux de trésorerie\"; please confirm the accounting term."
+  },
   "Cleared": {
     "value": "Mete a zero",
     "note": "Cleared → \"Mete a zero\": reads as \"set to zero\"."

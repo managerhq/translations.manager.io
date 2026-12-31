@@ -67,6 +67,10 @@
     "value": "بار بار واپسې پېسې کټکې",
     "note": "The recurring labels looked machine-translated and partly Urdu."
   },
+  "RecurringPurchaseOrder": {
+    "value": "تکراري د خریدارۍ فرمان",
+    "note": "Translated with low confidence; please check the word order."
+  },
   "RecurringPurchaseOrders": {
     "value": "بار بار پیداوړونکی خریداري احکامات",
     "note": "The recurring labels looked machine-translated and partly Urdu."

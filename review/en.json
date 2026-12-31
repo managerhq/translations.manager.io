@@ -23,6 +23,10 @@
     "value": "days",
     "note": "Shown after a number: \"Net [30] days\", \"Valid for [30] days\", \"If paid within [10] days\"."
   },
+  "DropHistory": {
+    "value": "Drop History",
+    "note": "Option when importing a business: removes all edit history (the record of changes) from the imported business. \"Drop\" means delete."
+  },
   "Every": {
     "value": "Every",
     "note": "Prefix before a number in the interval of a recurring transaction (\"Every [2] ...\")."

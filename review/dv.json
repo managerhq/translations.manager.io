@@ -3,6 +3,10 @@
     "value": "ކަނޑުގައި ޖެހިދާނެ",
     "note": "Coming due → \"ކަނޑުގައި ޖެހިދާނެ\": reads as \"may hit at sea\"."
   },
+  "CreatePassword": {
+    "value": "ޕާސްވޯޑް ކްރިއޭޓް ކުރޭ",
+    "note": "Translated with low confidence by combining loanwords already used in this file; please check the grammar."
+  },
   "Deduction": {
     "value": "ކަނޑާ",
     "note": "Deduction → \"ކަނޑާ\": is a different word."
@@ -38,6 +42,14 @@
   "RemoveBusiness": {
     "value": "ބިޒްނެސް ފުރަތަމަ ނުވަތަ ފޮހެލާ",
     "note": "Roughly \"business first or delete\"."
+  },
+  "ResetPassword": {
+    "value": "ޕާސްވޯޑް ރީސެޓް ކުރޭ",
+    "note": "Translated with low confidence by combining loanwords already used in this file; please check the grammar."
+  },
+  "SendResetCode": {
+    "value": "ރީސެޓް ކޯޑް ފޮނުއްވާ",
+    "note": "Translated with low confidence by combining loanwords already used in this file; please check the grammar."
   },
   "Until": {
     "value": "އަށް",
