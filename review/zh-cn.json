@@ -1,4 +1,32 @@
 {
+  "AddNonInventoryCostIntoProduction": {
+    "value": "将非库存物品加入生产",
+    "note": "Add non-inventory cost into production → \"将非库存物品加入生产\": says items, not costs."
+  },
+  "AgedPayables": {
+    "value": "累计应付",
+    "note": "Aged Receivables / Aged Payables → \"累计应收\" / \"累计应付\": Accumulated. Suggested: \"应收账款账龄\" / \"应付账款账龄\"."
+  },
+  "AgedReceivables": {
+    "value": "累计应收",
+    "note": "Aged Receivables / Aged Payables → \"累计应收\" / \"累计应付\": Accumulated. Suggested: \"应收账款账龄\" / \"应付账款账龄\"."
+  },
+  "AutomaticReference": {
+    "value": "自动引用",
+    "note": "Automatic reference → \"自动引用\": reads as \"编号\", \"自动编号\"."
+  },
+  "BankReconciliation": {
+    "value": "银行对帐单",
+    "note": "Bank Reconciliation → \"银行对帐单\": A bank statement. Suggested: \"银行对账\"."
+  },
+  "CashAndCashEquivalents": {
+    "value": "现金与硬通货",
+    "note": "Cash & cash equivalents → \"现金与硬通货\": reads as \"hard currency\". Suggested: \"现金及现金等价物\"."
+  },
+  "ControlAccount": {
+    "value": "统计账目",
+    "note": "Reads as \"statistics account\"; Control Accounts is \"控制账户\"."
+  },
   "CustomReports": {
     "value": "自订报告",
     "note": "Says \"自订\" for custom; most labels in this file say \"自定义\"."
@@ -11,16 +39,124 @@
     "value": "自订标题",
     "note": "Says \"自订\" for custom; most labels in this file say \"自定义\"."
   },
+  "DepreciationRate": {
+    "value": "贬值率",
+    "note": "Depreciation rate → \"贬值率\": reads as \"折旧率\"."
+  },
   "DisplayOnView": {
     "value": "打印自订项目",
     "note": "Says \"自订\" for custom; most labels in this file say \"自定义\"."
+  },
+  "Drawings": {
+    "value": "透支",
+    "note": "Drawings → \"透支\": an overdraft. Suggested: \"提款\"."
+  },
+  "Earnings": {
+    "value": "利润",
+    "note": "Earnings → \"利润\": profit."
+  },
+  "ExpenseClaimPayers": {
+    "value": "费用索赔付款人",
+    "note": "Expense Claim Payers / Expense Claims Summary → \"费用索赔付款人\" / \"费用索赔摘要\": A damages claim; the tab is \"费用报销\"."
+  },
+  "ExpenseClaimsSummary": {
+    "value": "费用索赔摘要",
+    "note": "Expense Claim Payers / Expense Claims Summary → \"费用索赔付款人\" / \"费用索赔摘要\": A damages claim; the tab is \"费用报销\"."
   },
   "FilterByCustomField": {
     "value": "以自订域筛选",
     "note": "Says \"自订\" for custom; most labels in this file say \"自定义\"."
   },
+  "FixedAssetsLossOnDisposal": {
+    "value": "固定资产-盘亏",
+    "note": "Fixed assets - loss on disposal → \"固定资产-盘亏\": A stocktake shortage. Suggested: \"固定资产-处置损失\"."
+  },
+  "FormDefaults": {
+    "value": "默认表单",
+    "note": "Form Defaults → \"默认表单\": default form. Suggested: \"表单默认值\"."
+  },
+  "FreightIn": {
+    "value": "入库",
+    "note": "Freight-in → \"入库\": reads as \"put into stock\". Suggested: \"进货运费\"."
+  },
+  "General_ledger": {
+    "value": "流水账",
+    "note": "General Ledger → \"流水账\": A day book. Suggested: \"总账\"."
+  },
+  "IntangibleAssetsAmortization": {
+    "value": "无形资产-分期偿还",
+    "note": "Intangible assets - amortization → \"无形资产-分期偿还\": loan repayment. Suggested: \"无形资产-摊销\"."
+  },
+  "LineDescription": {
+    "value": "线描述",
+    "note": "Line description → \"线描述\": A drawn line. Suggested: \"行\"."
+  },
+  "Lines": {
+    "value": "线",
+    "note": "Lines → \"线\": A drawn line. Suggested: \"行\"."
+  },
+  "Manual": {
+    "value": "手册",
+    "note": "Manual → \"手册\": A handbook. Suggested: \"手动\"."
+  },
+  "NewExchangeRate": {
+    "value": "更新汇率",
+    "note": "New Exchange Rate → \"更新汇率\": update."
+  },
+  "Pending": {
+    "value": "未核实",
+    "note": "Pending → \"未核实\": unverified. Suggested: \"待处理\"."
+  },
   "QtyToInvoice": {
     "value": "应发票数量",
     "note": "Awkward; \"待开票数量\" is the usual wording."
+  },
+  "Rate": {
+    "value": "利率",
+    "note": "Rate → \"利率\": interest rate; Suggested: \"税率\"."
+  },
+  "RealizedInvestmentGainsLosses": {
+    "value": "投资的资本收益",
+    "note": "Drops \"realized\" and the losses."
+  },
+  "ReceivedIn": {
+    "value": "收入账户",
+    "note": "Received in → \"收入账户\": reads \"income account\". Suggested: \"收款账户\"."
+  },
+  "RemoveBusiness": {
+    "value": "删除企业",
+    "note": "Remove Business → \"删除企业\": says delete."
+  },
+  "ReorderPoint": {
+    "value": "重新排序点",
+    "note": "Reorder point → \"重新排序点\": re-sorting. Suggested: \"再订购点\"."
+  },
+  "Role": {
+    "value": "权限",
+    "note": "Role → \"权限\": the word for permissions."
+  },
+  "Rounding": {
+    "value": "舍去",
+    "note": "Rounding → \"舍去\": truncate. Suggested: \"舍入费用\" / \"舍入\"."
+  },
+  "RoundingExpense": {
+    "value": "清算损失",
+    "note": "Rounding expense → \"清算损失\": liquidation loss."
+  },
+  "ShowBalancesForSpecifiedPeriod": {
+    "value": "显示设定期间的资产负债表",
+    "note": "Show balances for specified period → \"显示设定期间的资产负债表\": says balance sheet."
+  },
+  "SmtpServer": {
+    "value": "简易邮件传输协议服务器",
+    "note": "SMTP server → \"简易邮件传输协议服务器\": the abbreviation spelled out."
+  },
+  "Until": {
+    "value": "直到",
+    "note": "From / To / Until → \"来自\" / \"致\" / \"直到\": Sender / addressee sense. Suggested: \"从\" / \"至\"."
+  },
+  "UntilFurtherNotice": {
+    "value": "无限循环",
+    "note": "Until further notice → \"无限循环\": infinite loop."
   }
 }

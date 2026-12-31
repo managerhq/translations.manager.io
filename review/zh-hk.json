@@ -1,4 +1,148 @@
 {
+  "AccessType": {
+    "value": "取存類別",
+    "note": "Characters transposed; the word is \"存取\"."
+  },
+  "Active": {
+    "value": "封存",
+    "note": "Means \"archived\", the opposite. Suggested: \"有效\", \"使用中\"."
+  },
+  "BillableTime_Movement": {
+    "value": "計費時間 - 流動",
+    "note": "Billable time - movement → \"計費時間 - 流動\": reads as \"flow\"."
+  },
+  "By": {
+    "value": "至",
+    "note": "Due date options: not understandable as payment terms."
+  },
+  "CanHavePendingTransactions": {
+    "value": "可能有未完成交易",
+    "note": "Can have pending transactions → \"可能有未完成交易\": reads as \"might have unfinished transactions\"."
+  },
+  "CreditNote": {
+    "value": "應付折讓通知書",
+    "note": "Credit Note / Credit Notes → \"應付折讓通知書\": The prefixes \"應付\" (payable) and \"應收\" (receivable) read as swapped. Usual: \"貸項通知單\" / \"借項通知單\"."
+  },
+  "CreditNotes": {
+    "value": "應付折讓通知書",
+    "note": "Credit Note / Credit Notes → \"應付折讓通知書\": The prefixes \"應付\" (payable) and \"應收\" (receivable) read as swapped. Usual: \"貸項通知單\" / \"借項通知單\"."
+  },
+  "CustomAccess": {
+    "value": "自設取存",
+    "note": "Characters transposed; the word is \"存取\"."
+  },
+  "CustomTitle": {
+    "value": "自定稱號",
+    "note": "\"稱號\" is an honorific title."
+  },
+  "DateCustomFields": {
+    "value": "自訂資料項目",
+    "note": "Date Custom Fields → \"自訂資料項目\": says \"data\", not \"date\"."
+  },
+  "DebitNote": {
+    "value": "應收折讓通知書",
+    "note": "Debit Note / Debit Notes → \"應收折讓通知書\": The prefixes \"應付\" (payable) and \"應收\" (receivable) read as swapped. Usual: \"貸項通知單\" / \"借項通知單\"."
+  },
+  "DebitNotes": {
+    "value": "應收折讓通知書",
+    "note": "Debit Note / Debit Notes → \"應收折讓通知書\": The prefixes \"應付\" (payable) and \"應收\" (receivable) read as swapped. Usual: \"貸項通知單\" / \"借項通知單\"."
+  },
+  "DivisionExceptionReport": {
+    "value": "異常部門報告",
+    "note": "Division Exception Report → \"異常部門報告\": reads as \"abnormal division report\"."
+  },
+  "Earnings": {
+    "value": "盈餘",
+    "note": "Earnings → \"盈餘\": reads as \"surplus\". Suggested: \"薪酬收入\"."
+  },
+  "EditColumns": {
+    "value": "編輯行列",
+    "note": "Edit columns → \"編輯行列\": reads as \"rows and columns\"."
+  },
+  "Email": {
+    "value": "發送電郵",
+    "note": "Reads as \"send email\", a verb, on the address field."
+  },
+  "Equity": {
+    "value": "股東權益",
+    "note": "Reads as \"shareholders' equity\", odd for sole owners and partnerships."
+  },
+  "ExactAmount": {
+    "value": "正確款額",
+    "note": "Exact amount → \"正確款額\": reads as \"correct amount\"."
+  },
+  "Exactly": {
+    "value": "正是",
+    "note": "Exactly → \"正是\": reads as \"precisely is\"."
+  },
+  "ExcludeFromCopyingOrCloning": {
+    "value": "排除抄襲或複製",
+    "note": "Exclude from copying or cloning → \"排除抄襲或複製\": \"抄襲\" is plagiarism."
+  },
+  "FixedAssetsLossOnDisposal": {
+    "value": "固定資產 - 變賣虧蝕",
+    "note": "Reads as \"sold off\"; wrong for scrapped assets. Suggested: \"處置\"."
+  },
+  "FreightIn": {
+    "value": "進口貨運",
+    "note": "Freight-in → \"進口貨運\": reads as \"import freight\"."
+  },
+  "GroupsToCollapse": {
+    "value": "倒塌群組",
+    "note": "\"collapse\" as of a building."
+  },
+  "HasGroupBy": {
+    "value": "聚合",
+    "note": "Group by → \"聚合\": reads as \"aggregate\"."
+  },
+  "HasWhere": {
+    "value": "地點",
+    "note": "Reads as \"location, place\"; it is the filter clause. Suggested: \"條件\"."
+  },
+  "Impersonate": {
+    "value": "模仿",
+    "note": "Impersonate → \"模仿\": reads as \"imitate\"."
+  },
+  "InvoiceAmount": {
+    "value": "發票銀碼",
+    "note": "Invoice Amount → \"發票銀碼\": colloquial."
+  },
+  "LineNumber": {
+    "value": "行數",
+    "note": "Line number → \"行數\": reads as \"number of lines\"."
+  },
+  "MultipleRates": {
+    "value": "多項利率",
+    "note": "Multiple rates → \"多項利率\": reads as \"interest rates\"."
+  },
+  "Net_profit_loss": {
+    "value": "盈利 (虧蝕)",
+    "note": "Net profit (loss) → \"盈利 (虧蝕)\": drops \"net\"."
+  },
+  "NewReceiptRule": {
+    "value": "新收入規則",
+    "note": "\"收入\" is income, not a receipt of money. Suggested: \"收款\"."
+  },
+  "Next": {
+    "value": "下一項",
+    "note": "Reads as \"next item\"; for a button \"下一步\"."
+  },
+  "OrderAmount": {
+    "value": "訂貨數目",
+    "note": "Reads \"quantity ordered\", but it is a money value."
+  },
+  "Pending": {
+    "value": "待定",
+    "note": "Pending → \"待定\": reads as \"undecided\"."
+  },
+  "Protocol": {
+    "value": "規則",
+    "note": "Protocol → \"規則\": reads as \"rule\"."
+  },
+  "QtyAvailable": {
+    "value": "存貨數量",
+    "note": "Reads as \"stock quantity\", does not say \"available\"."
+  },
   "QtyOnOrder": {
     "value": "已訂數量",
     "note": "The two labels are near-synonyms although they are different quantities."
@@ -6,5 +150,57 @@
   "QtyOrdered": {
     "value": "已訂購數量",
     "note": "The two labels are near-synonyms although they are different quantities."
+  },
+  "QtyToBeAvailable": {
+    "value": "可用數量",
+    "note": "Says \"available quantity\". The two look shifted by one."
+  },
+  "Rate": {
+    "value": "數率",
+    "note": "Rate → \"數率\": not a word."
+  },
+  "RealizedInvestmentGainsLosses": {
+    "value": "投資增值",
+    "note": "Reads as \"investment appreciation\"; drops \"realized\" and the losses."
+  },
+  "ReceiptRules": {
+    "value": "收入規則",
+    "note": "\"收入\" is income, not a receipt of money. Suggested: \"收款\"."
+  },
+  "Reconciled": {
+    "value": "已平數",
+    "note": "Reconciled → \"已平數\": colloquial. Usual: \"對賬\"."
+  },
+  "Retained_earnings": {
+    "value": "營業盈餘",
+    "note": "Reads as \"operating surplus\". Usual: \"保留盈利\", \"保留溢利\"."
+  },
+  "ReverseCharged": {
+    "value": "反向收費",
+    "note": "Reverse charged → \"反向收費\": reads as \"reverse fee\"."
+  },
+  "ToDate": {
+    "value": "致",
+    "note": "The email \"to\"; wrong for the end of a period (\"至\") and for a destination."
+  },
+  "TotalRate": {
+    "value": "越過(100%)",
+    "note": "Pass-through (100%) → \"越過(100%)\": reads as \"skip over\"."
+  },
+  "UncategorizedReceipts": {
+    "value": "未分類收入",
+    "note": "\"收入\" is income, not a receipt of money. Suggested: \"收款\"."
+  },
+  "Vacuum": {
+    "value": "真空",
+    "note": "Vacuum → \"真空\": the physical vacuum."
+  },
+  "ValidFor": {
+    "value": "有效至",
+    "note": "Reads as \"valid until\", but the field takes a number of days."
+  },
+  "View": {
+    "value": "顯示",
+    "note": "View → \"顯示\": reads as \"display\"."
   }
 }

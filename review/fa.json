@@ -1,6 +1,214 @@
 {
+  "AccessTokens": {
+    "value": "توکن های دستریابی",
+    "note": "Typos and broken strings: دسترسی."
+  },
+  "AccrualBasis": {
+    "value": "حسابهای غیر نقدی",
+    "note": "Accrual basis / Cash basis → \"حسابهای غیر نقدی\" / \"حسابهای نقدی\": \"non-cash accounts\" / \"cash accounts\". Suggested: «مبنای تعهدی» / «مبنای نقدی»."
+  },
+  "AcquisitionCost": {
+    "value": "هزینه ا acquisition",
+    "note": "Acquisition cost → \"هزینه ا acquisition\": broken string, half English."
+  },
+  "AgedPayables": {
+    "value": "حسابهای پرداختنی معوق",
+    "note": "Aged Receivables / Aged Payables → \"حسابهای دریافتنی معوق\" / \"حسابهای پرداختنی معوق\": Overdue, not aged."
+  },
+  "AgedReceivables": {
+    "value": "حسابهای دریافتنی معوق",
+    "note": "Aged Receivables / Aged Payables → \"حسابهای دریافتنی معوق\" / \"حسابهای پرداختنی معوق\": Overdue, not aged."
+  },
+  "AvailableCredit": {
+    "value": "بستانکاری موجود",
+    "note": "Available credit / Credit limit → \"بستانکاری موجود\" / \"حد بستانکاری\": Credit as the credit side of an account. Suggested: «اعتبار»."
+  },
+  "BalanceDue": {
+    "value": "مانده معوق",
+    "note": "Balance due → \"مانده معوق\": reads as \"overdue balance\"."
+  },
+  "BankReconciliation": {
+    "value": "مصالحه بانک",
+    "note": "Bank Reconciliation → \"مصالحه بانک\": reads as \"compromise\"."
+  },
+  "BankReconciliations": {
+    "value": "عدم مغایرت‌های بانکی",
+    "note": "Bank Reconciliations → \"عدم مغایرت‌های بانکی\": reads as \"non-discrepancies\"."
+  },
+  "BillOfMaterials": {
+    "value": "صورت حساب مواد",
+    "note": "Bill of materials → \"صورت حساب مواد\": reads as \"materials invoice\". Suggested: «فهرست مواد»."
+  },
+  "BillableTime": {
+    "value": "زمان قابل پرداخت",
+    "note": "Billable Time / Billable expenses → \"زمان قابل پرداخت\" / \"هزینه های قابل پرداخت\": Reads as \"payable\", not billable. Suggested: «قابل صورت‌حساب»."
+  },
+  "Billable_expenses": {
+    "value": "هزینه های قابل پرداخت",
+    "note": "Billable Time / Billable expenses → \"زمان قابل پرداخت\" / \"هزینه های قابل پرداخت\": Reads as \"payable\", not billable. Suggested: «قابل صورت‌حساب»."
+  },
+  "BulkUpdate": {
+    "value": "به روز رسانی موجودی",
+    "note": "Bulk Update → \"به روز رسانی موجودی\": reads as \"inventory update\"."
+  },
+  "By": {
+    "value": "توسط",
+    "note": "Net / By → \"خالص\" / \"توسط\": Wrong sense."
+  },
+  "CashBasis": {
+    "value": "حسابهای نقدی",
+    "note": "Accrual basis / Cash basis → \"حسابهای غیر نقدی\" / \"حسابهای نقدی\": \"non-cash accounts\" / \"cash accounts\". Suggested: «مبنای تعهدی» / «مبنای نقدی»."
+  },
+  "Cleared": {
+    "value": "پاک شد",
+    "note": "Cleared → \"پاک شد\": reads as \"erased\"."
+  },
+  "ClearedBalance": {
+    "value": "سرمایه اولیه",
+    "note": "Means \"initial capital\". Suggested: «مانده قطعی‌شده»."
+  },
+  "ConsiderationReceived": {
+    "value": "دریافت در نظر گرفته شده",
+    "note": "Consideration received → \"دریافت در نظر گرفته شده\": reads as \"receipt taken into account\"."
+  },
+  "CreateAndAddAnother": {
+    "value": "ایجاد و افزودن شخص دیگر",
+    "note": "Reads as \"create and add another person\"."
+  },
+  "CreditLimit": {
+    "value": "حد بستانکاری",
+    "note": "Available credit / Credit limit → \"بستانکاری موجود\" / \"حد بستانکاری\": Credit as the credit side of an account. Suggested: «اعتبار»."
+  },
+  "DisposalDate": {
+    "value": "تاریخ دفع",
+    "note": "«دفع» is waste disposal. Suggested: «واگذاری»."
+  },
+  "Disposed": {
+    "value": "مستغنی شده",
+    "note": "Disposed → \"مستغنی شده\": reads as \"made needless\"."
+  },
+  "DueDate": {
+    "value": "تاریخ بازپرداخت",
+    "note": "Due date → \"تاریخ بازپرداخت\": reads as \"repayment date\"."
+  },
+  "FindAndRecode": {
+    "value": "جستجو و ثبت",
+    "note": "Find & recode → \"جستجو و ثبت\": loses \"recode\"."
+  },
+  "FixedAssetsLossOnDisposal": {
+    "value": "دارایی های ثابت - ضرر در دفع",
+    "note": "«دفع» is waste disposal. Suggested: «واگذاری»."
+  },
+  "GeneralLedgerTransactions": {
+    "value": "تراکنش های دفتر معین",
+    "note": "«دفتر معین» is the subsidiary ledger. Suggested: «دفتر کل»."
+  },
+  "Impersonate": {
+    "value": "تقلید کردن",
+    "note": "Impersonate → \"تقلید کردن\": reads as \"to imitate\"."
+  },
+  "IntangibleAssetSummary": {
+    "value": "خلاصه دارایی گمشده",
+    "note": "Intangible Asset Summary → \"خلاصه دارایی گمشده\": reads as \"lost asset summary\"."
+  },
+  "InventoryWriteOff": {
+    "value": "ردیابی موجودی",
+    "note": "Reads as \"inventory tracking\" (the tab Inventory Write-offs is «کسر موجودی انبار»)."
+  },
+  "LockDate": {
+    "value": "تاریخ قفل/بلوکه",
+    "note": "Lock Date → \"تاریخ قفل/بلوکه\": Typos and broken strings."
+  },
+  "NegativeInventoryClearing": {
+    "value": "تراز منفی موجودی",
+    "note": "Negative inventory clearing → \"تراز منفی موجودی\": loses \"clearing\"."
+  },
+  "Net": {
+    "value": "خالص",
+    "note": "Net / By → \"خالص\" / \"توسط\": Wrong sense."
+  },
+  "NewBankReconciliation": {
+    "value": "اصلاح بانکی جدید",
+    "note": "New Bank Reconciliation → \"اصلاح بانکی جدید\": reads as \"correction\"."
+  },
+  "NewInventoryItem": {
+    "value": "موجودی کالا/اموال جدید",
+    "note": "Typos and broken strings: two alternatives with a slash."
+  },
+  "ObscureMode": {
+    "value": "حالت مبهم",
+    "note": "Obscure Mode → \"حالت مبهم\": literal."
+  },
+  "OrderAmount": {
+    "value": "مقدار سفارش",
+    "note": "Reads as \"order quantity\", but it is a money value."
+  },
+  "PayslipItems": {
+    "value": "فیش های حقوقی",
+    "note": "Means \"payslips\" (Payslips is «فیش حقوق»)."
+  },
+  "Purchases": {
+    "value": "خرید های",
+    "note": "Typos and broken strings: dangling plural suffix."
+  },
+  "QtyOnHand": {
+    "value": "تعداد دستی",
+    "note": "Qty on hand → \"تعداد دستی\": reads as \"manual count\"."
+  },
+  "QtyOwned": {
+    "value": "تعداد دارایی",
+    "note": "Qty owned → \"تعداد دارایی\": reads as \"asset count\"."
+  },
+  "RealizedGain": {
+    "value": "سود واقعی",
+    "note": "Realized Gain → \"سود واقعی\": reads as \"real profit\"."
+  },
+  "RealizedInvestmentGainsLosses": {
+    "value": "سود سرمایه از سرمایه گذاری ها",
+    "note": "Drops \"realized\" and the losses."
+  },
+  "Reconciled": {
+    "value": "تسویه شده",
+    "note": "Reconciled → \"تسویه شده\": reads as \"settled\"."
+  },
+  "RequestForQuotation": {
+    "value": "درخواست برای نقل قول",
+    "note": "A quotation as a citation. «استعلام قیمت». Also New Recurring Sales Quote → «نقل قول فروش تکراری جدید»."
+  },
+  "Retained_earnings": {
+    "value": "درآمد های محقق شده",
+    "note": "Retained earnings → \"درآمد های محقق شده\": reads as \"realised income\". Suggested: «سود انباشته»."
+  },
+  "ReverseCharged": {
+    "value": "شارژ معکوس",
+    "note": "Reverse charged → \"شارژ معکوس\": literal."
+  },
+  "StartingBalances": {
+    "value": "مانده های انتدای دوره",
+    "note": "Typos and broken strings: ابتدای."
+  },
   "StatementBalance": {
     "value": "مانده",
     "note": "Just \"balance\"; does not say it is the balance on the bank statement."
+  },
+  "TaxReconciliation": {
+    "value": "مصالحه مالیاتی",
+    "note": "Tax Reconciliation → \"مصالحه مالیاتی\": reads as \"tax compromise\"."
+  },
+  "TaxTransactions": {
+    "value": "مذاکرات مالیاتی",
+    "note": "Tax Transactions → \"مذاکرات مالیاتی\": reads as \"tax negotiations\"."
+  },
+  "TestEmailSettings": {
+    "value": "تنظیمات ایمیل آزمایشی",
+    "note": "Reads as \"trial email settings\", not an action."
+  },
+  "TotalRate": {
+    "value": "گذرگاه (100%)",
+    "note": "Pass-through (100%) → \"گذرگاه (100%)\": literal."
+  },
+  "WithholdingTax": {
+    "value": "مالیات",
+    "note": "Withholding tax → \"مالیات\": identical to Tax."
   }
 }

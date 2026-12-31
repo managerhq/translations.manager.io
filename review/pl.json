@@ -1,4 +1,36 @@
 {
+  "AccountingMethod": {
+    "value": "Sposób płatności",
+    "note": "Accounting method → \"Sposób płatności\": reads as \"payment method\"."
+  },
+  "AccrualBasis": {
+    "value": "Rozliczenia okresowe",
+    "note": "Accrual basis → \"Rozliczenia okresowe\": accruals."
+  },
+  "AdjustedClosingBalanceAsPerBank": {
+    "value": "Dostosowany bilans końcowy zgodnie z wyciągiem bankowym",
+    "note": "„bilans” is the balance sheet. Suggested: \"Saldo\"."
+  },
+  "AgedPayables": {
+    "value": "Przeterminowane zobowiązania",
+    "note": "Aged Receivables / Aged Payables → \"Przeterminowane należności\" / \"Przeterminowane zobowiązania\": Overdue, not aged. Suggested: \"Wiekowanie należności / zobowiązań\"."
+  },
+  "AgedReceivables": {
+    "value": "Przeterminowane należności",
+    "note": "Aged Receivables / Aged Payables → \"Przeterminowane należności\" / \"Przeterminowane zobowiązania\": Overdue, not aged. Suggested: \"Wiekowanie należności / zobowiązań\"."
+  },
+  "Balance": {
+    "value": "Bilans (Balance)",
+    "note": "„bilans” is the balance sheet. Suggested: \"Saldo\"."
+  },
+  "BalanceDue": {
+    "value": "Należności",
+    "note": "Identical to Accounts receivable, and the wrong side on a purchase invoice. Suggested: \"Pozostało do zapłaty\"."
+  },
+  "Balanced": {
+    "value": "Zbilanswane",
+    "note": "Balanced → \"Zbilanswane\": Typos."
+  },
   "BankReconciliation": {
     "value": "Uzgodnienie sald",
     "note": "Bank reconciliation is worded three ways (uzgodnienie / rozliczenia / rekonsyliacja); \"Wyjaśnienie\" means explanation."
@@ -11,12 +43,200 @@
     "value": "Bankowe Rozliczenia",
     "note": "Bank reconciliation is worded three ways (uzgodnienie / rozliczenia / rekonsyliacja); \"Wyjaśnienie\" means explanation."
   },
+  "BatchRecode": {
+    "value": "Przebudowa wsadowa",
+    "note": "Batch Recode → \"Przebudowa wsadowa\": reads as \"batch rebuild\"."
+  },
+  "BulkUpdate": {
+    "value": "Duża aktualizacja.",
+    "note": "Reads as \"big update\", with a full stop."
+  },
+  "By": {
+    "value": "przez",
+    "note": "By → \"przez\": reads as \"by someone\"."
+  },
+  "CashBasis": {
+    "value": "Raport kasowy",
+    "note": "A cash report. Suggested: \"Metoda rachunkowości\", \"Metoda memoriałowa\", \"Metoda kasowa\"."
+  },
+  "ClearedBalance": {
+    "value": "Rozliczony bilans",
+    "note": "„bilans” is the balance sheet. Suggested: \"Saldo\"."
+  },
+  "Column": {
+    "value": "Klumna",
+    "note": "Column → \"Klumna\": Typos."
+  },
+  "Credit": {
+    "value": "Obciążenie Kredytowe",
+    "note": "Debit / Credit → \"Uznanie (Debit)\" / \"Obciążenie Kredytowe\": Reversed. „Uznanie” is a credit and „obciążenie” a debit. \"Winien\" / \"Ma\" (or \"Debet\" / \"Kredyt\")."
+  },
+  "CreditNotes": {
+    "value": "Noty kredytowe / obciążeniowe",
+    "note": "„obciążeniowe” are debit notes (Credit Note is „Nota kredytowa”)."
+  },
+  "Debit": {
+    "value": "Uznanie (Debit)",
+    "note": "Debit / Credit → \"Uznanie (Debit)\" / \"Obciążenie Kredytowe\": Reversed. „Uznanie” is a credit and „obciążenie” a debit. \"Winien\" / \"Ma\" (or \"Debet\" / \"Kredyt\")."
+  },
+  "DebitNote": {
+    "value": "Noty Debetowe",
+    "note": "Plural for a singular name."
+  },
+  "Deductions": {
+    "value": "Odliczenia",
+    "note": "Deductions → \"Odliczenia\": tax deductions (payroll: \"Potrącenia\")."
+  },
+  "DisposalDate": {
+    "value": "Data dyspozycji",
+    "note": "Date of an instruction. Suggested: \"Data zbycia\"."
+  },
+  "DisposedIntangibleAsset": {
+    "value": "Zbyt wartości niematerialnej",
+    "note": "Disposed intangible asset → \"Zbyt wartości niematerialnej\": „zbyt” also reads \"too\"."
+  },
+  "Drawings": {
+    "value": "Szkice",
+    "note": "Drawings → \"Szkice\": sketches. Suggested: \"Wypłaty właściciela\"."
+  },
+  "Earnings": {
+    "value": "Zyski",
+    "note": "Earnings → \"Zyski\": profits. Suggested: \"Składniki wynagrodzenia\"."
+  },
+  "Emails": {
+    "value": "Adresy email",
+    "note": "Emails → \"Adresy email\": reads as \"email addresses\"."
+  },
+  "ExchangeRates": {
+    "value": "Kurs wymiany",
+    "note": "Plural for a singular name."
+  },
+  "Expired": {
+    "value": "Przedawniony",
+    "note": "Time-barred by law. Suggested: \"Po terminie\" / \"Wygasły\"."
+  },
+  "FinishedInventoryItem": {
+    "value": "Skończony przedmiot",
+    "note": "Finished item → \"Skończony przedmiot\": literal."
+  },
+  "FormDefaults": {
+    "value": "Domyślne formularze",
+    "note": "Reads as \"default forms\". Suggested: \"Wartości domyślne formularzy\"."
+  },
+  "Image": {
+    "value": "Obrazy",
+    "note": "Plural for a singular name."
+  },
+  "Impersonate": {
+    "value": "Udawać",
+    "note": "Impersonate → \"Udawać\": to pretend."
+  },
+  "Intangible_assets_at_cost": {
+    "value": "Nietykalne aktywa, w cenie kosztów",
+    "note": "Reads as \"untouchable assets\". Suggested: \"Wartości niematerialne i prawne, w cenie nabycia\"."
+  },
+  "InventoryProfitMargin": {
+    "value": "Inwentaryzacja Marży Zysku",
+    "note": "Reads as \"stocktake of the profit margin\". Suggested: \"Marża zysku na zapasach\"."
+  },
+  "InventoryWriteOff": {
+    "value": "Spis z natury",
+    "note": "Inventory Write-off → \"Spis z natury\": A stocktake. Suggested: \"Odpis zapasów\"."
+  },
   "LastBankReconciliation": {
     "value": "Ostatnia Rekonsyliacja Bankowa",
     "note": "Bank reconciliation is worded three ways (uzgodnienie / rozliczenia / rekonsyliacja); \"Wyjaśnienie\" means explanation."
   },
+  "Manual": {
+    "value": "Instrukcja",
+    "note": "Manual → \"Instrukcja\": A handbook. Suggested: \"Ręczna\"."
+  },
+  "NetPay": {
+    "value": "Netto wynagrodzenie",
+    "note": "Net pay → \"Netto wynagrodzenie\": Typos."
+  },
   "NewBankReconciliation": {
     "value": "Nowa bankowa rekonsyliacja",
     "note": "Bank reconciliation is worded three ways (uzgodnienie / rozliczenia / rekonsyliacja); \"Wyjaśnienie\" means explanation."
+  },
+  "NewGoodsReceipt": {
+    "value": "Nowy przyjęcie towarów",
+    "note": "New Goods Receipt → \"Nowy przyjęcie towarów\": Grammar."
+  },
+  "NewIntangibleAsset": {
+    "value": "Nowy Niematerialny Aktywa",
+    "note": "New Intangible Asset → \"Nowy Niematerialny Aktywa\": Grammar."
+  },
+  "NewInventoryTransfer": {
+    "value": "Nowy Przenoszenie Zapasów",
+    "note": "New Inventory Transfer → \"Nowy Przenoszenie Zapasów\": Grammar."
+  },
+  "NewRecurringPurchaseInvoice": {
+    "value": "Nowy cykliczny faktura zakupu",
+    "note": "New Recurring Purchase Invoice → \"Nowy cykliczny faktura zakupu\": Grammar."
+  },
+  "NewTotal": {
+    "value": "Nowy Total",
+    "note": "New Total → \"Nowy Total\": Typos."
+  },
+  "NewWithholdingTaxReceipt": {
+    "value": "Nowy Pokwitowanie z Podatku Dochodowego",
+    "note": "New Withholding Tax Receipt → \"Nowy Pokwitowanie z Podatku Dochodowego\": Grammar."
+  },
+  "ObsoleteFeatures": {
+    "value": "Cechy przestarzałe",
+    "note": "Obsolete Features → \"Cechy przestarzałe\": reads as \"traits\"."
+  },
+  "OutOfBalance": {
+    "value": "Poza równowagą",
+    "note": "Out of balance → \"Poza równowagą\": literal."
+  },
+  "Overdue": {
+    "value": "Przedawnione",
+    "note": "Time-barred by law. Suggested: \"Po terminie\" / \"Wygasły\"."
+  },
+  "Payslips": {
+    "value": "Wyciągi",
+    "note": "Bank statements. \"Odcinki wypłaty\" (Payslip is „Odcinek wypłaty”)."
+  },
+  "PurchaseInvoice": {
+    "value": "Faktury zakupowe",
+    "note": "Plural for a singular name."
+  },
+  "QtyOwned": {
+    "value": "Ilość posiadanego",
+    "note": "Qty owned → \"Ilość posiadanego\": unfinished phrase."
+  },
+  "QtyToBeAvailable": {
+    "value": "Ilość do udostępnienia",
+    "note": "Qty to be available → \"Ilość do udostępnienia\": reads as \"to be made available\"."
+  },
+  "RealizedInvestmentGainsLosses": {
+    "value": "Zyski kapitałowe z inwestycji",
+    "note": "Drops \"realized\" and the losses."
+  },
+  "Receipt": {
+    "value": "Rachunek",
+    "note": "Receipt / Receipts → \"Rachunek\" / \"Rachunki\": A bill or an account. \"Wpływ\" / \"Wpływy\". Also New Receipt → „Nowy Paragon”, Uncategorized Receipts → „Nieskategoryzowane Paragony”, Receipt Rules → „Zasady Paragonu”: „paragon” is a till slip."
+  },
+  "Receipts": {
+    "value": "Rachunki",
+    "note": "Receipt / Receipts → \"Rachunek\" / \"Rachunki\": A bill or an account. \"Wpływ\" / \"Wpływy\". Also New Receipt → „Nowy Paragon”, Uncategorized Receipts → „Nieskategoryzowane Paragony”, Receipt Rules → „Zasady Paragonu”: „paragon” is a till slip."
+  },
+  "StartingBalanceEquity": {
+    "value": "Saldo początkowe kapitału własnych",
+    "note": "Starting balance equity → \"Saldo początkowe kapitału własnych\": Typos."
+  },
+  "Total_credits": {
+    "value": "Suma obciążeń",
+    "note": "Total debits / Total credits → \"Suma uznań\" / \"Suma obciążeń\": Reversed. „Uznanie” is a credit and „obciążenie” a debit. \"Winien\" / \"Ma\" (or \"Debet\" / \"Kredyt\")."
+  },
+  "Total_debits": {
+    "value": "Suma uznań",
+    "note": "Total debits / Total credits → \"Suma uznań\" / \"Suma obciążeń\": Reversed. „Uznanie” is a credit and „obciążenie” a debit. \"Winien\" / \"Ma\" (or \"Debet\" / \"Kredyt\")."
+  },
+  "ValidFor": {
+    "value": "Ważny do",
+    "note": "Reads as \"valid until\", but the field is a number of days."
   }
 }

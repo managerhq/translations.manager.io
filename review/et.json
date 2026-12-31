@@ -1,14 +1,182 @@
 {
+  "Accepted": {
+    "value": "Aktsepteeris",
+    "note": "Accepted → \"Aktsepteeris\": A verb, \"accepted (it)\"."
+  },
+  "AccountsPayable": {
+    "value": "Maksmata ostuarved",
+    "note": "Accounts receivable / Accounts payable → \"Laekumata müügiarved\" / \"Maksmata ostuarved\": Descriptions (\"uncollected sales invoices\"), not the account names."
+  },
+  "AccountsReceivable": {
+    "value": "Laekumata müügiarved",
+    "note": "Accounts receivable / Accounts payable → \"Laekumata müügiarved\" / \"Maksmata ostuarved\": Descriptions (\"uncollected sales invoices\"), not the account names."
+  },
+  "AgedPayables": {
+    "value": "Maksetähtaja ületanud ostuarved",
+    "note": "Reads as \"overdue purchase invoices\", but the report lists all unpaid ones."
+  },
+  "AlsoActsAsGoodsReceipt": {
+    "value": "Toimib ka kaubaarvena",
+    "note": "Reads as \"also works as a goods invoice\"."
+  },
+  "BillableTime_Movement": {
+    "value": "Tasustatav aeg - liigutamine",
+    "note": "Billable time - movement → \"Tasustatav aeg - liigutamine\": physical moving."
+  },
+  "BookValue": {
+    "value": "Konteeritav väärtus",
+    "note": "Book value → \"Konteeritav väärtus\": not a term. Suggested: \"Jääkmaksumus\"."
+  },
+  "Cleared": {
+    "value": "Korrastatud",
+    "note": "Cleared / Cleared balance → \"Korrastatud\" / \"Korrastatud saldo\": Reads as \"tidied\"."
+  },
+  "ClearedBalance": {
+    "value": "Korrastatud saldo",
+    "note": "Cleared / Cleared balance → \"Korrastatud\" / \"Korrastatud saldo\": Reads as \"tidied\"."
+  },
+  "Contributions": {
+    "value": "Tasud",
+    "note": "Reads as pay or fees (Contribution → \"Tööandja maks töötasult\")."
+  },
   "CurrentCost": {
     "value": "Jooksev kulu",
     "note": "Says \"kulu\" (expense) where the other cost labels now say \"omahind\"."
+  },
+  "CustomerStatement": {
+    "value": "Müügireskontro",
+    "note": "Customer Statement → \"Müügireskontro\": the sales ledger."
+  },
+  "Disposed": {
+    "value": "Lähetatud",
+    "note": "Disposed → \"Lähetatud\": reads as \"dispatched\". Suggested: \"Maha kantud\"."
+  },
+  "Drawings": {
+    "value": "Sularaha väljamaksed omanikele",
+    "note": "Drawings → \"Sularaha väljamaksed omanikele\": cash payouts only."
+  },
+  "Email": {
+    "value": "Saada e-mail",
+    "note": "Email → \"Saada e-mail\": reads as \"send e-mail\"."
+  },
+  "EmployeeClearingAccount": {
+    "value": "Töötasude võlg",
+    "note": "Employee clearing account → \"Töötasude võlg\": reads as \"wages owed\"."
+  },
+  "ExpenseClaim": {
+    "value": "Majanduskulude võlg",
+    "note": "Expense Claim → \"Majanduskulude võlg\": reads as \"debt for running costs\"."
+  },
+  "ExpenseClaimPayers": {
+    "value": "Majanduskulude saajad",
+    "note": "Reads as \"recipients\", the opposite of payers. Suggested: \"Kuluaruanne\", \"Kuluaruannete esitajad\"."
+  },
+  "FreightIn": {
+    "value": "Kaup sisse",
+    "note": "Freight-in → \"Kaup sisse\": reads as \"goods in\". Suggested: \"Veokulud\"."
+  },
+  "FundsContributed": {
+    "value": "Rahalised toetused",
+    "note": "Funds contributed → \"Rahalised toetused\": reads as \"grants\"."
+  },
+  "Impersonate": {
+    "value": "Jäljendama",
+    "note": "Impersonate → \"Jäljendama\": reads as \"to imitate\"."
+  },
+  "InventoryOnHand": {
+    "value": "Müügiks ostetud kaubad",
+    "note": "Inventory on hand → \"Müügiks ostetud kaubad\": reads as \"goods bought for sale\"."
+  },
+  "Manual": {
+    "value": "Kasutusjuhend",
+    "note": "Manual → \"Kasutusjuhend\": A user manual. Suggested: \"Käsitsi\"."
+  },
+  "Net": {
+    "value": "Päevades",
+    "note": "Net → \"Päevades\": reads as \"in days\"."
+  },
+  "NonInventoryItem": {
+    "value": "Teenuste artikkel",
+    "note": "Non-inventory Items → \"Teenuste artikkel\": reads as \"service item\", singular."
+  },
+  "Overpaid": {
+    "value": "Ettemakstud",
+    "note": "Overpaid → \"Ettemakstud\": reads as \"prepaid\"."
+  },
+  "PendingDeposits": {
+    "value": "Ootel deposiidid",
+    "note": "Pending deposits → \"Ootel deposiidid\": term deposits."
   },
   "RecalculatedCost": {
     "value": "Ümberarvutatud kulu",
     "note": "Says \"kulu\" (expense) where the other cost labels now say \"omahind\"."
   },
+  "Retained_earnings": {
+    "value": "Aruandeaasta kasum (kahjum)",
+    "note": "Reads as \"profit (loss) for the financial year\". Suggested: \"Jaotamata kasum\"."
+  },
+  "RoundingExpense": {
+    "value": "Kulude ümardamine",
+    "note": "Rounding expense → \"Kulude ümardamine\": reads as \"rounding of expenses\"."
+  },
   "Statement": {
     "value": "Aruanne",
     "note": "\"Aruanne\" means report; a customer statement is usually \"väljavõte\"."
+  },
+  "StatementBalance": {
+    "value": "Aruande saldo",
+    "note": "Statement balance → \"Aruande saldo\": reads as \"report balance\". Suggested: \"Väljavõtte saldo\"."
+  },
+  "Suspense": {
+    "value": "Vajadusel vali konto",
+    "note": "An instruction (\"choose an account if needed\"), not an account name. Suggested: \"Selgitamata summad\"."
+  },
+  "Tabs": {
+    "value": "Tabelid",
+    "note": "Tabs → \"Tabelid\": reads as \"tables\". Suggested: \"Vahekaardid\"."
+  },
+  "Tax": {
+    "value": "Käibemaks",
+    "note": "Tax / Tax Code / Tax payable → \"Käibemaks\" / \"Käibemaksu kood\" / \"Käibemaksu võlg\": All tax narrowed to VAT, while Tax rate → \"Maksumäär\" and Amounts are tax exclusive → \"Summad on ilma maksudeta\"."
+  },
+  "TaxCode": {
+    "value": "Käibemaksu kood",
+    "note": "Tax / Tax Code / Tax payable → \"Käibemaks\" / \"Käibemaksu kood\" / \"Käibemaksu võlg\": All tax narrowed to VAT, while Tax rate → \"Maksumäär\" and Amounts are tax exclusive → \"Summad on ilma maksudeta\"."
+  },
+  "TaxPayable": {
+    "value": "Käibemaksu võlg",
+    "note": "Tax / Tax Code / Tax payable → \"Käibemaks\" / \"Käibemaksu kood\" / \"Käibemaksu võlg\": All tax narrowed to VAT, while Tax rate → \"Maksumäär\" and Amounts are tax exclusive → \"Summad on ilma maksudeta\"."
+  },
+  "TrialBalance": {
+    "value": "Vahebilanss",
+    "note": "An interim balance sheet. Suggested: \"Proovibilanss\"."
+  },
+  "Update": {
+    "value": "Värskenda",
+    "note": "Update → \"Värskenda\": reads as \"refresh\"."
+  },
+  "ValidFor": {
+    "value": "Kehtiv kuni",
+    "note": "Reads as \"valid until\", but the field takes a number of days."
+  },
+  "WithholdingTax": {
+    "value": "Kinnipeetav käibemaks",
+    "note": "\"käibemaks\" is VAT, and withholding tax is not VAT. Suggested: \"Kinnipeetav maks\"."
+  },
+  "WithholdingTaxPayable": {
+    "value": "Tasumisele kuuluv kinnipeetav käibemaks",
+    "note": "\"käibemaks\" is VAT, and withholding tax is not VAT. Suggested: \"Kinnipeetav maks\"."
+  },
+  "WithholdingTaxReceipt": {
+    "value": "Kinnipeetava käibemaksu kviitung",
+    "note": "\"käibemaks\" is VAT, and withholding tax is not VAT. Suggested: \"Kinnipeetav maks\"."
+  },
+  "WithholdingTaxReceivable": {
+    "value": "Kinnipeetav käibemaks müügilt",
+    "note": "\"käibemaks\" is VAT, and withholding tax is not VAT. Suggested: \"Kinnipeetav maks\"."
+  },
+  "WrittenOff": {
+    "value": "Kanna maha",
+    "note": "Written-off → \"Kanna maha\": an imperative."
   }
 }

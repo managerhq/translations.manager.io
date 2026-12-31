@@ -1,0 +1,126 @@
+{
+  "Add": {
+    "value": "Más",
+    "note": "Reads as \"more\", not a verb. Suggested: \"Añadir\"."
+  },
+  "AgedPayables": {
+    "value": "Cuentas a pagar vencidas",
+    "note": "Aged Receivables / Aged Payables → \"Cuentas a cobrar vencidas\" / \"Cuentas a pagar vencidas\": Overdue only, but the reports also list items not yet due. Suggested: \"Antigüedad de saldos de clientes\" / \"Antigüedad de saldos de proveedores\"."
+  },
+  "AgedReceivables": {
+    "value": "Cuentas a cobrar vencidas",
+    "note": "Aged Receivables / Aged Payables → \"Cuentas a cobrar vencidas\" / \"Cuentas a pagar vencidas\": Overdue only, but the reports also list items not yet due. Suggested: \"Antigüedad de saldos de clientes\" / \"Antigüedad de saldos de proveedores\"."
+  },
+  "BatchRecode": {
+    "value": "Recode por lotes",
+    "note": "Half untranslated. Suggested: \"Recodificar por lotes\"."
+  },
+  "BatchView": {
+    "value": "Vista de lotes",
+    "note": "Batch View → \"Vista de lotes\": reads as \"view of batches\"."
+  },
+  "By": {
+    "value": "Por",
+    "note": "By / Net → \"Por\" / \"Neto\": Meaningless in that place."
+  },
+  "CustomExpenseAccount": {
+    "value": "Cuento de gasto personalizada",
+    "note": "Typo, \"cuento\" is a tale. Suggested: \"Cuenta de gasto personalizada\"."
+  },
+  "Earnings": {
+    "value": "Ganancias",
+    "note": "Profits. \"Devengos\" (Gross pay is already \"Total devengos\")."
+  },
+  "ExpenseClaim": {
+    "value": "Reclamación de gastos",
+    "note": "Expense Claim / Expense Claims → \"Reclamación de gastos\" / \"Reclamaciones de gastos\": Sounds like a complaint. Spain says \"Nota de gastos\"."
+  },
+  "ExpenseClaims": {
+    "value": "Reclamaciones de gastos",
+    "note": "Expense Claim / Expense Claims → \"Reclamación de gastos\" / \"Reclamaciones de gastos\": Sounds like a complaint. Spain says \"Nota de gastos\"."
+  },
+  "HourlyRate": {
+    "value": "Tasa horaria",
+    "note": "Hourly rate → \"Tasa horaria\": reads as \"Tarifa por hora\"."
+  },
+  "If_paid_within": {
+    "value": "Si es pagado dentro de",
+    "note": "If paid within → \"Si es pagado dentro de\": word for word."
+  },
+  "Impersonate": {
+    "value": "Impersonar",
+    "note": "Anglicism. Suggested: \"Suplantar\", \"Iniciar sesión como\"."
+  },
+  "MultipleRates": {
+    "value": "Múltiples tasas",
+    "note": "Rate / Multiple rates → \"Tasa\" / \"Múltiples tasas\": While Tax rate → \"Tipo impositivo\"."
+  },
+  "Net": {
+    "value": "Neto",
+    "note": "By / Net → \"Por\" / \"Neto\": Meaningless in that place."
+  },
+  "NewUserPermissions": {
+    "value": "Permisos de usuario nuevo",
+    "note": "Reads \"permissions of a new user\"."
+  },
+  "NonInventoryItem": {
+    "value": "Artículo fuera de existencias",
+    "note": "Non-inventory Item → \"Artículo fuera de existencias\": word for word."
+  },
+  "ObscureMode": {
+    "value": "Modo oscuro",
+    "note": "Reads as dark mode, a different feature. Suggested: \"Modo de ocultación\"."
+  },
+  "OperatingActivities": {
+    "value": "Actividades de operación",
+    "note": "Operating activities → \"Actividades de operación\": Spain: \"de explotación\"."
+  },
+  "PaidFrom": {
+    "value": "Pagado de",
+    "note": "Paid from → \"Pagado de\": word for word."
+  },
+  "Placement": {
+    "value": "Localización",
+    "note": "Placement → \"Localización\": reads as \"Ubicación\"."
+  },
+  "Rate": {
+    "value": "Tasa",
+    "note": "Rate / Multiple rates → \"Tasa\" / \"Múltiples tasas\": While Tax rate → \"Tipo impositivo\"."
+  },
+  "RealizedInvestmentGainsLosses": {
+    "value": "Beneficios sobre inversiones",
+    "note": "Drops \"realized\" and the losses."
+  },
+  "ReorderPoint": {
+    "value": "Punto de reorden",
+    "note": "Reorder point → \"Punto de reorden\": calque. Suggested: \"Punto de pedido\"."
+  },
+  "Retained_earnings": {
+    "value": "Reservas",
+    "note": "In the Spanish chart of accounts reserves do not include the current result. Suggested: \"Resultados acumulados\"."
+  },
+  "ReverseCharged": {
+    "value": "Inversión de sujeto pasivo",
+    "note": "Reverse charged → \"Inversión de sujeto pasivo\": reads as \"del sujeto pasivo\"."
+  },
+  "ShowBalancesOnCashBasis": {
+    "value": "Mostrar saldos base efectivo",
+    "note": "Ungrammatical, and Cash basis is \"Criterio de caja\"."
+  },
+  "TaxReconciliation": {
+    "value": "Reconciliación de impuestos",
+    "note": "Tax Reconciliation → \"Reconciliación de impuestos\": should be \"Conciliación\"."
+  },
+  "TotalRate": {
+    "value": "Transferido (100%)",
+    "note": "Pass-through (100%) → \"Transferido (100%)\": unclear."
+  },
+  "Unpaid": {
+    "value": "Impagado",
+    "note": "Implies a defaulted payment. Suggested: \"Pendiente de pago\"."
+  },
+  "Vacuum": {
+    "value": "Vacío",
+    "note": "Vacuum → \"Vacío\": means \"empty\". Suggested: \"Compactar\"."
+  }
+}

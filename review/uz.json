@@ -1,4 +1,96 @@
 {
+  "AccrualBasis": {
+    "value": "Pul o'tkamalari asosida",
+    "note": "Reads as \"on the basis of money transfers\", which is the opposite."
+  },
+  "AgedPayables": {
+    "value": "Kechiktirilgan to'lovlar",
+    "note": "Aged Receivables / Aged Payables → \"Kechiktirilgan tushumlar\" / \"Kechiktirilgan to'lovlar\": Reads as \"delayed receipts / payments\"."
+  },
+  "AgedReceivables": {
+    "value": "Kechiktirilgan tushumlar",
+    "note": "Aged Receivables / Aged Payables → \"Kechiktirilgan tushumlar\" / \"Kechiktirilgan to'lovlar\": Reads as \"delayed receipts / payments\"."
+  },
+  "Alias": {
+    "value": "Taxallus",
+    "note": "Alias → \"Taxallus\": reads as \"pen name\"."
+  },
+  "AmountsAreTaxExclusive": {
+    "value": "Miqdorlar soliqdan mustasno",
+    "note": "Amounts are tax exclusive → \"Miqdorlar soliqdan mustasno\": reads as \"exempt from tax\"."
+  },
+  "AndDescriptionContains": {
+    "value": "... va tavsif qo'llanadi",
+    "note": "... and description contains → \"... va tavsif qo'llanadi\": reads as \"is applied\"."
+  },
+  "AutomaticReference": {
+    "value": "Avtomatik murojaat",
+    "note": "Automatic reference → \"Avtomatik murojaat\": reads as \"appeal\"."
+  },
+  "BalanceDue": {
+    "value": "Balans muddati",
+    "note": "Balance due → \"Balans muddati\": reads as \"balance deadline\"."
+  },
+  "BatchOperations": {
+    "value": "Topshiriq operatsiyalari",
+    "note": "Batch Operations → \"Topshiriq operatsiyalari\": reads as \"assignment operations\"."
+  },
+  "BillOfMaterials": {
+    "value": "Materiallar to'lovnomasi",
+    "note": "Bill of materials → \"Materiallar to'lovnomasi\": reads as \"payment order\"."
+  },
+  "BillableExpenses": {
+    "value": "To'lanadigan xarajatlar",
+    "note": "But Billable expenses → \"To'lana oladigan xarajatlar\"."
+  },
+  "BillableTime": {
+    "value": "To'lov vaqti",
+    "note": "Billable Time → \"To'lov vaqti\": reads as \"payment time\"."
+  },
+  "Billable_time": {
+    "value": "To'lay oladigan vaqt",
+    "note": "Billable time → \"To'lay oladigan vaqt\": reads as \"time that can pay\"."
+  },
+  "BillingAddress": {
+    "value": "To'lov qabul qiladigan taraf manzili",
+    "note": "Reads as \"address of the party receiving payment\", reversed."
+  },
+  "By": {
+    "value": "Gacha",
+    "note": "By → \"Gacha\": reads as \"until\"."
+  },
+  "CapitalAccount": {
+    "value": "Sarmoya harakati hisobi",
+    "note": "Capital Account → \"Sarmoya harakati hisobi\": reads as \"capital movement account\"."
+  },
+  "CapitalAccounts": {
+    "value": "Asosiy hisob",
+    "note": "Capital Accounts → \"Asosiy hisob\": reads as \"main account\"."
+  },
+  "Cleared": {
+    "value": "To'landi",
+    "note": "Cleared → \"To'landi\": reads as \"paid\"."
+  },
+  "ClearedBalance": {
+    "value": "Chiqarilgan balans",
+    "note": "Cleared balance → \"Chiqarilgan balans\": reads as \"issued balance\"."
+  },
+  "ConsiderationReceived": {
+    "value": "Qabul qilingan ko'rib chiqish",
+    "note": "Consideration received → \"Qabul qilingan ko'rib chiqish\": reads as \"received review\"."
+  },
+  "Contribution": {
+    "value": "Moddiy yordam",
+    "note": "Contribution → \"Moddiy yordam\": reads as \"material aid\"."
+  },
+  "Contributions": {
+    "value": "Hisoblanadi",
+    "note": "Contributions → \"Hisoblanadi\": A verb (\"is calculated\")."
+  },
+  "CopyTo": {
+    "value": "Nushasi kimga",
+    "note": "Copy to → \"Nushasi kimga\": reads as \"copy to whom\", misspelt."
+  },
   "CustomFields": {
     "value": "Buyurtma asosida tayyorlangan joylar",
     "note": "\"Custom\" is worded differently here than in the other custom labels (\"Maxsus\")."
@@ -11,12 +103,196 @@
     "value": "Buyurtma qilingan mavzu",
     "note": "\"Custom\" is worded differently here than in the other custom labels (\"Maxsus\")."
   },
+  "Deductions": {
+    "value": "Chiqimlar",
+    "note": "\"outgoings\" but Deduction → \"Chegirma\" (\"discount\")."
+  },
+  "DisposalDate": {
+    "value": "Sotish sanasi",
+    "note": "Date of disposal → \"Sotish sanasi\": reads as \"date of sale\"."
+  },
+  "Disposed": {
+    "value": "Foydalanilgan",
+    "note": "Disposed → \"Foydalanilgan\": reads as \"used\"."
+  },
+  "DisposedFixedAsset": {
+    "value": "Qo'ldagi asosiy vositalar",
+    "note": "Disposed fixed asset → \"Qo'ldagi asosiy vositalar\": reads as \"fixed assets on hand\"."
+  },
+  "EnforceMultifactorAuthentication": {
+    "value": "Ko'p faktorli autentifikatsiyani amalga oshirish",
+    "note": "Enforce multi-factor authentication → \"Ko'p faktorli autentifikatsiyani amalga oshirish\": reads as \"carry out\", not enforce."
+  },
+  "FinishedInventoryItem": {
+    "value": "Tugatilgan buyum",
+    "note": "Finished item → \"Tugatilgan buyum\": reads as \"terminated item\"."
+  },
+  "Fixed_asset": {
+    "value": "Raqamli aktiv",
+    "note": "Reads as \"digital asset\" (Fixed Asset is \"Asosiy vositalar\")."
+  },
+  "FreightIn": {
+    "value": "Yo'l haqqi xaridor tomondan to'lanishi",
+    "note": "Reads as \"freight being paid by the buyer\"."
+  },
+  "Guides": {
+    "value": "Maslahatlar",
+    "note": "Guides → \"Maslahatlar\": reads as \"advice\"."
+  },
+  "HasOrderBy": {
+    "value": "Buyurtma bo'yicha…",
+    "note": "Order by → \"Buyurtma bo'yicha…\": reads as \"by purchase order\"."
+  },
+  "HasWhere": {
+    "value": "Qayerda…",
+    "note": "Where → \"Qayerda…\": the question word."
+  },
+  "IfBankAccountIs": {
+    "value": "Agar bank hisobi bo'lsa:",
+    "note": "Reads as \"if it is a bank account\"."
+  },
+  "Impersonate": {
+    "value": "Shaxsni qalbidan o'tkazish",
+    "note": "Impersonate → \"Shaxsni qalbidan o'tkazish\": nonsense."
+  },
+  "ImportBankStatement": {
+    "value": "Import banki bayonnomasi",
+    "note": "Reads as \"statement of the Import bank\"."
+  },
+  "InterAccountTransfers": {
+    "value": "Hisob ichi pul o'tkazmalar",
+    "note": "Inter Account Transfers → \"Hisob ichi pul o'tkazmalar\": transfers inside one account."
+  },
+  "InventoryCost": {
+    "value": "Inventar - narx",
+    "note": "Inventory - cost → \"Inventar - narx\": reads as \"price\"."
+  },
+  "InventoryCostCorrection": {
+    "value": "Inventarizatsiya qiymatini tuzatish",
+    "note": "Inventory Cost Correction → \"Inventarizatsiya qiymatini tuzatish\": \"inventarizatsiya\" is stock-taking."
+  },
   "InventoryKit": {
     "value": "Inventar buyumlari",
     "note": "Reads as \"inventory item\", not a kit."
   },
+  "InventoryOnHand": {
+    "value": "Qo'ldagi mol-mulk",
+    "note": "Inventory on hand → \"Qo'ldagi mol-mulk\": reads as \"property in hand\"."
+  },
+  "InventoryQuantitySummary": {
+    "value": "Inventarizatsiya miqdori bo'yicha hisobot",
+    "note": "Inventory Quantity Summary → \"Inventarizatsiya miqdori bo'yicha hisobot\": \"inventarizatsiya\" is stock-taking."
+  },
+  "InventoryValueSummary": {
+    "value": "Inventarizatsiya qiymati hisoboti",
+    "note": "Inventory Value Summary → \"Inventarizatsiya qiymati hisoboti\": \"inventarizatsiya\" is stock-taking."
+  },
+  "LineDescription": {
+    "value": "Chiziq tavsifi",
+    "note": "Line description / Line number / Lines → \"Chiziq tavsifi\" / \"Chiziq raqami\" / \"Chiziqlar\": \"chiziq\" is a drawn line."
+  },
+  "LineNumber": {
+    "value": "Chiziq raqami",
+    "note": "Line description / Line number / Lines → \"Chiziq tavsifi\" / \"Chiziq raqami\" / \"Chiziqlar\": \"chiziq\" is a drawn line."
+  },
+  "Lines": {
+    "value": "Chiziqlar",
+    "note": "Line description / Line number / Lines → \"Chiziq tavsifi\" / \"Chiziq raqami\" / \"Chiziqlar\": \"chiziq\" is a drawn line."
+  },
+  "MultipleRates": {
+    "value": "Bir necha darajalar",
+    "note": "Multiple rates → \"Bir necha darajalar\": reads as \"several levels\"."
+  },
+  "Name": {
+    "value": "Ism",
+    "note": "Name → \"Ism\": A person's name."
+  },
+  "Narration": {
+    "value": "Xabarnoma",
+    "note": "Narration → \"Xabarnoma\": reads as \"notice\"."
+  },
+  "NegativeInventoryClearing": {
+    "value": "Manfiy inventar tozalash",
+    "note": "Negative inventory clearing → \"Manfiy inventar tozalash\": reads as \"cleaning\"."
+  },
+  "Net": {
+    "value": "Aniq",
+    "note": "Net → \"Aniq\": reads as \"exact\"."
+  },
   "NewInventoryKit": {
     "value": "Yangi inventar buyumi",
     "note": "Reads as \"inventory item\", not a kit."
+  },
+  "ObscureMode": {
+    "value": "Toshqin rejim",
+    "note": "Obscure Mode → \"Toshqin rejim\": \"toshqin\" is a flood."
+  },
+  "OrderNumber": {
+    "value": "Tartib raqami",
+    "note": "Order number → \"Tartib raqami\": reads as \"sequence number\"."
+  },
+  "PaidFrom": {
+    "value": "tomonidan to'langan",
+    "note": "Paid from → \"tomonidan to'langan\": reads as \"paid by\", lower case."
+  },
+  "Pending": {
+    "value": "Kutilayotgan to'lov",
+    "note": "Pending → \"Kutilayotgan to'lov\": reads as \"expected payment\"."
+  },
+  "PendingDeposits": {
+    "value": "Navbatdagi depozitlar",
+    "note": "Pending deposits / Pending withdrawals → \"Navbatdagi depozitlar\" / \"Navbatdagi pul yechilmalari\": Reads as \"next\"."
+  },
+  "PendingWithdrawals": {
+    "value": "Navbatdagi pul yechilmalari",
+    "note": "Pending deposits / Pending withdrawals → \"Navbatdagi depozitlar\" / \"Navbatdagi pul yechilmalari\": Reads as \"next\"."
+  },
+  "Rate": {
+    "value": "Narxi, darajasi",
+    "note": "Rate → \"Narxi, darajasi\": two guesses."
+  },
+  "Reference": {
+    "value": "Ma'lumotnoma",
+    "note": "Reference → \"Ma'lumotnoma\": reads as \"certificate\"."
+  },
+  "RestrictedUser": {
+    "value": "Ta'qiqlangan foydalanuvchi",
+    "note": "Restricted user → \"Ta'qiqlangan foydalanuvchi\": reads as \"banned user\"."
+  },
+  "Role": {
+    "value": "Vazifa",
+    "note": "Role → \"Vazifa\": reads as \"task\"."
+  },
+  "RoundingExpense": {
+    "value": "Yaxlitlanadigan xarajatlar",
+    "note": "Rounding expense → \"Yaxlitlanadigan xarajatlar\": reads as \"expenses to be rounded\"."
+  },
+  "StatementBalance": {
+    "value": "Hisob varaqasi tuzilgan sanada hisobdagi qoldiq",
+    "note": "Statement balance → \"Hisob varaqasi tuzilgan sanada hisobdagi qoldiq\": A whole clause."
+  },
+  "StatementOfChangesInEquity": {
+    "value": "Qimmatli qog'ozlardagi o'zgarishlar",
+    "note": "Statement of Changes in Equity → \"Qimmatli qog'ozlardagi o'zgarishlar\": reads as \"changes in securities\"."
+  },
+  "Uncategorized": {
+    "value": "Hisobga olinmagan",
+    "note": "Uncategorized → \"Hisobga olinmagan\": reads as \"not accounted for\"."
+  },
+  "Until": {
+    "value": "ga qadar",
+    "note": "Until → \"ga qadar\": A bare suffix."
+  },
+  "WithholdingTax": {
+    "value": "Daromad solig'i",
+    "note": "Withholding tax → \"Daromad solig'i\": reads as \"income tax\"."
+  },
+  "WithholdingTaxPayable": {
+    "value": "To'langan soliq",
+    "note": "Withholding tax payable → \"To'langan soliq\": reads as \"tax paid\"."
+  },
+  "WithholdingTaxReceivable": {
+    "value": "Daromad solig'i qaytishi",
+    "note": "Withholding tax receivable → \"Daromad solig'i qaytishi\": reads as \"income tax refund\"."
   }
 }

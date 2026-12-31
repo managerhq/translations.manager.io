@@ -1,7 +1,35 @@
 {
+  "AccountingMethod": {
+    "value": "ня-бо арагчлал",
+    "note": "Accounting method → \"ня-бо арагчлал\": slang abbreviation and misspelt."
+  },
+  "AccountsPayable": {
+    "value": "тѳлбѳрийн данс",
+    "note": "Literal (\"account to receive\", \"payment account\"), lower case. Suggested: \"Дансны авлага\" / \"Дансны өглөг\"."
+  },
+  "AccountsReceivable": {
+    "value": "хүлээн авах данс",
+    "note": "Literal (\"account to receive\", \"payment account\"), lower case. Suggested: \"Дансны авлага\" / \"Дансны өглөг\"."
+  },
+  "AccrualBasis": {
+    "value": "хуримтлалын бүртгэл",
+    "note": "But Cash basis → \"Мөнгөн суурьт\"."
+  },
   "AdjustmentsToReconcileNetProfitLossToNetCashFromOperatingActivities": {
     "value": "Үйл ажиллагаанаас гарах цэвэрхэн мөнгөнд цэвэр ашиг (алдагдлыг) тохируулах засварууд",
     "note": "Newly corrected to \"тохируулга\"; check that this is the accounting term for reconciliation."
+  },
+  "AgedPayables": {
+    "value": "Хугацаа хэтэрсэн өр",
+    "note": "Aged Receivables / Aged Payables → \"Хугацаа хэтэрсэн авлага\" / \"Хугацаа хэтэрсэн өр\": Reads as \"overdue\", not aged."
+  },
+  "AgedReceivables": {
+    "value": "Хугацаа хэтэрсэн авлага",
+    "note": "Aged Receivables / Aged Payables → \"Хугацаа хэтэрсэн авлага\" / \"Хугацаа хэтэрсэн өр\": Reads as \"overdue\", not aged."
+  },
+  "AmortizationEntries": {
+    "value": "Амортизацийн оролдлого",
+    "note": "Amortization Entries → \"Амортизацийн оролдлого\": reads as \"amortization attempt\"."
   },
   "BankReconciliation": {
     "value": "Банкны тохируулга",
@@ -15,9 +43,169 @@
     "value": "Банкны тохируулга",
     "note": "Newly corrected to \"тохируулга\"; check that this is the accounting term for reconciliation."
   },
+  "BatchOperations": {
+    "value": "Бөөгийн үйлдэл",
+    "note": "Batch Operations → \"Бөөгийн үйлдэл\": reads as \"shaman's operation\"."
+  },
+  "BillOfMaterials": {
+    "value": "барааны нэхэмжлэл",
+    "note": "Bill of materials → \"барааны нэхэмжлэл\": reads as \"goods invoice\"."
+  },
+  "Billable_expenses_invoiced": {
+    "value": "Төлбөртэй зардлууд - нэхэмжлэнгүй",
+    "note": "Billable expenses - invoiced → \"Төлбөртэй зардлууд - нэхэмжлэнгүй\": reads \"not invoiced\"."
+  },
+  "CapitalAccount": {
+    "value": "Үндсэн данс",
+    "note": "\"main account\" but New Capital Account → \"Шинэ хөрөнгийн данс\"."
+  },
+  "CapitalAccounts": {
+    "value": "Төрийн данснууд",
+    "note": "Capital Accounts → \"Төрийн данснууд\": reads as \"state (government) accounts\"."
+  },
+  "Cleared": {
+    "value": "Цэвэрлэгдсэн",
+    "note": "Cleared → \"Цэвэрлэгдсэн\": and."
+  },
+  "ClearedBalance": {
+    "value": "Цэвэрлэсэн үлдэгдэл",
+    "note": "Cleared balance → \"Цэвэрлэсэн үлдэгдэл\": reads as \"cleaned\"."
+  },
+  "ComingDue": {
+    "value": "Удахгүй дуусах",
+    "note": "Coming due → \"Удахгүй дуусах\": reads as \"ending soon\"."
+  },
+  "ConsiderationReceived": {
+    "value": "Хүлээн авсан үнэлгээ",
+    "note": "Consideration received → \"Хүлээн авсан үнэлгээ\": reads as \"valuation received\"."
+  },
+  "ControlAccount": {
+    "value": "Удирдлагын данс",
+    "note": "Reads as \"management account\", while New Control Account → \"Шинэ хяналтын данс\"."
+  },
+  "CostOfSales": {
+    "value": "Борлуулалтын зардал",
+    "note": "Cost of sales → \"Борлуулалтын зардал\": reads as \"selling expenses\"."
+  },
   "CustomRate": {
     "value": "Гаалийн %",
     "note": "\"Гаалийн\" means customs (border duty), not custom."
+  },
+  "CustomSalesInvoiceTitle": {
+    "value": "Зарын борлуулалтын нэхэмжлэхний гарчиг",
+    "note": "Custom sales invoice title → \"Зарын борлуулалтын нэхэмжлэхний гарчиг\": reads as \"advert\"."
+  },
+  "DebitNote": {
+    "value": "Дебет шалгуур",
+    "note": "\"debit criterion\" but Debit Notes → \"Дебитийн тэмдэглэл\" and New Debit Note → \"Шинэ Дебит Тэмдэглэл\"."
+  },
+  "DeliveryAddress": {
+    "value": "Хүлээн авах хаяг",
+    "note": "Yet Also acts as delivery note → \"Ачилтын хуудас болгон мөн ашиглаж болно\"."
+  },
+  "Depreciation": {
+    "value": "Ач холбогдол",
+    "note": "Depreciation → \"Ач холбогдол\": reads as \"importance\"."
+  },
+  "DepreciationCalculationWorksheet": {
+    "value": "Буулгалтын тооцоололын ажлын хуудас",
+    "note": "Five labels, five words, none the usual \"Элэгдэл\"."
+  },
+  "DepreciationEntries": {
+    "value": "Засаглалын бичлэгүүд",
+    "note": "Depreciation Entries → \"Засаглалын бичлэгүүд\": reads as \"governance records\"."
+  },
+  "Description": {
+    "value": "Утга",
+    "note": "Description → \"Утга\": reads as \"meaning\"."
+  },
+  "DesktopEdition": {
+    "value": "Ширээний хэвлэл",
+    "note": "A print edition but Server Edition → \"Серверийн хувилбар\"."
+  },
+  "Discrepancy": {
+    "value": "Зөрөлдөл",
+    "note": "Discrepancy → \"Зөрөлдөл\": reads as \"quarrel\"."
+  },
+  "DisposalDate": {
+    "value": "Хөнгөлөлт орсон огноо",
+    "note": "Reads as \"date the discount was entered\"."
+  },
+  "DisposedIntangibleAsset": {
+    "value": "Боловсруулсан дотоодын хөрөнгө",
+    "note": "Every label differs and none is correct. Suggested: \"Биет бус хөрөнгө\"."
+  },
+  "EarlyPaymentDiscount": {
+    "value": "Агуулгын өмнөх төлбөрөөс хөнгөлөлт",
+    "note": "Early payment discount → \"Агуулгын өмнөх төлбөрөөс хөнгөлөлт\": garbled."
+  },
+  "EmployeeClearingAccount": {
+    "value": "Ажилтны түгжих данс",
+    "note": "Employee clearing account → \"Ажилтны түгжих данс\": reads as \"locking account\"."
+  },
+  "Every": {
+    "value": "Бүгд",
+    "note": "Every → \"Бүгд\": reads as \"all\"."
+  },
+  "ExactAmount": {
+    "value": "Точно улс",
+    "note": "A Russian word plus \"country\"."
+  },
+  "ExpenseClaimsSummary": {
+    "value": "Зардлын төсвийн дүгнэлт",
+    "note": "Expense Claims Summary → \"Зардлын төсвийн дүгнэлт\": reads as \"expense budget\"."
+  },
+  "Expense_claims": {
+    "value": "Зардлын тунуур уулзалтууд",
+    "note": "Expense claims → \"Зардлын тунуур уулзалтууд\": nonsense, mentions \"meetings\"."
+  },
+  "FixedAssetsLossOnDisposal": {
+    "value": "Тогтмол хөрөнгө - Хаягдсан дараалал дээрх алдагдал",
+    "note": "Fixed assets - loss on disposal → \"Тогтмол хөрөнгө - Хаягдсан дараалал дээрх алдагдал\": nonsense."
+  },
+  "Fixed_assets_depreciation": {
+    "value": "Баттаг төсөл - элэгдэл",
+    "note": "Fixed assets - depreciation → \"Баттаг төсөл - элэгдэл\": nonsense."
+  },
+  "FormDefaults": {
+    "value": "Анкетын үндсэн тохиргоо",
+    "note": "Form Defaults → \"Анкетын үндсэн тохиргоо\": reads as \"questionnaire\"."
+  },
+  "HasOrderBy": {
+    "value": "Захиалах …",
+    "note": "Order by → \"Захиалах …\": reads as \"to place an order\"."
+  },
+  "HasWhere": {
+    "value": "Хаана…",
+    "note": "Where → \"Хаана…\": the question word."
+  },
+  "HourlyRate": {
+    "value": "Цагийн хуваарь",
+    "note": "Hourly rate → \"Цагийн хуваарь\": reads as \"timetable\"."
+  },
+  "IntangibleAssetsAmortization": {
+    "value": "Ойрын даатгалын хөрөнгө - татвар төлбөр",
+    "note": "Intangible assets - amortization → \"Ойрын даатгалын хөрөнгө - татвар төлбөр\": mentions insurance and tax."
+  },
+  "Intangible_asset": {
+    "value": "Бүтээгдэхүүн бус хөрөнгө",
+    "note": "Intangible asset → \"Бүтээгдэхүүн бус хөрөнгө\": reads as \"non-product asset\"."
+  },
+  "InventoryOnHand": {
+    "value": "Бэлэн бүтээгдэхүүн",
+    "note": "Inventory on hand → \"Бэлэн бүтээгдэхүүн\": reads as \"finished goods\"."
+  },
+  "InventoryWriteOffs": {
+    "value": "Бараа материалын татгалзалт",
+    "note": "Inventory Write-offs → \"Бараа материалын татгалзалт\": reads as \"refusal\"."
+  },
+  "InvestmentRevaluation": {
+    "value": "Хөрөнгө оруулалтын даатгал",
+    "note": "Investment Revaluation → \"Хөрөнгө оруулалтын даатгал\": reads as \"investment insurance\"."
+  },
+  "IssueDate": {
+    "value": "Зөвшөөрсөн огноо",
+    "note": "Issue date → \"Зөвшөөрсөн огноо\": reads as \"approved date\"."
   },
   "Item": {
     "value": "Бүлэг",
@@ -31,9 +219,33 @@
     "value": "Сүүлийн тохируулга",
     "note": "Newly corrected to \"тохируулга\"; check that this is the accounting term for reconciliation."
   },
+  "Liabilities": {
+    "value": "Өглөг",
+    "note": "That is \"payables\". Suggested: \"Өр төлбөр\"."
+  },
+  "Manual": {
+    "value": "Гарын авлага",
+    "note": "Manual → \"Гарын авлага\": reads as \"handbook\"."
+  },
+  "MessageBody": {
+    "value": "Шуудангийн бүтэц",
+    "note": "Message body → \"Шуудангийн бүтэц\": reads as \"structure of the mail\"."
+  },
+  "MultipleRates": {
+    "value": "Олон хурд",
+    "note": "Multiple rates → \"Олон хурд\": reads as \"many speeds\"."
+  },
   "NewBankReconciliation": {
     "value": "Шинэ банкны тохируулга",
     "note": "Newly corrected to \"тохируулга\"; check that this is the accounting term for reconciliation."
+  },
+  "NewExpenseClaim": {
+    "value": "Шинэ Зардлын Талархал",
+    "note": "New Expense Claim → \"Шинэ Зардлын Талархал\": reads as \"gratitude\"."
+  },
+  "NewFooter": {
+    "value": "Шинэ хөлбөмбөг",
+    "note": "New Footer → \"Шинэ хөлбөмбөг\": reads as \"new football\"."
   },
   "NewPayslip": {
     "value": "Шинэ Цалингийн Тэмдэглэгээ",
@@ -43,9 +255,21 @@
     "value": "Шинэ Цалингийн Талон Зүйл",
     "note": "Payslip is worded differently in almost every label, and several do not mean payslip."
   },
+  "NewPurchaseOrder": {
+    "value": "Шинэ борлуулалтын захиалга",
+    "note": "New Purchase Order → \"Шинэ борлуулалтын захиалга\": says \"new sales order\"."
+  },
   "NewRecurringPayslip": {
     "value": "Шинэ Давтагдашгүй Цалингийн Товчоо",
     "note": "Payslip is worded differently in almost every label, and several do not mean payslip."
+  },
+  "NewSalesQuote": {
+    "value": "Шинэ борлуулалтын үнэлгээ",
+    "note": "New Sales Quote → \"Шинэ борлуулалтын үнэлгээ\": and."
+  },
+  "NewWithholdingTaxReceipt": {
+    "value": "Шинэ Нөхөн Татварын Баримт",
+    "note": "New Withholding Tax Receipt → \"Шинэ Нөхөн Татварын Баримт\": Suggested: \"Суутган татвар\"."
   },
   "None": {
     "value": "Ямар ч биш",
@@ -54,6 +278,14 @@
   "NotReconciled": {
     "value": "Тохируулаагүй",
     "note": "Newly corrected to \"тохируулга\"; check that this is the accounting term for reconciliation."
+  },
+  "OnALaterDate": {
+    "value": "Дараагийн өдөрт",
+    "note": "On a later date → \"Дараагийн өдөрт\": reads as \"on the next day\"."
+  },
+  "OnTheSameDate": {
+    "value": "Тэгээд огноо",
+    "note": "On the same date → \"Тэгээд огноо\": reads as \"and then date\"."
   },
   "Payslip": {
     "value": "Цалингийн тайлан",
@@ -99,6 +331,34 @@
     "value": "Цалингийн товчоо",
     "note": "Payslip is worded differently in almost every label, and several do not mean payslip."
   },
+  "Port": {
+    "value": "Оролт",
+    "note": "Port → \"Оролт\": reads as \"input\"."
+  },
+  "PurchaseQuote": {
+    "value": "Худалдан авалтын үнэлгээ",
+    "note": "Purchase Quote → \"Худалдан авалтын үнэлгээ\": reads as \"valuation\"."
+  },
+  "QtyOnHand": {
+    "value": "Гарын дундаж хэмжээ",
+    "note": "Qty on hand → \"Гарын дундаж хэмжээ\": reads as \"average hand size\"."
+  },
+  "Quote": {
+    "value": "Захиалга",
+    "note": "Quote → \"Захиалга\": reads as \"order\"."
+  },
+  "Rate": {
+    "value": "Хуваарилалт",
+    "note": "Rate → \"Хуваарилалт\": reads as \"allocation\"."
+  },
+  "RealizedGain": {
+    "value": "Бутарсан ашиг",
+    "note": "Realized Gain → \"Бутарсан ашиг\": reads as \"shattered profit\"."
+  },
+  "Receipts": {
+    "value": "Баримт бичгүүд",
+    "note": "Receipts → \"Баримт бичгүүд\": reads as \"documents\"."
+  },
   "Reconciled": {
     "value": "Тохируулсан",
     "note": "Newly corrected to \"тохируулга\"; check that this is the accounting term for reconciliation."
@@ -115,8 +375,64 @@
     "value": "Давтамжтай Цалинны Тэмдэглэлүүд",
     "note": "Payslip is worded differently in almost every label, and several do not mean payslip."
   },
+  "RoundDecimals": {
+    "value": "Десятичные тоо шугам дугаарыг хайглах",
+    "note": "Starts with a Russian word."
+  },
+  "Rounding": {
+    "value": "Дугаарлалт",
+    "note": "Rounding → \"Дугаарлалт\": reads as \"numbering\"."
+  },
+  "SalesQuote": {
+    "value": "Борлуулалтын ишлэл",
+    "note": "Sales Quote → \"Борлуулалтын ишлэл\": reads as \"citation\"."
+  },
+  "SalesQuotes": {
+    "value": "Борлуулалтын үнэ",
+    "note": "Sales Quotes → \"Борлуулалтын үнэ\": reads as \"sales price\"."
+  },
+  "StatementBalance": {
+    "value": "Дансны тэгжээлийн үлдэгдэл",
+    "note": "Statement balance → \"Дансны тэгжээлийн үлдэгдэл\": not a word."
+  },
+  "StatementOfChangesInEquity": {
+    "value": "Үндсэн хөрөнгийн өөрчлөлт талаарх тайлан",
+    "note": "Statement of Changes in Equity → \"Үндсэн хөрөнгийн өөрчлөлт талаарх тайлан\": says \"fixed assets\"."
+  },
+  "Suspense": {
+    "value": "Хүлээгдэж байгаа",
+    "note": "Reads as \"pending\", nearly identical to Pending → \"Хүлээгдэж буй\"."
+  },
+  "TaxAudit": {
+    "value": "Аудитын төлбөр",
+    "note": "Tax Audit → \"Аудитын төлбөр\": reads as \"audit fee\"."
+  },
+  "TaxPayable": {
+    "value": "Татварын төлбөр",
+    "note": "Tax payable → \"Татварын төлбөр\": reads as \"tax payment\"."
+  },
   "TaxReconciliation": {
     "value": "Татварын тохируулга",
     "note": "Newly corrected to \"тохируулга\"; check that this is the accounting term for reconciliation."
+  },
+  "UncategorizedReceipts": {
+    "value": "Ангилагдаагүй Орлогууд",
+    "note": "Uncategorized Receipts → \"Ангилагдаагүй Орлогууд\": reads as \"income\"."
+  },
+  "Uninvoiced": {
+    "value": "Тооцоолоогүй",
+    "note": "Reads as \"not calculated\". Due date options Net → \"Цэвэр\" (\"clean\") and By → \"түүгээр\"."
+  },
+  "WeightedAverageCost": {
+    "value": "Жингийн дундаж өртөг",
+    "note": "Physical weight. Market price and Market value → \"Зарын үнэ\" (\"advert price\")."
+  },
+  "WithholdingTax": {
+    "value": "Барьцаа авах татвар",
+    "note": "Withholding tax → \"Барьцаа авах татвар\": reads as \"collateral tax\"."
+  },
+  "WithholdingTaxReceipt": {
+    "value": "Босоо татварын баримт",
+    "note": "Withholding tax receipt → \"Босоо татварын баримт\": reads as \"vertical tax receipt\"."
   }
 }

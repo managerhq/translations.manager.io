@@ -1,4 +1,28 @@
 {
+  "AccountsPayable": {
+    "value": "Računi Obaveza",
+    "note": "Accounts receivable / Accounts payable → \"Računi Potraživanja\" / \"Računi Obaveza\": Literal."
+  },
+  "AccountsReceivable": {
+    "value": "Računi Potraživanja",
+    "note": "Accounts receivable / Accounts payable → \"Računi Potraživanja\" / \"Računi Obaveza\": Literal."
+  },
+  "AccrualBasis": {
+    "value": "Osnovno Razgraničenje",
+    "note": "Accrual basis / Cash basis → \"Osnovno Razgraničenje\" / \"Gotovinsko Razgraničenje\": \"basic accrual\" / \"cash accrual\". Suggested: \"Obračunska osnova\" / \"Gotovinska osnova\"."
+  },
+  "ActualBalance": {
+    "value": "Stvarni bilans",
+    "note": "\"bilans\" is a balance sheet; a balance is \"saldo\" or \"stanje\"."
+  },
+  "AddNonInventoryCostIntoProduction": {
+    "value": "Dodaj utrošak materijala u proces proizvodnje",
+    "note": "Reads as \"add material consumption\", the opposite."
+  },
+  "BankRules": {
+    "value": "Bankarska podešavanja",
+    "note": "Bank Rules → \"Bankarska podešavanja\": reads as \"bank settings\". Suggested: \"Bankarska pravila\"."
+  },
   "Business": {
     "value": "Poslovanje",
     "note": "The word for \"business\" differs between labels (poslovanje / poslovni subjekt / preduzeće)."
@@ -6,5 +30,169 @@
   "Businesses": {
     "value": "Poslovni subjekti",
     "note": "The word for \"business\" differs between labels (poslovanje / poslovni subjekt / preduzeće)."
+  },
+  "CanHavePendingTransactions": {
+    "value": "Možda imate transakcije na čekanju",
+    "note": "Reads as \"you may have pending transactions\"."
+  },
+  "CashBasis": {
+    "value": "Gotovinsko Razgraničenje",
+    "note": "Accrual basis / Cash basis → \"Osnovno Razgraničenje\" / \"Gotovinsko Razgraničenje\": \"basic accrual\" / \"cash accrual\". Suggested: \"Obračunska osnova\" / \"Gotovinska osnova\"."
+  },
+  "Cleared": {
+    "value": "Izmiren",
+    "note": "Cleared → \"Izmiren\": reads as \"settled\"."
+  },
+  "ClearedBalance": {
+    "value": "Čisti bilans",
+    "note": "\"bilans\" is a balance sheet; a balance is \"saldo\" or \"stanje\"."
+  },
+  "ControlAccount": {
+    "value": "Kontrola računa",
+    "note": "Reads as \"account check\" (the plural Control Accounts → \"Kontrolni računi\" is right)."
+  },
+  "CostOfSales": {
+    "value": "Troškovi prodaje",
+    "note": "Selling expenses. Suggested: \"Nabavna vrednost prodate robe\"."
+  },
+  "CustomCreditNoteTitle": {
+    "value": "Naslov prilagođene kreditne napomene",
+    "note": "Reads as \"title of the custom invoice\", and \"napomena\" is a remark."
+  },
+  "CustomReports": {
+    "value": "Dodatni izveštaji",
+    "note": "Custom Reports → \"Dodatni izveštaji\": reads as \"additional reports\"."
+  },
+  "Disposed": {
+    "value": "Raspoloživ",
+    "note": "Disposed → \"Raspoloživ\": reads as \"available\". Suggested: \"Otpisano\", \"Otuđeno\"."
+  },
+  "DivisionExceptionReport": {
+    "value": "Izveštaj o izuzetim ograncima",
+    "note": "Division Exception Report → \"Izveštaj o izuzetim ograncima\": reads as \"report on excluded divisions\"."
+  },
+  "Drawings": {
+    "value": "Žiro računi",
+    "note": "Drawings → \"Žiro računi\": reads as \"giro accounts\". Suggested: \"Lična podizanja\"."
+  },
+  "EmployeeClearingAccount": {
+    "value": "Zarada zaposlenog",
+    "note": "Employee clearing account → \"Zarada zaposlenog\": reads as \"employee's wage\"."
+  },
+  "ExactAmount": {
+    "value": "Plaćeni iznos",
+    "note": "Exact amount → \"Plaćeni iznos\": reads as \"paid amount\". Suggested: \"Tačan iznos\"."
+  },
+  "FixedAssetsLossOnDisposal": {
+    "value": "Stalna imovina - gubitak na raspolaganju",
+    "note": "\"raspolaganje\" is having at one's disposal. Suggested: \"gubitak od otuđenja\"."
+  },
+  "Impersonate": {
+    "value": "Pretvarati se",
+    "note": "Impersonate → \"Pretvarati se\": reads as \"to pretend\"."
+  },
+  "IntangibleAssetsLossOnDisposal": {
+    "value": "Nematerijalna imovina - gubitak na raspolaganju",
+    "note": "\"raspolaganje\" is having at one's disposal. Suggested: \"gubitak od otuđenja\"."
+  },
+  "InventoryKits": {
+    "value": "Kompletiranje Zaliha 3u1",
+    "note": "Inventory Kits → \"Kompletiranje Zaliha 3u1\": reads as \"3 in 1\"."
+  },
+  "LineDescription": {
+    "value": "Linija opisa",
+    "note": "Line description → \"Linija opisa\": reads as \"line of description\"."
+  },
+  "NewCustomerPortal": {
+    "value": "Portal za Novog Kupca",
+    "note": "Reads as \"portal for a new customer\"."
+  },
+  "NewExpenseClaimPayer": {
+    "value": "Nova Isplata Potraživanja",
+    "note": "New Expense Claim Payer → \"Nova Isplata Potraživanja\": reads as \"new claim payout\"."
+  },
+  "NextIssueDate": {
+    "value": "Novi datum izdavanja",
+    "note": "Next issue date → \"Novi datum izdavanja\": reads as \"new issue date\"."
+  },
+  "Overdue": {
+    "value": "Prekoračenje",
+    "note": "Overdue → \"Prekoračenje\": reads as \"overrun\"."
+  },
+  "Overpaid": {
+    "value": "Pretplaćeno",
+    "note": "\"pretplata\" is a subscription. Suggested: \"Preplaćeno\"."
+  },
+  "PaidFrom": {
+    "value": "Uplatilac",
+    "note": "A payer (a person), but the field holds the bank account."
+  },
+  "Password": {
+    "value": "Šifra",
+    "note": "Also the word for a code (Tax Code → \"Poreska šifra\")."
+  },
+  "PayslipTotalsPerItemAndEmployee": {
+    "value": "Bruto i Neto Plate",
+    "note": "Payslip Totals per Item and Employee → \"Bruto i Neto Plate\": reads as \"gross and net pay\"."
+  },
+  "PendingWithdrawals": {
+    "value": "Depozit na povlačenju",
+    "note": "Reads as \"deposit being withdrawn\". Suggested: \"Isplate na čekanju\"."
+  },
+  "Placement": {
+    "value": "Ugrađivanje",
+    "note": "Placement → \"Ugrađivanje\": reads as \"building in\"."
+  },
+  "QtyOnHand": {
+    "value": "Ukupna količina",
+    "note": "\"total quantity\" and Qty owned → \"Količina na stanju\" (\"quantity in stock\"): read as swapped, since Inventory on hand → \"Zalihe na stanju\"."
+  },
+  "QtyToBeAvailable": {
+    "value": "Količina će biti dostupna",
+    "note": "Qty to be available → \"Količina će biti dostupna\": A sentence."
+  },
+  "ReceivedIn": {
+    "value": "Uplaćeno",
+    "note": "Received in → \"Uplaćeno\": reads as \"paid in\"."
+  },
+  "RecurringSalesOrder": {
+    "value": "Ponavljajući Račun",
+    "note": "Recurring Sales Order → \"Ponavljajući Račun\": reads as \"recurring invoice\"."
+  },
+  "Reference": {
+    "value": "Redni Broj",
+    "note": "Reference → \"Redni Broj\": reads as \"ordinal number\"."
+  },
+  "RemoveBusiness": {
+    "value": "Izbriši Preduzeće",
+    "note": "Remove Business → \"Izbriši Preduzeće\": reads as \"delete\"."
+  },
+  "ReverseCharged": {
+    "value": "Obrnuta promena",
+    "note": "Reverse charged → \"Obrnuta promena\": reads as \"reversed change\"."
+  },
+  "RoundingExpense": {
+    "value": "Zaokruživanje troškova",
+    "note": "Rounding expense → \"Zaokruživanje troškova\": reads as \"rounding of expenses\"."
+  },
+  "SalesOrder": {
+    "value": "Predračun",
+    "note": "Sales Order / Sales Orders → \"Predračun\" / \"Predračuni\": A pro forma invoice. Suggested: \"Porudžbina kupca\"."
+  },
+  "SalesOrders": {
+    "value": "Predračuni",
+    "note": "Sales Order / Sales Orders → \"Predračun\" / \"Predračuni\": A pro forma invoice. Suggested: \"Porudžbina kupca\"."
+  },
+  "StartingBalances": {
+    "value": "Početni bilansi",
+    "note": "\"bilans\" is a balance sheet; a balance is \"saldo\" or \"stanje\"."
+  },
+  "TaxReconciliation": {
+    "value": "Poresko Izmirenje",
+    "note": "Tax Reconciliation → \"Poresko Izmirenje\": reads as \"tax settlement\"."
+  },
+  "TrialBalance": {
+    "value": "Probni Bilans",
+    "note": "Trial Balance → \"Probni Bilans\": usual: \"Bruto bilans\"."
   }
 }

@@ -1,6 +1,250 @@
 {
+  "AutomaticReference": {
+    "value": "Автоматичне посилання",
+    "note": "Reference / Automatic reference → \"Посилання\" / \"Автоматичне посилання\": A hyperlink. Suggested: «Номер», «Автоматична нумерація»."
+  },
+  "BatchCreate": {
+    "value": "Створити партію",
+    "note": "Reads as \"create a lot of goods\"."
+  },
+  "BillOfMaterials": {
+    "value": "Рахунок матеріалів",
+    "note": "Bill of materials → \"Рахунок матеріалів\": reads as \"invoice of materials\"."
+  },
+  "BulkUpdate": {
+    "value": "Груповий апдейт",
+    "note": "Bulk Update → \"Груповий апдейт\": Typos and Russian forms."
+  },
+  "BusinessDetails": {
+    "value": "Адреса компанії",
+    "note": "Business Details → \"Адреса компанії\": reads as \"company address\"."
+  },
+  "By": {
+    "value": "Iki",
+    "note": "A Lithuanian string in the Ukrainian file. Suggested: «До»."
+  },
+  "CapitalAccounts": {
+    "value": "Баланс руху капіталів і кредитів",
+    "note": "A balance-of-payments term (Capital Account → «Рахунок капіталу» is right)."
+  },
+  "CapitalSubaccounts": {
+    "value": "Підрахунки капіталу",
+    "note": "Capital subaccounts / New Subaccount → \"Підрахунки капіталу\" / \"Новий підрахунок\": Reads as \"counts, tallies\". Suggested: «Субрахунки»."
+  },
+  "Cleared": {
+    "value": "Очищено",
+    "note": "Cleared → \"Очищено\": reads as \"erased\"."
+  },
+  "ClearedBalance": {
+    "value": "Врегульований баланс",
+    "note": "Reads as \"settled balance\", a different word."
+  },
+  "ClosingBalanceAsPerBalanceSheet": {
+    "value": "Закриття балансу згідно з балансом",
+    "note": "Reads as \"closing of the balance according to the balance\"."
+  },
+  "ClosingBalanceAsPerBank": {
+    "value": "Заключний баланс за банківським виписом",
+    "note": "Closing balance as per bank statement → \"Заключний баланс за банківським виписом\": Typos and Russian forms."
+  },
+  "ComingDue": {
+    "value": "Наближає термін",
+    "note": "Coming due → \"Наближає термін\": Grammar."
+  },
+  "DaysOverdue": {
+    "value": "Дні прострочки",
+    "note": "Days overdue → \"Дні прострочки\": Typos and Russian forms."
+  },
+  "Disposed": {
+    "value": "Відмовлено",
+    "note": "Disposed → \"Відмовлено\": reads as \"refused\". Suggested: «Вибув» or «Списано»."
+  },
+  "Earnings": {
+    "value": "Прибуток",
+    "note": "Earnings → \"Прибуток\": profit. Suggested: «Нарахування»."
+  },
+  "EmployeeSummary": {
+    "value": "Резюме працівника",
+    "note": "Employee Summary → \"Резюме працівника\": the employee's CV."
+  },
   "EnforceMultifactorAuthentication": {
     "value": "Застосувати багатофакторну аутентифікацію",
     "note": "It is a checkbox label (\"require...\"); \"Застосувати\" means apply."
+  },
+  "ExactAmount": {
+    "value": "Точна кількість",
+    "note": "Exact amount → \"Точна кількість\": quantity."
+  },
+  "FinancingActivities": {
+    "value": "Фінансові діяльності",
+    "note": "Financing activities → \"Фінансові діяльності\": Grammar."
+  },
+  "FixedTotal": {
+    "value": "Фіксований загалом",
+    "note": "Fixed total → \"Фіксований загалом\": Grammar."
+  },
+  "FormDefaults": {
+    "value": "Форми за замовчуванням",
+    "note": "Form Defaults → \"Форми за замовчуванням\": reads as \"default forms\"."
+  },
+  "Impersonate": {
+    "value": "Відображати",
+    "note": "Impersonate → \"Відображати\": reads as \"to display\"."
+  },
+  "InventoryCost": {
+    "value": "Інвентар - вартість",
+    "note": "«інвентар» is equipment, and not parallel to Inventory - sales → «Продаж товару зі складу»."
+  },
+  "InventoryCostCorrection": {
+    "value": "Корекція витрат на інвентаризацію",
+    "note": "Inventory Cost Correction → \"Корекція витрат на інвентаризацію\": «інвентаризація» is a stock-take."
+  },
+  "InventoryLocation": {
+    "value": "Місцезнаходження інвентаризації",
+    "note": "Inventory Location → \"Місцезнаходження інвентаризації\": «інвентаризація» is a stock-take."
+  },
+  "InventoryOnHand": {
+    "value": "Облік складу",
+    "note": "Reads as \"warehouse accounting\", not an asset account. Suggested: «Запаси»."
+  },
+  "InventoryProfitMargin": {
+    "value": "Прибуткова маржа інвентаризації",
+    "note": "Inventory Profit Margin → \"Прибуткова маржа інвентаризації\": «інвентаризація» is a stock-take."
+  },
+  "InventoryValueSummary": {
+    "value": "Підсумок вартості інвентаризації",
+    "note": "Inventory Value Summary → \"Підсумок вартості інвентаризації\": «інвентаризація» is a stock-take."
+  },
+  "Line": {
+    "value": "Лінія",
+    "note": "Line / Lines / Line description → \"Лінія\" / \"Лінії\" / \"Опис лінії\": A drawn line. Suggested: «Рядок»."
+  },
+  "LineDescription": {
+    "value": "Опис лінії",
+    "note": "Line / Lines / Line description → \"Лінія\" / \"Лінії\" / \"Опис лінії\": A drawn line. Suggested: «Рядок»."
+  },
+  "Lines": {
+    "value": "Лінії",
+    "note": "Line / Lines / Line description → \"Лінія\" / \"Лінії\" / \"Опис лінії\": A drawn line. Suggested: «Рядок»."
+  },
+  "NegativeInventoryClearing": {
+    "value": "Негативне очищення залишків",
+    "note": "Reads as \"negative cleaning of balances\", meaningless."
+  },
+  "NewLatePaymentFee": {
+    "value": "Новий штраф за просрочений платіж",
+    "note": "New Late Payment Fee → \"Новий штраф за просрочений платіж\": Typos and Russian forms."
+  },
+  "NewPayslip": {
+    "value": "Новий платіжний відомість",
+    "note": "New Payslip → \"Новий платіжний відомість\": Grammar."
+  },
+  "NewRecurringReceipt": {
+    "value": "Новий повторюваний квитанція",
+    "note": "New Recurring Receipt → \"Новий повторюваний квитанція\": Grammar."
+  },
+  "NewSalesOrder": {
+    "value": "Новий Рахунок-Фактура",
+    "note": "Sales Order / Sales Orders / New Sales Order → \"Рахунок-Фактура\" / \"Рахунки-Фактури\" / \"Новий Рахунок-Фактура\": An invoice, not an order. Suggested: «Замовлення на продаж»."
+  },
+  "NewSubaccount": {
+    "value": "Новий підрахунок",
+    "note": "Capital subaccounts / New Subaccount → \"Підрахунки капіталу\" / \"Новий підрахунок\": Reads as \"counts, tallies\". Suggested: «Субрахунки»."
+  },
+  "NewSupplier": {
+    "value": "Новий постачальний",
+    "note": "New Supplier → \"Новий постачальний\": Typos and Russian forms."
+  },
+  "NewTotal": {
+    "value": "Новий загалом",
+    "note": "New Total → \"Новий загалом\": Grammar."
+  },
+  "NewWithholdingTaxReceipt": {
+    "value": "Новий квитанції про утримання податків",
+    "note": "New Withholding Tax Receipt → \"Новий квитанції про утримання податків\": Grammar."
+  },
+  "OutOfBalance": {
+    "value": "Поза балансом",
+    "note": "Out of balance → \"Поза балансом\": off-balance-sheet."
+  },
+  "PaidFrom": {
+    "value": "Сплачено від:",
+    "note": "Paid from → \"Сплачено від:\": Punctuation and case."
+  },
+  "PayslipTotalsPerItemAndEmployee": {
+    "value": "Загальні суми відрядження за кожним пунктом та працівником",
+    "note": "«відрядження» is a business trip."
+  },
+  "ProductionOrders": {
+    "value": "Виробничі замовлвення",
+    "note": "Production Orders → \"Виробничі замовлвення\": Typos and Russian forms."
+  },
+  "ProfitAndLossStatement": {
+    "value": "Звіт про доходи",
+    "note": "Reads as \"income report\". Suggested: «Звіт про прибутки та збитки»."
+  },
+  "QtyOnHand": {
+    "value": "Кількість на руках",
+    "note": "Qty on hand → \"Кількість на руках\": reads as «в наявності»."
+  },
+  "Rate": {
+    "value": "Тариф",
+    "note": "Rate → \"Тариф\": reads as «Ставка»."
+  },
+  "RealizedInvestmentGainsLosses": {
+    "value": "Капітальні прибутки від інвестицій",
+    "note": "Drops \"realized\" and the losses."
+  },
+  "ReceivedIn": {
+    "value": "Отримано на:",
+    "note": "Received in → \"Отримано на:\": Punctuation and case."
+  },
+  "Reference": {
+    "value": "Посилання",
+    "note": "Reference / Automatic reference → \"Посилання\" / \"Автоматичне посилання\": A hyperlink. Suggested: «Номер», «Автоматична нумерація»."
+  },
+  "RemoveBusiness": {
+    "value": "Видалити Бізнес",
+    "note": "The same verb as Delete → «Видалити»."
+  },
+  "SalesOrder": {
+    "value": "Рахунок-Фактура",
+    "note": "Sales Order / Sales Orders / New Sales Order → \"Рахунок-Фактура\" / \"Рахунки-Фактури\" / \"Новий Рахунок-Фактура\": An invoice, not an order. Suggested: «Замовлення на продаж»."
+  },
+  "SalesOrders": {
+    "value": "Рахунки-Фактури",
+    "note": "Sales Order / Sales Orders / New Sales Order → \"Рахунок-Фактура\" / \"Рахунки-Фактури\" / \"Новий Рахунок-Фактура\": An invoice, not an order. Suggested: «Замовлення на продаж»."
+  },
+  "StatementOfChangesInEquity": {
+    "value": "Звіт по змінам в структурі капіталу",
+    "note": "Statement of Changes in Equity → \"Звіт по змінам в структурі капіталу\": Typos and Russian forms."
+  },
+  "SubgroupOf": {
+    "value": "Підгрупа з",
+    "note": "Subgroup of → \"Підгрупа з\": Grammar."
+  },
+  "TaxPayable": {
+    "value": "оплачуваний податок",
+    "note": "Reads as \"tax being paid\", lower case. Suggested: «Податок до сплати»."
+  },
+  "TaxReconciliation": {
+    "value": "Податкова реконсиліація",
+    "note": "Tax Reconciliation → \"Податкова реконсиліація\": Typos and Russian forms."
+  },
+  "Undo": {
+    "value": "Відмінити",
+    "note": "Undo → \"Відмінити\": Typos and Russian forms."
+  },
+  "Update": {
+    "value": "Зберегти",
+    "note": "Update → \"Зберегти\": reads as \"save\"."
+  },
+  "WithholdingTaxPayable": {
+    "value": "Податок на виплату до сплати",
+    "note": "Withholding tax payable → \"Податок на виплату до сплати\": unintelligible."
+  },
+  "WithholdingTaxReceivable": {
+    "value": "Податок на отримання від утримання",
+    "note": "Withholding tax receivable → \"Податок на отримання від утримання\": unintelligible."
   }
 }

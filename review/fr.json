@@ -1,4 +1,96 @@
 {
+  "ActualBalance": {
+    "value": "Solde actuel",
+    "note": "Actual balance → \"Solde actuel\": current; Suggested: \"Solde réel\"."
+  },
+  "AgedPayables": {
+    "value": "Comptes fournisseurs à payer",
+    "note": "Aged Receivables / Aged Payables → \"Comptes clients à recevoir\" / \"Comptes fournisseurs à payer\": The ageing is lost."
+  },
+  "AgedReceivables": {
+    "value": "Comptes clients à recevoir",
+    "note": "Aged Receivables / Aged Payables → \"Comptes clients à recevoir\" / \"Comptes fournisseurs à payer\": The ageing is lost."
+  },
+  "BalanceDue": {
+    "value": "Solde à échéance",
+    "note": "Reads as \"balance at maturity\". Suggested: \"Solde dû\"."
+  },
+  "BankReconciliations": {
+    "value": "Conciliation Bancaire",
+    "note": "Singular for a plural name."
+  },
+  "BatchUpdate": {
+    "value": "Mise-à-jour en lot",
+    "note": "Batch Update → \"Mise-à-jour en lot\": Spelling and grammar."
+  },
+  "Businesses": {
+    "value": "Entreprise",
+    "note": "Singular for a plural name."
+  },
+  "CapitalAccounts": {
+    "value": "Compte de capital",
+    "note": "Singular for a plural name."
+  },
+  "ClearedBalance": {
+    "value": "Solde disponible",
+    "note": "Cleared balance → \"Solde disponible\": available."
+  },
+  "ControlAccounts": {
+    "value": "Compte de contrôle",
+    "note": "Singular for a plural name."
+  },
+  "CostOfSales": {
+    "value": "Frais de Vente",
+    "note": "Selling expenses. Suggested: \"Coût des ventes\"."
+  },
+  "Deposit": {
+    "value": "Dépot",
+    "note": "Deposit → \"Dépot\": Spelling and grammar."
+  },
+  "DisposedFixedAsset": {
+    "value": "Immobilisation corporelle mise au rebut",
+    "note": "Scrapped; wrong when the asset is sold."
+  },
+  "FormDefaults": {
+    "value": "Champs par défaut",
+    "note": "Reads as \"default fields\". Suggested: \"Valeurs par défaut\"."
+  },
+  "Impersonate": {
+    "value": "Impersonner",
+    "note": "Impersonate → \"Impersonner\": not a French word."
+  },
+  "Intangible_asset": {
+    "value": "Actif incorporelle",
+    "note": "Intangible asset → \"Actif incorporelle\": Spelling and grammar."
+  },
+  "InterAccountTransfer": {
+    "value": "Transfert entre compte",
+    "note": "Inter Account Transfer → \"Transfert entre compte\": Spelling and grammar."
+  },
+  "InventoryOnHand": {
+    "value": "Inventaire physique",
+    "note": "A physical stock count, not the asset account."
+  },
+  "LineDescription": {
+    "value": "Ligne description",
+    "note": "Line description → \"Ligne description\": Spelling and grammar."
+  },
+  "LockDate": {
+    "value": "Date de Début",
+    "note": "Means \"start date\". Suggested: \"Date de verrouillage\"."
+  },
+  "NegativeInventoryClearing": {
+    "value": "Liquidation d'inventaire négatif",
+    "note": "\"liquidation\" is not a clearing account."
+  },
+  "Overdue": {
+    "value": "Échu",
+    "note": "Due, not past due (\"En retard\")."
+  },
+  "Payslips": {
+    "value": "Fiche de salaire",
+    "note": "Singular for a plural name."
+  },
   "ProfitAndLossStatementAccount": {
     "value": "Compte de profits et pertes",
     "note": "Says \"profits et pertes\" while the report itself is \"Compte de résultat\"."
@@ -6,5 +98,37 @@
   "ProfitAndLossStatementGroup": {
     "value": "Groupe de comptes de profits et pertes",
     "note": "Says \"profits et pertes\" while the report itself is \"Compte de résultat\"."
+  },
+  "PurchaseQuote": {
+    "value": "Offre d'achat",
+    "note": "Reads as an offer to buy."
+  },
+  "QtyOwned": {
+    "value": "Qté en inventaire",
+    "note": "Qty owned → \"Qté en inventaire\": does not say \"owned\"."
+  },
+  "RealizedInvestmentGainsLosses": {
+    "value": "Plus-values sur investissements",
+    "note": "Drops \"realized\" and the losses."
+  },
+  "ShowItemImages": {
+    "value": "Afficher les image des items",
+    "note": "Show item images → \"Afficher les image des items\": Spelling and grammar."
+  },
+  "Suspense": {
+    "value": "Compte suspendue",
+    "note": "Gender error and not the term. Suggested: \"Compte d'attente\"."
+  },
+  "TaxReconciliation": {
+    "value": "Rapprochement des charges fiscales",
+    "note": "\"charges\" are expenses, wrong for a liability."
+  },
+  "TaxTransactions": {
+    "value": "Transaction de taxe",
+    "note": "Singular for a plural name."
+  },
+  "Vacuum": {
+    "value": "Vide",
+    "note": "Vacuum → \"Vide\": means \"empty\"."
   }
 }

@@ -1,0 +1,270 @@
+{
+  "AccrualBasis": {
+    "value": "Δεδουλευμένα έσοδα / έξοδα",
+    "note": "Reads as \"accrued income / expenses\", not a method."
+  },
+  "AdjustedClosingBalanceAsPerBank": {
+    "value": "Τελικό Υπόλοιπο ανά τραπεζικό παραστατικό",
+    "note": "Adjusted closing balance as per bank statement → \"Τελικό Υπόλοιπο ανά τραπεζικό παραστατικό\": \"Adjusted\" is missing."
+  },
+  "AgedPayables": {
+    "value": "Καθυστερημένοι Πληρωτέοι Λογαριασμοί",
+    "note": "Aged Receivables / Aged Payables → \"Καθυστερημένοι Εισπρακτέοι Λογαριασμοί\" / \"Καθυστερημένοι Πληρωτέοι Λογαριασμοί\": Overdue, not aged."
+  },
+  "AgedReceivables": {
+    "value": "Καθυστερημένοι Εισπρακτέοι Λογαριασμοί",
+    "note": "Aged Receivables / Aged Payables → \"Καθυστερημένοι Εισπρακτέοι Λογαριασμοί\" / \"Καθυστερημένοι Πληρωτέοι Λογαριασμοί\": Overdue, not aged."
+  },
+  "Amortization": {
+    "value": "Χρεολυσία",
+    "note": "Amortization → \"Χρεολυσία\": loan amortisation."
+  },
+  "AmortizationCalculationWorksheet": {
+    "value": "Φύλο υπολογισμού χρεολυσίων",
+    "note": "Amortization Calculation Worksheet → \"Φύλο υπολογισμού χρεολυσίων\": also a typo: \"Φύλλο\"."
+  },
+  "BatchRecode": {
+    "value": "Παρτίδα Επανακωδικοποίησης",
+    "note": "\"batch\" as a lot of goods."
+  },
+  "By": {
+    "value": "Από",
+    "note": "By → \"Από\": reads as \"from\"."
+  },
+  "Cleared": {
+    "value": "Καταχωρημένη",
+    "note": "Reads as \"recorded\", not cleared by the bank."
+  },
+  "ClosingBalance": {
+    "value": "Ισολογισμός κλεισίματος",
+    "note": "Closing balance → \"Ισολογισμός κλεισίματος\": reads as \"closing balance sheet\"."
+  },
+  "ClosingBalanceAsPerBalanceSheet": {
+    "value": "Κλείσιμο υπολοίπου σύμφωνα με την καρτέλα ισοζυγίου",
+    "note": "Closing balance as per balance sheet → \"Κλείσιμο υπολοίπου σύμφωνα με την καρτέλα ισοζυγίου\": balance sheet is \"ισολογισμός\"."
+  },
+  "ControlAccount": {
+    "value": "Έλεγχος λογαριασμού",
+    "note": "Reads as \"checking of an account\"; the plural Control Accounts → \"Λογαριασμοί Ελέγχου\" is right."
+  },
+  "Currencies": {
+    "value": "Συνάλλαγμα",
+    "note": "Currencies → \"Συνάλλαγμα\": reads as \"foreign exchange\"."
+  },
+  "CustomDepreciationExpenseAccount": {
+    "value": "Προσαρμοσμένος λογαριασμός επιβάρυνσης",
+    "note": "Reads as \"charge account\". Depreciation itself → \"Απόσβεση\"."
+  },
+  "CustomExpenseAccount": {
+    "value": "Λογαριασμός Εξόδων",
+    "note": "Custom income account / Custom expense account → \"Λογαριασμός Εσόδων\" / \"Λογαριασμός Εξόδων\": \"Custom\" is missing."
+  },
+  "CustomIncomeAccount": {
+    "value": "Λογαριασμός Εσόδων",
+    "note": "Custom income account / Custom expense account → \"Λογαριασμός Εσόδων\" / \"Λογαριασμός Εξόδων\": \"Custom\" is missing."
+  },
+  "Deduction": {
+    "value": "Εισφορές Εργαζομένου",
+    "note": "Deduction → \"Εισφορές Εργαζομένου\": reads as \"employee contributions\"."
+  },
+  "DepreciationEntry": {
+    "value": "Απομείωση",
+    "note": "Depreciation Entry → \"Απομείωση\": impairment."
+  },
+  "DisposedIntangibleAsset": {
+    "value": "Αναλώσιμο Άυλο Περιουσιακό Στοιχείο",
+    "note": "Disposed intangible asset → \"Αναλώσιμο Άυλο Περιουσιακό Στοιχείο\": reads as \"consumable intangible asset\"."
+  },
+  "Electricity": {
+    "value": "Ενέργεια",
+    "note": "Electricity → \"Ενέργεια\": reads as \"energy\"."
+  },
+  "EmployeeClearingAccount": {
+    "value": "Κινήσεις Μισθοδοσίας",
+    "note": "Reads as \"payroll transactions\", not an account name."
+  },
+  "ExpenseClaim": {
+    "value": "Απαιτούμενο Έξοδο",
+    "note": "Reads as \"required expense\". Suggested: \"Αίτημα απόδοσης δαπανών\"."
+  },
+  "FindAndRecode": {
+    "value": "Αναζήτηση και επαναπρογραμματισμός",
+    "note": "Find & recode → \"Αναζήτηση και επαναπρογραμματισμός\": reads as \"reprogramming\"."
+  },
+  "FixedAssetsLossOnDisposal": {
+    "value": "Πάγιο - Ζημία στην Πώληση",
+    "note": "Fixed assets - loss on disposal → \"Πάγιο - Ζημία στην Πώληση\": sale only."
+  },
+  "FixedTotal": {
+    "value": "Καθορισμένο Υπόλοιπο",
+    "note": "Fixed total → \"Καθορισμένο Υπόλοιπο\": reads as \"set balance\"."
+  },
+  "Fixed_assets_depreciation": {
+    "value": "Πάγιο - απαξίωση",
+    "note": "Fixed assets - depreciation → \"Πάγιο - απαξίωση\": obsolescence."
+  },
+  "ForTaxPurposesThisIs": {
+    "value": "Για φορολογικούς λόγους",
+    "note": "For tax purposes, this is → \"Για φορολογικούς λόγους\": cut short."
+  },
+  "FreightIn": {
+    "value": "Συμπεριλαμβανόμενα Μεταφορικά",
+    "note": "Freight-in → \"Συμπεριλαμβανόμενα Μεταφορικά\": reads as \"freight included\"."
+  },
+  "GroupsToCollapse": {
+    "value": "Κατηγορίες για απόκρυψη",
+    "note": "Groups to collapse → \"Κατηγορίες για απόκρυψη\": reads as \"categories to hide\"."
+  },
+  "Impersonate": {
+    "value": "Παριστάνω",
+    "note": "Impersonate → \"Παριστάνω\": reads as \"I pretend\"."
+  },
+  "Income": {
+    "value": "Εισόδημα",
+    "note": "Income → \"Εισόδημα\": personal income; usual: \"Έσοδα\"."
+  },
+  "Intangible_assets_at_cost": {
+    "value": "Άυλα περιουσιακά στοιχεία",
+    "note": "Intangible assets, at cost → \"Άυλα περιουσιακά στοιχεία\": \"at cost\" is missing."
+  },
+  "InventoryCost": {
+    "value": "Απογραφή - κόστος",
+    "note": "\"απογραφή\" is a stock-take; elsewhere inventory is \"Αποθήκη\" or \"Απόθεμα\"."
+  },
+  "InventoryProfitMargin": {
+    "value": "Περιθώριο Κέρδους Απογραφής",
+    "note": "\"απογραφή\" is a stock-take; elsewhere inventory is \"Αποθήκη\" or \"Απόθεμα\"."
+  },
+  "InventoryQuantitySummary": {
+    "value": "Κινήσεις Απογραφής - Ποσότητα",
+    "note": "\"απογραφή\" is a stock-take; elsewhere inventory is \"Αποθήκη\" or \"Απόθεμα\"."
+  },
+  "InventorySales": {
+    "value": "Απογραφή - πωλήσεις",
+    "note": "\"απογραφή\" is a stock-take; elsewhere inventory is \"Αποθήκη\" or \"Απόθεμα\"."
+  },
+  "InvestmentMarketPrices": {
+    "value": "Τιμές Επενδυτικής Αγοράς",
+    "note": "Read as \"purchase price\", \"purchase value\"."
+  },
+  "Manual": {
+    "value": "Εγχειρίδιο",
+    "note": "Manual → \"Εγχειρίδιο\": A handbook."
+  },
+  "MarketPrice": {
+    "value": "Τιμή αγοράς",
+    "note": "Read as \"purchase price\", \"purchase value\"."
+  },
+  "MarketValue": {
+    "value": "Αξία Αγοράς",
+    "note": "Read as \"purchase price\", \"purchase value\"."
+  },
+  "MultipleRates": {
+    "value": "Πολλές τιμές",
+    "note": "Multiple rates → \"Πολλές τιμές\": reads as \"many prices\"."
+  },
+  "Narration": {
+    "value": "Αφήγηση",
+    "note": "Narration → \"Αφήγηση\": reads as \"storytelling\"."
+  },
+  "NegativeInventoryClearing": {
+    "value": "Αρνητική εκκαθάριση αποθεμάτων",
+    "note": "Negative inventory clearing → \"Αρνητική εκκαθάριση αποθεμάτων\": reads as \"negative clearing of stock\"."
+  },
+  "NewBankOrCashAccount": {
+    "value": "Νέος Τραπεζικός ή Μετρητής Λογαριασμός",
+    "note": "New Bank or Cash Account → \"Νέος Τραπεζικός ή Μετρητής Λογαριασμός\": \"Μετρητής\" is a meter."
+  },
+  "NewDebitNote": {
+    "value": "Νέο Πιστωτικό Σημείωμα",
+    "note": "Says \"new credit note\" (Debit Note → \"Χρεωστικό Σημείωμα\"). Suggested: \"Νέο Χρεωστικό Σημείωμα\"."
+  },
+  "NewReceipt": {
+    "value": "Νέα Απόδειξη",
+    "note": "Paper receipts, while Receipt → \"Είσπραξη\". Suggested: \"Εισπράξεις\" throughout."
+  },
+  "NewTaxCode": {
+    "value": "Νέος Συντελεστής Φ.Π.Α.",
+    "note": "Reads as \"new VAT rate\". Suggested: \"Κωδικός φόρου\"."
+  },
+  "NonInventoryItem": {
+    "value": "Άυλο Προϊόν",
+    "note": "Non-inventory Item / Non-inventory Items → \"Άυλο Προϊόν\" / \"Άυλα Προϊόντα\": Reads as \"intangible products\", clashing with Intangible Assets."
+  },
+  "NonInventoryItems": {
+    "value": "Άυλα Προϊόντα",
+    "note": "Non-inventory Item / Non-inventory Items → \"Άυλο Προϊόν\" / \"Άυλα Προϊόντα\": Reads as \"intangible products\", clashing with Intangible Assets."
+  },
+  "NotReconciled": {
+    "value": "Μη συγχρονισμένο",
+    "note": "Not reconciled → \"Μη συγχρονισμένο\": reads as \"not synchronised\"."
+  },
+  "NumberCustomFields": {
+    "value": "Αριθμός Προσαρμοσμένων Πεδίων",
+    "note": "Number Custom Fields → \"Αριθμός Προσαρμοσμένων Πεδίων\": reads as \"count of custom fields\"."
+  },
+  "PaidFrom": {
+    "value": "Πληρωτέα από",
+    "note": "Paid from → \"Πληρωτέα από\": reads as \"payable by\"."
+  },
+  "PayrollLiabilities": {
+    "value": "Έξοδα Μισθοδοσίας",
+    "note": "Payroll liabilities → \"Έξοδα Μισθοδοσίας\": reads as \"payroll expenses\"."
+  },
+  "RealizedInvestmentGainsLosses": {
+    "value": "Κεφάλαια από επενδύσεις",
+    "note": "Realized investment gains (losses) → \"Κεφάλαια από επενδύσεις\": reads as \"capital from investments\"."
+  },
+  "ReceiptRules": {
+    "value": "Κανόνες Αποδείξεων",
+    "note": "Paper receipts, while Receipt → \"Είσπραξη\". Suggested: \"Εισπράξεις\" throughout."
+  },
+  "Receipts": {
+    "value": "Αποδείξεις",
+    "note": "Paper receipts, while Receipt → \"Είσπραξη\". Suggested: \"Εισπράξεις\" throughout."
+  },
+  "ReceivedIn": {
+    "value": "Ληφθέντα",
+    "note": "Received in → \"Ληφθέντα\": reads as \"received (things)\"."
+  },
+  "RemoveBusiness": {
+    "value": "Διαγραφή Επιχείρησης",
+    "note": "Reads as \"delete\", though the business only goes to the trash."
+  },
+  "RestrictedUser": {
+    "value": "Αποκλεισμένος χρήστης",
+    "note": "Restricted user → \"Αποκλεισμένος χρήστης\": reads as \"blocked user\"."
+  },
+  "RoundingExpense": {
+    "value": "Στρογγυλοποίηση δαπάνης",
+    "note": "Rounding expense → \"Στρογγυλοποίηση δαπάνης\": reads as \"rounding of an expense\"."
+  },
+  "ShareOfProfit": {
+    "value": "Διανομή κερδών",
+    "note": "Share of profit → \"Διανομή κερδών\": reads as \"profit distribution\"."
+  },
+  "StatementBalance": {
+    "value": "Αναφορά Ισοζυγίου",
+    "note": "Statement balance → \"Αναφορά Ισοζυγίου\": reads as \"trial balance report\"."
+  },
+  "TaxCode": {
+    "value": "Φ.Π.Α.",
+    "note": "Tax Code / Tax Codes → \"Φ.Π.Α.\": Means \"VAT\", not \"tax code\"."
+  },
+  "TaxCodes": {
+    "value": "Φ.Π.Α.",
+    "note": "Tax Code / Tax Codes → \"Φ.Π.Α.\": Means \"VAT\", not \"tax code\"."
+  },
+  "Timestamp": {
+    "value": "Ώρα",
+    "note": "Timestamp → \"Ώρα\": reads as \"time\"."
+  },
+  "UncategorizedReceipts": {
+    "value": "Ακατηγοριοποίητες Αποδείξεις",
+    "note": "Paper receipts, while Receipt → \"Είσπραξη\". Suggested: \"Εισπράξεις\" throughout."
+  },
+  "ZeroRate": {
+    "value": "Μηδέν (%)",
+    "note": "Zero (0%) → \"Μηδέν (%)\": the 0 is missing."
+  }
+}

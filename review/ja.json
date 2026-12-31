@@ -1,6 +1,118 @@
 {
+  "AccountingMethod": {
+    "value": "会計基準",
+    "note": "Accounting method → \"会計基準\": accounting standards. Suggested: \"会計処理方法\"."
+  },
+  "AgedReceivables": {
+    "value": "古い売掛金",
+    "note": "\"old\" but Aged Payables → \"未払い金の経過日数\"."
+  },
+  "AlsoActsAsGoodsReceipt": {
+    "value": "「入荷処理としても機能します」",
+    "note": "The label itself contains the brackets."
+  },
+  "AmortizationEntry": {
+    "value": "減価償却のエントリー",
+    "note": "Amortization Entry → \"減価償却のエントリー\": depreciation."
+  },
+  "By": {
+    "value": "によって",
+    "note": "Net / By → \"純額\" / \"によって\": Wrong sense."
+  },
+  "CostOfSales": {
+    "value": "販売費用",
+    "note": "Cost of sales → \"販売費用\": selling expenses. Suggested: \"売上原価\"."
+  },
+  "DeliveryNotes": {
+    "value": "配達ノート",
+    "note": "Delivery Notes → \"配達ノート\": reads as \"納品書\"."
+  },
+  "DueDate": {
+    "value": "締日",
+    "note": "The billing cut-off date. Suggested: \"支払期日\"."
+  },
+  "Earnings": {
+    "value": "収益",
+    "note": "Earnings → \"収益\": not payroll words."
+  },
+  "Electricity": {
+    "value": "光熱費",
+    "note": "Electricity → \"光熱費\": utilities."
+  },
+  "FreightIn": {
+    "value": "運賃込み",
+    "note": "Freight-in → \"運賃込み\": freight included. Suggested: \"仕入運賃\"."
+  },
+  "FundsContributed": {
+    "value": "寄付された資金",
+    "note": "Funds contributed → \"寄付された資金\": donated. Suggested: \"出資金\"."
+  },
+  "IfBankAccountIs": {
+    "value": "銀行口座がある場合は：",
+    "note": "Reads as \"if there is a bank account\"."
+  },
+  "Impersonate": {
+    "value": "なりすます",
+    "note": "Impersonate → \"なりすます\": fraud connotation."
+  },
+  "Income": {
+    "value": "利益",
+    "note": "Income → \"利益\": profit. Suggested: \"収益\"."
+  },
+  "IncomeGroup": {
+    "value": "所得グループ",
+    "note": "Income group → \"所得グループ\": taxable personal income."
+  },
+  "IntangibleAssetsAmortization": {
+    "value": "無形資産 - 減価償却",
+    "note": "Intangible assets - amortization → \"無形資産 - 減価償却\": depreciation."
+  },
+  "InventoryWriteOff": {
+    "value": "在庫の償却",
+    "note": "Inventory Write-off → \"在庫の償却\": amortization. Suggested: \"在庫の除却\"."
+  },
+  "InventoryWriteOffs": {
+    "value": "在庫売却",
+    "note": "Inventory Write-offs → \"在庫売却\": inventory sale."
+  },
+  "MoreThan": {
+    "value": "以上",
+    "note": "More than → \"以上\": means \"or more\"."
+  },
+  "Net": {
+    "value": "純額",
+    "note": "Net / By → \"純額\" / \"によって\": Wrong sense."
+  },
+  "NonInventoryItems": {
+    "value": "在庫なしのアイテム",
+    "note": "Non-inventory Items → \"在庫なしのアイテム\": reads \"out of stock\"."
+  },
+  "NumberCustomFields": {
+    "value": "カスタムフィールドの番号",
+    "note": "Number Custom Fields → \"カスタムフィールドの番号\": reads as \"数値\"."
+  },
+  "ObsoleteFeatures": {
+    "value": "廃止された特徴",
+    "note": "Obsolete Features → \"廃止された特徴\": reads as \"機能\"."
+  },
+  "RealizedInvestmentGainsLosses": {
+    "value": "投資による資本利益",
+    "note": "Drops \"realized\" and the losses."
+  },
   "StatementOfChangesInEquity": {
     "value": "自己資本の変動明細書",
     "note": "Non-standard; \"株主資本等変動計算書\" is the usual name of this statement."
+  },
+  "Suspense": {
+    "value": "一時的な",
+    "note": "An adjective fragment, not an account name. Suggested: \"仮勘定\"."
+  },
+  "WithholdingTaxPayable": {
+    "value": "支払いを見合わせる税金",
+    "note": "Reads as \"tax whose payment is postponed\". Suggested: \"未払源泉徴収税\"."
+  },
+  "WithholdingTaxReceivable": {
+    "value": "源泉徴収税の売掛金",
+    "note": "Withholding tax receivable → \"源泉徴収税の売掛金\": reads as \"未収源泉徴収税\"."
   }
 }

@@ -1,4 +1,72 @@
 {
+  "AgedPayables": {
+    "value": "Pemiutang Lama",
+    "note": "Aged Receivables / Aged Payables → \"Penghutang Lama\" / \"Pemiutang Lama\": Reads as \"old debtors / creditors\". Suggested: \"Pengumuran ...\"."
+  },
+  "AgedReceivables": {
+    "value": "Penghutang Lama",
+    "note": "Aged Receivables / Aged Payables → \"Penghutang Lama\" / \"Pemiutang Lama\": Reads as \"old debtors / creditors\". Suggested: \"Pengumuran ...\"."
+  },
+  "AlsoActsAsGoodsReceipt": {
+    "value": "Juga bertindak sebagai resit barang.",
+    "note": "Typos and stray marks: full stop."
+  },
+  "AmortizationCalculationWorksheet": {
+    "value": "Helaian Kerja Pengiraan Penyusutan",
+    "note": "Amortization Calculation Worksheet → \"Helaian Kerja Pengiraan Penyusutan\": says depreciation."
+  },
+  "AmortizationEntries": {
+    "value": "Penyusutan Kemasukan",
+    "note": "Garbled, \"depreciation of admission\". Suggested: \"Catatan Pelunasan\"."
+  },
+  "AmountToPay": {
+    "value": "Nilai dibayar",
+    "note": "Reads \"value paid\". Suggested: \"Amaun perlu dibayar\"."
+  },
+  "BillableExpenses": {
+    "value": "Perbelanjaan Boleh Dibayar",
+    "note": "\"payable\": not billable. Suggested: \"boleh dibil\"."
+  },
+  "BillableTime": {
+    "value": "Masa Kerja Yang Dibayar",
+    "note": "Reads as \"working time that is paid\"."
+  },
+  "CashAndCashEquivalents": {
+    "value": "Baki & baki setara",
+    "note": "Reads as \"balance & equivalent balance\". Suggested: \"Tunai & kesetaraan tunai\"."
+  },
+  "ClassicCustomFields": {
+    "value": "Padang Klasik Tersuai",
+    "note": "\"padang\" is a grass field."
+  },
+  "ClosingBalanceAsPerBalanceSheet": {
+    "value": "Baki penutup mengikut penyata baki",
+    "note": "Repeats it; the balance sheet is \"Kunci Kira-kira\"."
+  },
+  "ComingDue": {
+    "value": "Tempoh berakhir",
+    "note": "Reads as \"period ended\", the opposite sense. Suggested: \"Belum sampai tempoh\"."
+  },
+  "ConsiderationReceived": {
+    "value": "Pertimbangan diterima",
+    "note": "Consideration as deliberation (\"Balasan diterima\")."
+  },
+  "Currency": {
+    "value": "Matawang",
+    "note": "Currency → \"Matawang\": Typos and stray marks."
+  },
+  "CustomIncomeAccount": {
+    "value": "Akaun perbelanjaan khas",
+    "note": "Says expense account, next to Custom expense account → \"Akaun perbelanjaan khusus\". Suggested: \"Akaun pendapatan khas\"."
+  },
+  "Delete": {
+    "value": "Hapus",
+    "note": "Delete → \"Hapus\": and."
+  },
+  "Email": {
+    "value": "Emel",
+    "note": "Email → \"Emel\": Typos and stray marks."
+  },
   "Employee": {
     "value": "Kakitangan",
     "note": "Singular and plural use different words (Kakitangan / Pekerja)."
@@ -6,5 +74,113 @@
   "Employees": {
     "value": "Pekerja",
     "note": "Singular and plural use different words (Kakitangan / Pekerja)."
+  },
+  "Folder": {
+    "value": "Fail",
+    "note": "Folders / Folder / New Folder → \"Fail\" / \"Fail\" / \"Fail Baru\": Means \"file\". Suggested: \"Folder\"."
+  },
+  "Folders": {
+    "value": "Fail",
+    "note": "Folders / Folder / New Folder → \"Fail\" / \"Fail\" / \"Fail Baru\": Means \"file\". Suggested: \"Folder\"."
+  },
+  "FormDefaults": {
+    "value": "Borang lalai",
+    "note": "Form Defaults → \"Borang lalai\": reads as \"default form\"."
+  },
+  "GeneralLedgerSummary": {
+    "value": "Kesimpulan Lejar Am",
+    "note": "General Ledger Summary → \"Kesimpulan Lejar Am\": reads as \"conclusion\"."
+  },
+  "GrossPay": {
+    "value": "Bayaran kasar",
+    "note": "Gross pay → \"Bayaran kasar\": reads as \"Gaji kasar\"."
+  },
+  "GroupsToCollapse": {
+    "value": "Kumpulan untuk runtuh",
+    "note": "Groups to collapse → \"Kumpulan untuk runtuh\": to fall down."
+  },
+  "Impersonate": {
+    "value": "Menyamar sebagai",
+    "note": "Impersonate → \"Menyamar sebagai\": dangling \"as\"."
+  },
+  "IntangibleAssetsAccumulatedAmortization": {
+    "value": "Aset Tak Berwujud, Penyusutan Tertumpu",
+    "note": "Depreciation, and \"tertumpu\" is \"focused\". Suggested: \"pelunasan terkumpul\"."
+  },
+  "IntangibleAssetsAmortization": {
+    "value": "Aset tidak ketara - penjeluaran",
+    "note": "Intangible assets - amortization → \"Aset tidak ketara - penjeluaran\": not a word (\"pelunasan\")."
+  },
+  "IntangibleAssetsLossOnDisposal": {
+    "value": "Aset tidak ketara - kehilangan akibat pelupusan",
+    "note": "\"kehilangan\" is losing something; Fixed assets - loss on disposal has the right \"kerugian atas pelupusan\"."
+  },
+  "InventoryQuantitySummary": {
+    "value": "Pergerakan Kuantiti Inventori",
+    "note": "Inventory Value Summary / Inventory Quantity Summary → \"Pergerakan Nilai Inventori\" / \"Pergerakan Kuantiti Inventori\": Reads as \"movement\"."
+  },
+  "InventoryValueSummary": {
+    "value": "Pergerakan Nilai Inventori",
+    "note": "Inventory Value Summary / Inventory Quantity Summary → \"Pergerakan Nilai Inventori\" / \"Pergerakan Kuantiti Inventori\": Reads as \"movement\"."
+  },
+  "InventoryWriteOffs": {
+    "value": "Pembatalan Inventori",
+    "note": "Reads as \"inventory cancellation\" (Write-off → \"hapus kira\" is right, but lower-case)."
+  },
+  "Narration": {
+    "value": "Penceritaan",
+    "note": "Narration → \"Penceritaan\": storytelling (\"Keterangan\")."
+  },
+  "NegativeInventoryClearing": {
+    "value": "Penghapusan inventori negatif",
+    "note": "Reads as \"elimination\"; clearing is \"penjelasan\" (as in Employee clearing account)."
+  },
+  "NetPay": {
+    "value": "Jumlah Bayaran",
+    "note": "Net pay → \"Jumlah Bayaran\": reads as \"total payment\". Suggested: \"Gaji bersih\"."
+  },
+  "NewFolder": {
+    "value": "Fail Baru",
+    "note": "Folders / Folder / New Folder → \"Fail\" / \"Fail\" / \"Fail Baru\": Means \"file\". Suggested: \"Folder\"."
+  },
+  "NewProject": {
+    "value": "Projeck Baru",
+    "note": "New Project → \"Projeck Baru\": Typos and stray marks."
+  },
+  "PaidFrom": {
+    "value": "Bayaran Terima Daripada",
+    "note": "Reads as \"payment received from\", the opposite. Suggested: \"Dibayar daripada\"."
+  },
+  "PurchaseQuotes": {
+    "value": "Sebutharga Belian",
+    "note": "Typos and stray marks: (Sales Quotes."
+  },
+  "RealizedInvestmentGainsLosses": {
+    "value": "Keuntungan modal pada pelaburan",
+    "note": "Drops \"realized\" and the losses."
+  },
+  "Reconciled": {
+    "value": "Pelarasan",
+    "note": "A noun, \"adjustment\" (Not reconciled is \"Belum diselaraskan\"). Suggested: \"Telah diselaraskan\"."
+  },
+  "RemoveBusiness": {
+    "value": "Hapus Perniagaan",
+    "note": "The same verb for two different actions."
+  },
+  "RoundingExpense": {
+    "value": "Penggenapan perbelanjaan",
+    "note": "Word order reversed, \"rounding of expenses\"."
+  },
+  "StatementBalance": {
+    "value": "Penyata baki",
+    "note": "Word order reversed, \"balance statement\" (\"Baki penyata\")."
+  },
+  "TaxPayable": {
+    "value": "Cukai berbayar",
+    "note": "Reads as \"tax paid\". Suggested: \"Cukai kena bayar\"."
+  },
+  "Undo": {
+    "value": "Undo",
+    "note": "Undo → \"Undo\": Typos and stray marks."
   }
 }

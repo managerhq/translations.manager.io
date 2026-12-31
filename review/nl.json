@@ -1,0 +1,158 @@
+{
+  "Action": {
+    "value": "Aktie",
+    "note": "Action → \"Aktie\": Spelling."
+  },
+  "ActualBalance": {
+    "value": "Huidig saldo",
+    "note": "Actual balance → \"Huidig saldo\": reads as \"current balance\". Suggested: \"Werkelijk saldo\"."
+  },
+  "Add": {
+    "value": "Bij",
+    "note": "The \"bij / af\" of a bank statement, not a button verb. Suggested: \"Toevoegen\"."
+  },
+  "AgedPayables": {
+    "value": "Openstaande Schulden",
+    "note": "Aged Receivables / Aged Payables → \"Openstaande Vorderingen\" / \"Openstaande Schulden\": Outstanding; the ageing is lost. Suggested: \"Ouderdomsanalyse debiteuren / crediteuren\"."
+  },
+  "AgedReceivables": {
+    "value": "Openstaande Vorderingen",
+    "note": "Aged Receivables / Aged Payables → \"Openstaande Vorderingen\" / \"Openstaande Schulden\": Outstanding; the ageing is lost. Suggested: \"Ouderdomsanalyse debiteuren / crediteuren\"."
+  },
+  "BankAndCashAccounts": {
+    "value": "Bank en Kasrekeningen",
+    "note": "Bank and Cash Accounts → \"Bank en Kasrekeningen\": Spelling: needs \"Bank- en\"."
+  },
+  "BillOfMaterials": {
+    "value": "Materiaalbon",
+    "note": "Bill of materials → \"Materiaalbon\": A materials slip (\"Stuklijst\")."
+  },
+  "Cleared": {
+    "value": "Vrijgegeven",
+    "note": "Cleared → \"Vrijgegeven\": reads as \"released\"."
+  },
+  "ClearedBalance": {
+    "value": "Goedgekeurd saldo",
+    "note": "\"approved\": neither means processed by the bank, and they differ. Suggested: \"Verwerkt\"."
+  },
+  "Currencies": {
+    "value": "Valuta",
+    "note": "The same as the singular."
+  },
+  "CustomRate": {
+    "value": "Gebruik %",
+    "note": "Custom % → \"Gebruik %\": reads as \"use %\" (\"Aangepast %\")."
+  },
+  "DateAndNumberFormat": {
+    "value": "Datum & Getal Notatie",
+    "note": "Date & Number Format → \"Datum & Getal Notatie\": Spelling."
+  },
+  "Disposed": {
+    "value": "Verwijderd",
+    "note": "Means \"deleted\". Elsewhere Disposed fixed asset → \"Vervreemd Vast Activum\" and Date of disposal → \"Datum van desinvestering\"."
+  },
+  "EmployeeClearingAccount": {
+    "value": "Werknemer rekening",
+    "note": "Employee clearing account → \"Werknemer rekening\": loses \"clearing\"."
+  },
+  "ExactAmount": {
+    "value": "Precieze bedrag",
+    "note": "Exact amount → \"Precieze bedrag\": Spelling."
+  },
+  "Expenses": {
+    "value": "Uitgaven",
+    "note": "Expenses / Income → \"Uitgaven\" / \"Inkomsten\": Cash words (\"Kosten\" / \"Opbrengsten\"); the group labels do use \"Lasten groep\" / \"Baten groep\"."
+  },
+  "FirstInFirstOut": {
+    "value": "First in, First out",
+    "note": "First in, first out → \"First in, First out\": left in English."
+  },
+  "Footers": {
+    "value": "Voettekst",
+    "note": "Footers → \"Voettekst\": and."
+  },
+  "FormDefaults": {
+    "value": "Standaardformulieren",
+    "note": "Form Defaults → \"Standaardformulieren\": reads as \"standard forms\". Suggested: \"Standaardwaarden formulier\"."
+  },
+  "GrossPay": {
+    "value": "Bruto Betaling",
+    "note": "Gross pay / Net pay → \"Bruto Betaling\" / \"Netto Betaling\": Reads as \"payment\" (\"Brutoloon\" / \"Nettoloon\")."
+  },
+  "GroupsToCollapse": {
+    "value": "Groepen om samen te voegen",
+    "note": "Reads as \"groups to merge\". Suggested: \"Groepen om in te klappen\"."
+  },
+  "HasGroupBy": {
+    "value": "Rangschik op",
+    "note": "Means \"sort by\". Suggested: \"Groepeer op\"."
+  },
+  "Impersonate": {
+    "value": "Nadoen",
+    "note": "Impersonate → \"Nadoen\": reads as \"to mimic\" (\"Inloggen als\")."
+  },
+  "Income": {
+    "value": "Inkomsten",
+    "note": "Expenses / Income → \"Uitgaven\" / \"Inkomsten\": Cash words (\"Kosten\" / \"Opbrengsten\"); the group labels do use \"Lasten groep\" / \"Baten groep\"."
+  },
+  "IntangibleAsset": {
+    "value": "Immateriëel Vast Activum",
+    "note": "Spelling: Intangible asset is \"Immaterieel Vast Activum\"."
+  },
+  "InventoryWriteOffs": {
+    "value": "Afschrijvingen Voorraad",
+    "note": "The word for depreciation (Depreciation → \"Afschrijving\"). Suggested: \"Afboeken\", \"Voorraadafboekingen\"."
+  },
+  "NegativeInventoryClearing": {
+    "value": "Negatieve voorraad afboeking",
+    "note": "Negative inventory clearing → \"Negatieve voorraad afboeking\": reads as a write-off."
+  },
+  "Net": {
+    "value": "Na",
+    "note": "Net → \"Na\": means \"after\"."
+  },
+  "NetPay": {
+    "value": "Netto Betaling",
+    "note": "Gross pay / Net pay → \"Bruto Betaling\" / \"Netto Betaling\": Reads as \"payment\" (\"Brutoloon\" / \"Nettoloon\")."
+  },
+  "NewInventoryWriteOff": {
+    "value": "Nieuwe Afschrijving",
+    "note": "The word for depreciation (Depreciation → \"Afschrijving\"). Suggested: \"Afboeken\", \"Voorraadafboekingen\"."
+  },
+  "NumberCustomFields": {
+    "value": "Eigen Velden Aantal",
+    "note": "\"aantal\" is a quantity (\"Getal\")."
+  },
+  "RealizedInvestmentGainsLosses": {
+    "value": "Vermogenswinst op beleggingen",
+    "note": "Drops \"realized\" and the losses."
+  },
+  "Tax": {
+    "value": "BTW",
+    "note": "In every label (Tax payable → \"Af te dragen BTW\", Tax Transactions → \"BTW Transacties\"): fits VAT only; yet Tax Amount → \"Belastingbedrag\"."
+  },
+  "TaxCode": {
+    "value": "BTW-tarief",
+    "note": "Tax Code / Tax Codes → \"BTW-tarief\" / \"BTW-tarieven\": \"tarief\" is a rate, and Rate is \"Tarief\" too. Suggested: \"Btw-code\"."
+  },
+  "TaxCodes": {
+    "value": "BTW-tarieven",
+    "note": "Tax Code / Tax Codes → \"BTW-tarief\" / \"BTW-tarieven\": \"tarief\" is a rate, and Rate is \"Tarief\" too. Suggested: \"Btw-code\"."
+  },
+  "TaxReconciliation": {
+    "value": "BTW-overzicht (samenvatting)",
+    "note": "Reads as \"VAT overview (summary)\", almost the same as Tax Summary → \"BTW-overzicht\"."
+  },
+  "TotalRate": {
+    "value": "Passeren (100%)",
+    "note": "Pass-through (100%) → \"Passeren (100%)\": meaningless."
+  },
+  "ValidFor": {
+    "value": "Geldig tot",
+    "note": "Reads as \"valid until\", but the field is a number of days."
+  },
+  "WriteOff": {
+    "value": "Afschrijven",
+    "note": "The word for depreciation (Depreciation → \"Afschrijving\"). Suggested: \"Afboeken\", \"Voorraadafboekingen\"."
+  }
+}

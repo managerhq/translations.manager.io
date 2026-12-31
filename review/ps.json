@@ -1,15 +1,103 @@
 {
+  "AgedPayables": {
+    "value": "د پښتو غونډې",
+    "note": "Aged Payables → \"د پښتو غونډې\": reads as \"Pashto meetings\"."
+  },
+  "AlsoActsAsGoodsReceipt": {
+    "value": "هم د تحویلۍ په توګه عمل کوي",
+    "note": "Says \"delivery\", like Also acts as delivery note → \"همدارنګه د تحويلۍ نوت په توګه عمل کوي\"."
+  },
+  "Attachments": {
+    "value": "لاسليکونه",
+    "note": "Attachments → \"لاسليکونه\": reads as \"signatures\"."
+  },
+  "Automatic": {
+    "value": "خپلسري",
+    "note": "Automatic → \"خپلسري\": reads as \"wilful\"."
+  },
+  "BankRules": {
+    "value": "بانک قوانین",
+    "note": "Reads as \"bank laws\". Suggested: \"بانکي قاعدې\"."
+  },
+  "BillableExpenses": {
+    "value": "بل دپاره وړ خرڅلاو",
+    "note": "Also says \"sales\". Suggested: \"د لګښت ادعا\"."
+  },
   "Billable_time_invoiced": {
     "value": "د وروستی وخت - رسید شوی",
     "note": "Says \"رسید\", which means receipt, where an invoice is meant. Invoice is worded four different ways in this file."
+  },
+  "CashAndCashEquivalents": {
+    "value": "نغدۍ او د نغدۍ تعادل",
+    "note": "Cash & cash equivalents → \"نغدۍ او د نغدۍ تعادل\": reads as \"cash and cash balance\"."
+  },
+  "ChartOfAccounts": {
+    "value": "د حسابونو نقشه",
+    "note": "Reads as \"map of accounts\". Suggested: \"د حسابونو چارټ\"."
+  },
+  "Contributions": {
+    "value": "د چاڼونې",
+    "note": "Contributions → \"د چاڼونې\": reads as \"filterings\"."
+  },
+  "Depreciation": {
+    "value": "زوال",
+    "note": "Depreciation → \"زوال\": reads as \"decline\"."
+  },
+  "DepreciationEntries": {
+    "value": "د توهان ورکړې",
+    "note": "Depreciation Entries → \"د توهان ورکړې\": Suggested: \"استهلاک\"."
+  },
+  "DoNotVerifyTLSCertificate": {
+    "value": "TLS تصدیق نامه تصدیق مې وکړئ",
+    "note": "Do not verify TLS certificate → \"TLS تصدیق نامه تصدیق مې وکړئ\": says the opposite (\"verify\")."
+  },
+  "Drawings": {
+    "value": "نقشیں",
+    "note": "Pictures or maps (and Urdu), not owner's drawings."
+  },
+  "Earnings": {
+    "value": "ادراکونې",
+    "note": "Earnings → \"ادراکونې\": reads as \"perceptions\"."
+  },
+  "EditColumns": {
+    "value": "د ستونونو خپرونه",
+    "note": "Edit columns → \"د ستونونو خپرونه\": reads as \"broadcast of columns\"."
+  },
+  "Expense_claims": {
+    "value": "د خرڅلاو دعوې",
+    "note": "Expense claims → \"د خرڅلاو دعوې\": reads as \"sales claim\"."
+  },
+  "FixedAssetsAccumulatedDepreciation": {
+    "value": "د ثابته اثاثې، نړیوالېدونکی خرڅلاو",
+    "note": "Fixed assets, accumulated depreciation → \"د ثابته اثاثې، نړیوالېدونکی خرڅلاو\": reads as \"globalising sale\"."
+  },
+  "Fixed_assets_depreciation": {
+    "value": "د ثابت اثار - د خرڅلاو",
+    "note": "Fixed assets - depreciation → \"د ثابت اثار - د خرڅلاو\": \"sale\" for depreciation."
+  },
+  "General_ledger": {
+    "value": "عمومي لیډر",
+    "note": "Reads as \"general leader\". Suggested: \"عمومي لیجر\"."
   },
   "Invoice": {
     "value": "رسید",
     "note": "Says \"رسید\", which means receipt, where an invoice is meant. Invoice is worded four different ways in this file."
   },
+  "NewAttachment": {
+    "value": "نوې لګښتلیک",
+    "note": "Not a word for an attachment. Suggested: \"ضمیمه\"."
+  },
+  "NewGoodsReceipt": {
+    "value": "نوی مالیاتو نوټ",
+    "note": "New Goods Receipt → \"نوی مالیاتو نوټ\": reads as \"new tax note\"."
+  },
   "NewPurchaseInvoice": {
     "value": "نوې خرڅلاوی رسید",
     "note": "Says \"رسید\", which means receipt, where an invoice is meant. Invoice is worded four different ways in this file."
+  },
+  "NewReceipt": {
+    "value": "نوی رسید",
+    "note": "Three different words. Suggested: \"ترلاسی\"."
   },
   "NewRecurringInterAccountTransfer": {
     "value": "نوې بار بار دوباره اکاؤنٹ کے درمیان منتقلی",
@@ -55,9 +143,37 @@
     "value": "نوی خرڅلاو رسید",
     "note": "Says \"رسید\", which means receipt, where an invoice is meant. Invoice is worded four different ways in this file."
   },
+  "Next": {
+    "value": "بیل",
+    "note": "Next → \"بیل\": reads as \"separate\"."
+  },
+  "Overpaid": {
+    "value": "اضافي ادائيږي",
+    "note": "Verb forms (\"is paid\"), not nouns."
+  },
+  "PaidFrom": {
+    "value": "ادا شوی لخوا",
+    "note": "Paid from → \"ادا شوی لخوا\": means \"paid by\"."
+  },
   "PartiallyInvoiced": {
     "value": "د لپاره رسید شوی",
     "note": "Says \"رسید\", which means receipt, where an invoice is meant. Invoice is worded four different ways in this file."
+  },
+  "Payment": {
+    "value": "ادائیږی",
+    "note": "Verb forms (\"is paid\"), not nouns."
+  },
+  "Payments": {
+    "value": "ادائیږي",
+    "note": "Verb forms (\"is paid\"), not nouns."
+  },
+  "Port": {
+    "value": "بندرگاہ",
+    "note": "A sea port (and Urdu), but this is a network port."
+  },
+  "Position": {
+    "value": "ستاسو",
+    "note": "Position → \"ستاسو\": reads as \"your\"."
   },
   "PurchaseInvoice": {
     "value": "د خریدارۍ رسید",
@@ -66,6 +182,22 @@
   "PurchaseInvoices": {
     "value": "خریدارۍ رسیدونه",
     "note": "Says \"رسید\", which means receipt, where an invoice is meant. Invoice is worded four different ways in this file."
+  },
+  "PurchaseQuote": {
+    "value": "د خرڅلاو وړاندې",
+    "note": "Purchase Quote → \"د خرڅلاو وړاندې\": says sales, not purchase."
+  },
+  "QtyOnOrder": {
+    "value": "د حکم نرخ",
+    "note": "Reads as \"rate of the command\", not a quantity."
+  },
+  "Receipt": {
+    "value": "د قبولو وسیله",
+    "note": "Receipt → \"د قبولو وسیله\": reads as \"means of accepting\"."
+  },
+  "Receipts": {
+    "value": "داخلېدنې",
+    "note": "Receipts → \"داخلېدنې\": reads as \"entries\"."
   },
   "RecurringInterAccountTransfer": {
     "value": "دوراني اندروني حساب لېږدنه",
@@ -139,6 +271,10 @@
     "value": "بار بار ورته معاملې",
     "note": "The recurring labels looked machine-translated and partly Urdu."
   },
+  "ReverseCharged": {
+    "value": "پښتو چارج شوی",
+    "note": "Reverse charged → \"پښتو چارج شوی\": reads as \"Pashto charged\"."
+  },
   "SalesInvoice": {
     "value": "د خرڅلاو رسید",
     "note": "Says \"رسید\", which means receipt, where an invoice is meant. Invoice is worded four different ways in this file."
@@ -147,8 +283,48 @@
     "value": "د خرڅلاو رسیدونه",
     "note": "Says \"رسید\", which means receipt, where an invoice is meant. Invoice is worded four different ways in this file."
   },
+  "StartingBalances": {
+    "value": "د پېښې توازن",
+    "note": "Reads as \"balance of the incident\". Suggested: \"پیلني بیلانسونه\"."
+  },
   "Tax": {
     "value": "ټکس",
     "note": "Tax is worded three different ways across this file (ټکس / ټیکس / مالیه); one should be chosen."
+  },
+  "TaxReconciliation": {
+    "value": "ټاکس معاهدې",
+    "note": "Tax Reconciliation → \"ټاکس معاهدې\": reads as \"tax treaties\"."
+  },
+  "TaxSummary": {
+    "value": "د مالیې لخوا",
+    "note": "Tax Summary → \"د مالیې لخوا\": reads as \"by the tax\"."
+  },
+  "TaxablePurchasesPerSupplier": {
+    "value": "د برښودونکی لپاره مالیہ وړ خرڅلاو",
+    "note": "Taxable Purchases per Supplier → \"د برښودونکی لپاره مالیہ وړ خرڅلاو\": says \"sales\"."
+  },
+  "TaxableSalesPerCustomer": {
+    "value": "د پلورونکي تر ټولو ټاکل شوي خرڅلاو",
+    "note": "Taxable Sales per Customer → \"د پلورونکي تر ټولو ټاکل شوي خرڅلاو\": says \"seller\"."
+  },
+  "Theme": {
+    "value": "موضوع",
+    "note": "Themes / Theme → \"موضوعات\" / \"موضوع\": Reads as \"topic\". Suggested: \"تېم\"."
+  },
+  "Themes": {
+    "value": "موضوعات",
+    "note": "Themes / Theme → \"موضوعات\" / \"موضوع\": Reads as \"topic\". Suggested: \"تېم\"."
+  },
+  "Undo": {
+    "value": "پښتو ورګرځول",
+    "note": "Undo → \"پښتو ورګرځول\": reads as \"turn into Pashto\"."
+  },
+  "Vacuum": {
+    "value": "تش",
+    "note": "Vacuum → \"تش\": reads as \"empty\"."
+  },
+  "WrittenOff": {
+    "value": "لیک شوی",
+    "note": "Written-off → \"لیک شوی\": reads as \"written\"."
   }
 }

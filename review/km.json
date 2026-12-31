@@ -1,10 +1,234 @@
 {
+  "AccessTokens": {
+    "value": "និមិត្តសញ្ញាចូលដំណើរការ",
+    "note": "Access Tokens → \"និមិត្តសញ្ញាចូលដំណើរការ\": reads as \"symbols\"."
+  },
+  "Add": {
+    "value": "បូក",
+    "note": "The arithmetic \"plus\". Usual: \"បន្ថែម\"."
+  },
+  "AddNonInventoryCostIntoProduction": {
+    "value": "បន្ថែមថ្លៃដើមសេវាក្នុងផលិតកម្ម",
+    "note": "Add non-inventory cost into production → \"បន្ថែមថ្លៃដើមសេវាក្នុងផលិតកម្ម\": reads as \"service cost\"."
+  },
+  "AvailableCredit": {
+    "value": "សមតុល្យនៅមាន",
+    "note": "Credit limit / Available credit → \"សមតុល្យអតិបរិមា\" / \"សមតុល្យនៅមាន\": \"maximum balance\" / \"remaining balance\"."
+  },
+  "BankRules": {
+    "value": "ច្បាប់គណនីធនាគារ",
+    "note": "Bank Rules → \"ច្បាប់គណនីធនាគារ\": reads as \"bank account laws\"."
+  },
+  "BatchOperations": {
+    "value": "ប្រតិបត្តិការបាត់ចោល",
+    "note": "Batch Operations → \"ប្រតិបត្តិការបាត់ចោល\": reads as \"discarded operations\"."
+  },
+  "BatchRecode": {
+    "value": "កូដថ្នាក់តាមពុម្ព",
+    "note": "None says \"batch\" or \"recode\"."
+  },
+  "BatchView": {
+    "value": "មើលតាមការបញ្ចូលរហ័ស",
+    "note": "None says \"batch\" or \"recode\"."
+  },
+  "BookValue": {
+    "value": "តម្លៃនៅសល់",
+    "note": "Book value → \"តម្លៃនៅសល់\": reads as \"residual value\". Suggested: \"តម្លៃក្នុងបញ្ជី\"."
+  },
+  "Budget": {
+    "value": "ផែនការ",
+    "note": "Budget → \"ផែនការ\": reads as \"plan\"."
+  },
+  "Business": {
+    "value": "ក្រុមហ៊ុន",
+    "note": "Reads as \"company\", which a sole trader is not. Suggested: \"អាជីវកម្ម\" (Restore Business already uses it)."
+  },
+  "CloudEdition": {
+    "value": "ការបោះពុម្ពលើពពក",
+    "note": "Server Edition / Cloud Edition → \"ការបោះពុម្ពម៉ាស៊ីនមេ\" / \"ការបោះពុម្ពលើពពក\": \"edition\" rendered as \"printing\". Suggested: \"កំណែ\"."
+  },
+  "ComingDue": {
+    "value": "ដល់កំណត់ហើយ",
+    "note": "Coming due → \"ដល់កំណត់ហើយ\": reads as \"already due\", the opposite."
+  },
+  "ConsiderationReceived": {
+    "value": "បានទទួលការពិចារណា",
+    "note": "\"consideration\" in the sense of thought."
+  },
+  "Contributions": {
+    "value": "ការបរិច្ចាគ",
+    "note": "Contributions → \"ការបរិច្ចាគ\": reads as \"donations\"."
+  },
+  "CreditLimit": {
+    "value": "សមតុល្យអតិបរិមា",
+    "note": "Credit limit / Available credit → \"សមតុល្យអតិបរិមា\" / \"សមតុល្យនៅមាន\": \"maximum balance\" / \"remaining balance\"."
+  },
+  "Customize": {
+    "value": "បន្ថែមមុខងារ",
+    "note": "Customize → \"បន្ថែមមុខងារ\": reads as \"add features\"."
+  },
+  "Deductions": {
+    "value": "ការដកប្រាក់",
+    "note": "Deductions → \"ការដកប្រាក់\": reads as \"withdrawals\"."
+  },
+  "Delivered": {
+    "value": "បានបញ្ជូន",
+    "note": "Reads as \"sent\", also shown on purchase orders."
+  },
+  "Discrepancy": {
+    "value": "លំអៀង",
+    "note": "Discrepancy → \"លំអៀង\": reads as \"bias\"."
+  },
+  "EveryYear": {
+    "value": "រយៈពេញឆ្នាំ",
+    "note": "Every year → \"រយៈពេញឆ្នាំ\": reads as \"for the whole year\"."
+  },
+  "ExactAmount": {
+    "value": "ទឹកប្រាក់ពិត",
+    "note": "Exact amount → \"ទឹកប្រាក់ពិត\": reads as \"real amount\"."
+  },
+  "Exactly": {
+    "value": "យ៉ាងច្បាស់",
+    "note": "Exactly → \"យ៉ាងច្បាស់\": reads as \"clearly\"."
+  },
+  "ExcludeFromCopyingOrCloning": {
+    "value": "ដកចេញពីការថតចម្លងឬការផ្លាស់ប្តូរ",
+    "note": "Exclude from copying or cloning → \"ដកចេញពីការថតចម្លងឬការផ្លាស់ប្តូរ\": says \"copying or changing\"."
+  },
+  "FindAndRecode": {
+    "value": "ស្វែងរក និងចាប់គណនី",
+    "note": "None says \"batch\" or \"recode\"."
+  },
+  "FirstInFirstOut": {
+    "value": "ជំហានចូល ជំហានចេញជាមុន",
+    "note": "Reads as \"step in, step out first\"."
+  },
+  "FormDefaults": {
+    "value": "ទម្រង់ជាទូទៅ",
+    "note": "Form Defaults → \"ទម្រង់ជាទូទៅ\": reads as \"general form\"."
+  },
+  "InterAccountTransfer": {
+    "value": "គណនីធនាគារ",
+    "note": "Inter Account Transfer → \"គណនីធនាគារ\": means \"bank account\"."
+  },
+  "InterAccountTransfers": {
+    "value": "ការផ្ទេរឆ្លងសាខា",
+    "note": "Inter Account Transfers → \"ការផ្ទេរឆ្លងសាខា\": reads as \"inter-branch transfer\"."
+  },
+  "InventoryCostCorrection": {
+    "value": "ការកែសម្រួលថ្លៃដើមទីផ្សារ",
+    "note": "Inventory Cost Correction → \"ការកែសម្រួលថ្លៃដើមទីផ្សារ\": reads as \"market cost\"."
+  },
+  "InventoryUnitCosts": {
+    "value": "តម្លៃឯកតាចូលដំណើរការ",
+    "note": "Inventory Unit Costs → \"តម្លៃឯកតាចូលដំណើរការ\": neither makes sense."
+  },
+  "JournalEntries": {
+    "value": "បញ្ជីបច្ចុប្បន្នភាពគណនី",
+    "note": "Journal Entries → \"បញ្ជីបច្ចុប្បន្នភាពគណនី\": reads as \"account update\"."
+  },
   "MultiUserAccessNotAvailableInDesktopEdition": {
     "value": "ការចូលប្រើច្រើនអ្នកប្រើប្រាស់មិនមាននៅក្នុងការបោះពុម្ពលើកុំព្យូទ័រទេ។",
     "note": "Says \"desktop printing\" where \"desktop edition\" is meant."
   },
+  "NewInterAccountTransfer": {
+    "value": "បន្ថែមគណនីធនាគារ",
+    "note": "New Inter Account Transfer → \"បន្ថែមគណនីធនាគារ\": reads as \"add bank account\"."
+  },
+  "NewInventoryUnitCost": {
+    "value": "ការចំណាយឯកតាទំនិញថ្មីនៅក្នុងសារធាតុ",
+    "note": "New Inventory Unit Cost → \"ការចំណាយឯកតាទំនិញថ្មីនៅក្នុងសារធាតុ\": neither makes sense."
+  },
+  "NewInvestment": {
+    "value": "វិនានុកម្មថ្មី",
+    "note": "New Investment → \"វិនានុកម្មថ្មី\": not a word."
+  },
+  "NewJournalEntry": {
+    "value": "ចុះកែតម្រូវ",
+    "note": "Reads as \"post an adjustment\". Suggested: \"ការកត់ត្រាទិនានុប្បវត្តិ\"."
+  },
+  "NewTotal": {
+    "value": "សមតុល្យថ្មី",
+    "note": "New Total → \"សមតុល្យថ្មី\": reads as \"new balance\"."
+  },
+  "NonInventoryItems": {
+    "value": "សេវា",
+    "note": "Non-inventory Items → \"សេវា\": reads as \"services\"."
+  },
+  "ObsoleteFeatures": {
+    "value": "មុខងារដែលហួសសញ្ញាតិ",
+    "note": "Obsolete Features → \"មុខងារដែលហួសសញ្ញាតិ\": reads as \"features past nationality\"."
+  },
+  "OutOfBalance": {
+    "value": "លើសទឹកប្រាក់",
+    "note": "Out of balance → \"លើសទឹកប្រាក់\": reads as \"excess money\"."
+  },
+  "Overdue": {
+    "value": "ជំពាក់",
+    "note": "Overdue → \"ជំពាក់\": reads as \"owing\"."
+  },
+  "PayslipItems": {
+    "value": "អត្ថប្រយោជន៍បុគ្គលិក",
+    "note": "Payslip Items → \"អត្ថប្រយោជន៍បុគ្គលិក\": reads as \"employee benefits\"."
+  },
+  "ProfitAndLossStatementActualVsBudget": {
+    "value": "របាយការណ៍ចំណេញខាត (ជាក់ស្តែង និងពង្រៀង)",
+    "note": "A different, obscure word for budget. Usual: \"ថវិកា\"."
+  },
+  "Protocol": {
+    "value": "ប្រតិទិន",
+    "note": "Protocol → \"ប្រតិទិន\": reads as \"calendar\"."
+  },
+  "QtyOwned": {
+    "value": "បរិមាណពិត",
+    "note": "Qty owned → \"បរិមាណពិត\": reads as \"actual quantity\"."
+  },
+  "QtyToBeAvailable": {
+    "value": "បរិមាណដែលត្រូវបានផ្តល់",
+    "note": "Qty to be available → \"បរិមាណដែលត្រូវបានផ្តល់\": reads as \"quantity provided\"."
+  },
+  "ReceiptRules": {
+    "value": "វិធានចំណូល",
+    "note": "Receipt Rules → \"វិធានចំណូល\": reads as \"income rules\"."
+  },
+  "ReorderPoint": {
+    "value": "ចំណុចរៀបលំដាប់ឡើងវិញ",
+    "note": "Reorder point → \"ចំណុចរៀបលំដាប់ឡើងវិញ\": reads as \"re-sorting point\"."
+  },
+  "RestoreBusiness": {
+    "value": "ប្រកាសអាជីវកម្មសារជាថ្មី",
+    "note": "Restore Business → \"ប្រកាសអាជីវកម្មសារជាថ្មី\": reads as \"announce the business again\"."
+  },
+  "RestrictedUser": {
+    "value": "អ្នកបញ្ចូលទិន្នន័យ",
+    "note": "Restricted user → \"អ្នកបញ្ចូលទិន្នន័យ\": reads as \"data entry person\"."
+  },
+  "ServerEdition": {
+    "value": "ការបោះពុម្ពម៉ាស៊ីនមេ",
+    "note": "Server Edition / Cloud Edition → \"ការបោះពុម្ពម៉ាស៊ីនមេ\" / \"ការបោះពុម្ពលើពពក\": \"edition\" rendered as \"printing\". Suggested: \"កំណែ\"."
+  },
+  "SettlementAmount": {
+    "value": "ចំនួនទឹកប្រាក់ដោះស្រាយ",
+    "note": "Settlement amount → \"ចំនួនទឹកប្រាក់ដោះស្រាយ\": reads as \"problem-solving amount\"."
+  },
+  "Timestamp": {
+    "value": "ម៉ោងប្រព័ន្ធ",
+    "note": "Timestamp → \"ម៉ោងប្រព័ន្ធ\": reads as \"system time\"."
+  },
+  "UnitPrice": {
+    "value": "តម្លៃរាយ",
+    "note": "Unit price → \"តម្លៃរាយ\": reads as \"retail price\"."
+  },
+  "Update": {
+    "value": "យល់ព្រម",
+    "note": "Update → \"យល់ព្រម\": means \"agree\" / \"OK\"."
+  },
   "Vacuum": {
     "value": "បង្រួមមូលដ្ឋានទិន្នន័យ",
     "note": "Newly translated as \"compact the database\"; check the wording."
+  },
+  "WithholdingTaxReceipts": {
+    "value": "ចំណាយពន្ធកាត់ទុក",
+    "note": "Withholding Tax Receipts → \"ចំណាយពន្ធកាត់ទុក\": reads as \"withholding tax expense\"."
   }
 }

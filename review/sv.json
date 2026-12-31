@@ -1,7 +1,203 @@
 {
+  "AccrualBasis": {
+    "value": "Periodiserad rapport",
+    "note": "Reads as \"accrued report\", not a method (Cash basis → \"Kontantmetoden\"). Suggested: \"Faktureringsmetoden\" or \"Bokföringsmässiga grunder\"."
+  },
+  "Add": {
+    "value": "Addera",
+    "note": "Arithmetic addition. Suggested: \"Lägg till\" (used in Add line → \"Lägg till rad\")."
+  },
+  "AdjustedClosingBalanceAsPerBank": {
+    "value": "Justera slutbalans enligt bankutdrag",
+    "note": "Imperative verbs instead of participles."
+  },
+  "AgedPayables": {
+    "value": "Förfallna skulder",
+    "note": "Aged Receivables / Aged Payables → \"Förfallna fordringar\" / \"Förfallna skulder\": Overdue, not aged. Suggested: \"Åldersfördelade kundfordringar / leverantörsskulder\"."
+  },
+  "AgedReceivables": {
+    "value": "Förfallna fordringar",
+    "note": "Aged Receivables / Aged Payables → \"Förfallna fordringar\" / \"Förfallna skulder\": Overdue, not aged. Suggested: \"Åldersfördelade kundfordringar / leverantörsskulder\"."
+  },
+  "Amortization": {
+    "value": "Amortering",
+    "note": "\"amortering\" is loan repayment; intangibles are written down with \"avskrivning\"."
+  },
+  "AmortizationCalculationWorksheet": {
+    "value": "Amorteringsberäkningsarbetsblad",
+    "note": "\"amortering\" is loan repayment; intangibles are written down with \"avskrivning\"."
+  },
+  "CashAndCashEquivalents": {
+    "value": "Kontantkonto och motsvarande",
+    "note": "Cash & cash equivalents → \"Kontantkonto och motsvarande\": usual: \"Likvida medel\"."
+  },
+  "Cleared": {
+    "value": "Klar",
+    "note": "Cleared → \"Klar\": \"done\" is vague."
+  },
+  "ClearedBalance": {
+    "value": "Rensad saldo",
+    "note": "Reads as \"cleaned balance\", wrong gender. Suggested: \"Avstämt saldo\"."
+  },
   "ClosingBalanceAsPerBankStatement": {
     "value": "Vad var utgående balans på {0} som på {1} enligt kontoutdrag?",
     "note": "Reads like a word-for-word rendering of the English (\"som på\")."
+  },
+  "Contribution": {
+    "value": "Bidrag",
+    "note": "Contribution / Contributions → \"Bidrag\": A grant. Suggested: \"Arbetsgivaravgifter\"."
+  },
+  "Contributions": {
+    "value": "Bidrag",
+    "note": "Contribution / Contributions → \"Bidrag\": A grant. Suggested: \"Arbetsgivaravgifter\"."
+  },
+  "DepreciationCalculationWorksheet": {
+    "value": "Avgiftsberäknings Arbetsblad",
+    "note": "\"avgift\" is a fee; split compound. Suggested: \"Kalkylblad för avskrivningar\"."
+  },
+  "DepreciationEntry": {
+    "value": "Avgångspostering",
+    "note": "\"avgång\" is departure. Suggested: \"Avskrivningspost\", \"Avskrivningssats\"."
+  },
+  "DepreciationRate": {
+    "value": "Avgångstakt",
+    "note": "\"avgång\" is departure. Suggested: \"Avskrivningspost\", \"Avskrivningssats\"."
+  },
+  "ExactAmount": {
+    "value": "Exakt antal",
+    "note": "Reads as \"exact quantity\". Suggested: \"Exakt belopp\"."
+  },
+  "FinancialStatements": {
+    "value": "Bokslut",
+    "note": "The year-end closing. Suggested: \"Finansiella rapporter\"."
+  },
+  "Footers": {
+    "value": "Fotnoter",
+    "note": "Footnotes (Footer → \"Sidfot\" is right). Suggested: \"Sidfötter\"."
+  },
+  "FundsContributed": {
+    "value": "Bidragande Fonder",
+    "note": "Reads as \"contributing funds\". Suggested: \"Insatt kapital\"."
+  },
+  "Impersonate": {
+    "value": "Föreställa sig vara",
+    "note": "Impersonate → \"Föreställa sig vara\": reads as \"imagine being\"."
+  },
+  "IntangibleAssetsLossOnDisposal": {
+    "value": "Immateriella tillgångar - förlust vid avskrivning",
+    "note": "Reads as \"loss on depreciation\". Fixed assets use \"förlust vid avyttring\"."
+  },
+  "InventoryAutomaticRevaluation": {
+    "value": "Inventar Automatisk Omvärdering",
+    "note": "\"inventar\" is fixtures and fittings; should be \"Lager\"."
+  },
+  "InventoryLocation": {
+    "value": "Ospecificerad plats",
+    "note": "Means \"unspecified location\". Suggested: \"Lagerplats\"."
+  },
+  "InventoryOnHand": {
+    "value": "Lagersaldo",
+    "note": "Usual for the account: \"Varulager\"."
+  },
+  "LastBankReconciliation": {
+    "value": "Sista Bankavstämning",
+    "note": "Last Bank Reconciliation → \"Sista Bankavstämning\": reads as \"final\"; should be \"Senaste\"."
+  },
+  "LineDescription": {
+    "value": "Linje beskrivning",
+    "note": "Line number / Lines / Line description → \"Linjenummer\" / \"Linjer\" / \"Linje beskrivning\": \"linje\" is a drawn line or a bus route; rows are \"Rad\"."
+  },
+  "LineNumber": {
+    "value": "Linjenummer",
+    "note": "Line number / Lines / Line description → \"Linjenummer\" / \"Linjer\" / \"Linje beskrivning\": \"linje\" is a drawn line or a bus route; rows are \"Rad\"."
+  },
+  "Lines": {
+    "value": "Linjer",
+    "note": "Line number / Lines / Line description → \"Linjenummer\" / \"Linjer\" / \"Linje beskrivning\": \"linje\" is a drawn line or a bus route; rows are \"Rad\"."
+  },
+  "Login": {
+    "value": "Inloggning",
+    "note": "Login → \"Inloggning\": noun."
+  },
+  "Manual": {
+    "value": "Handbok",
+    "note": "Manual → \"Handbok\": A handbook. Suggested: \"Manuell\"."
+  },
+  "Motor_vehicle_expenses": {
+    "value": "Personbilskostnader",
+    "note": "Motor vehicle expenses → \"Personbilskostnader\": passenger cars only."
+  },
+  "MultipleRates": {
+    "value": "Flera räntor",
+    "note": "Reads as \"several interest rates\". Suggested: \"Flera skattesatser\"."
+  },
+  "NegativeInventoryClearing": {
+    "value": "Negativ lageravveckling",
+    "note": "Negative inventory clearing → \"Negativ lageravveckling\": reads as \"stock liquidation\"."
+  },
+  "NewReceipt": {
+    "value": "Nytt kvitto",
+    "note": "Receipt / Receipts / New Receipt → \"Kvitto\" / \"Kvitton\" / \"Nytt kvitto\": A paper slip, not money received. Suggested: \"Inbetalning\". Also Receipts & Payments Summary → \"Kvitto- och betalningssummering\"."
+  },
+  "NextIssueDate": {
+    "value": "Nästa utskick",
+    "note": "Next issue date → \"Nästa utskick\": reads as \"next mailing\"."
+  },
+  "ObscureMode": {
+    "value": "Oklar Läge",
+    "note": "Obscure Mode → \"Oklar Läge\": reads as \"unclear mode\", wrong gender."
+  },
+  "PayslipItems": {
+    "value": "Lönespecifikationsartiklar",
+    "note": "Payslip Items → \"Lönespecifikationsartiklar\": usual: \"Lönearter\"."
+  },
+  "Printing_and_stationery": {
+    "value": "Reklamtryck och PR",
+    "note": "Printing and stationery → \"Reklamtryck och PR\": reads as \"advertising print and PR\"."
+  },
+  "Rate": {
+    "value": "Taxa",
+    "note": "Rate → \"Taxa\": A tariff."
+  },
+  "RealizedCurrencyGainsAndLosses": {
+    "value": "Realisera valutavinster och -förluster",
+    "note": "Imperative verbs instead of participles."
+  },
+  "RealizedGain": {
+    "value": "Förverkligad vinst",
+    "note": "Realized Gain → \"Förverkligad vinst\": usual: \"Realiserad\"."
+  },
+  "RealizedInvestmentGainsLosses": {
+    "value": "Kapitalvinster på investeringar",
+    "note": "Realized investment gains (losses) → \"Kapitalvinster på investeringar\": drops \"realized\" and \"(losses)\"."
+  },
+  "Receipt": {
+    "value": "Kvitto",
+    "note": "Receipt / Receipts / New Receipt → \"Kvitto\" / \"Kvitton\" / \"Nytt kvitto\": A paper slip, not money received. Suggested: \"Inbetalning\". Also Receipts & Payments Summary → \"Kvitto- och betalningssummering\"."
+  },
+  "Receipts": {
+    "value": "Kvitton",
+    "note": "Receipt / Receipts / New Receipt → \"Kvitto\" / \"Kvitton\" / \"Nytt kvitto\": A paper slip, not money received. Suggested: \"Inbetalning\". Also Receipts & Payments Summary → \"Kvitto- och betalningssummering\"."
+  },
+  "Suspense": {
+    "value": "Avräkningskonto",
+    "note": "A clearing account, and it collides with Employee clearing account → \"Medarbetares avräkningskonto\". Suggested: \"Observationskonto\"."
+  },
+  "TaxAudit": {
+    "value": "Momsöversikt",
+    "note": "Tax Audit → \"Momsöversikt\": reads as \"VAT overview\"."
+  },
+  "TaxPayable": {
+    "value": "Moms ing/utg",
+    "note": "Tax payable → \"Moms ing/utg\": abbreviated \"input/output VAT\"."
+  },
+  "TotalRate": {
+    "value": "Genomgång (100%)",
+    "note": "Pass-through (100%) → \"Genomgång (100%)\": A walk-through or review."
+  },
+  "UnitPrice": {
+    "value": "ápris",
+    "note": "Wrong accent and lower case. Suggested: \"À-pris\" or \"Styckpris\"."
   },
   "XXX_Cr": {
     "value": "{0} Kr",

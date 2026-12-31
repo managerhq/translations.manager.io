@@ -1,4 +1,120 @@
 {
+  "Account": {
+    "value": "Kontoplan",
+    "note": "Means \"chart of accounts\". Suggested: \"Konto\"."
+  },
+  "AccrualBasis": {
+    "value": "Periodiseringsgrunnlag",
+    "note": "Accrual basis → \"Periodiseringsgrunnlag\": Usual: \"Kontantprinsippet\" / \"Periodiseringsprinsippet\"."
+  },
+  "AgedPayables": {
+    "value": "Forfalt transportgjeld",
+    "note": "Aged Receivables / Aged Payables → \"Forfalt transportbetalinger\" / \"Forfalt transportgjeld\": Reads as \"overdue transport payments / transport debt\". Suggested: \"Aldersfordelte kundefordringer\" / \"Aldersfordelt leverandørgjeld\"."
+  },
+  "AgedReceivables": {
+    "value": "Forfalt transportbetalinger",
+    "note": "Aged Receivables / Aged Payables → \"Forfalt transportbetalinger\" / \"Forfalt transportgjeld\": Reads as \"overdue transport payments / transport debt\". Suggested: \"Aldersfordelte kundefordringer\" / \"Aldersfordelt leverandørgjeld\"."
+  },
+  "BillOfMaterials": {
+    "value": "Produksjonskostnader",
+    "note": "Bill of materials → \"Produksjonskostnader\": reads as \"production costs\". Suggested: \"Stykkliste\"."
+  },
+  "CapitalAccounts": {
+    "value": "Kapitalregnskap",
+    "note": "Reads as \"capital accounting\" (the singular is \"Kapitalkonto\"). Suggested: \"Kapitalkontoer\"."
+  },
+  "CashBasis": {
+    "value": "Kontantbeholdning",
+    "note": "Cash basis → \"Kontantbeholdning\": reads as \"cash holdings\"."
+  },
+  "CurrencyGainsLosses": {
+    "value": "Valutagevinster (Tapt)",
+    "note": "Foreign exchange gains (losses) → \"Valutagevinster (Tapt)\": reads as \"(lost)\". Suggested: \"(tap)\"."
+  },
+  "Drawings": {
+    "value": "Trekk",
+    "note": "Also a payroll deduction. Suggested: \"Privatuttak\"."
+  },
+  "EmployeeClearingAccount": {
+    "value": "Ansatt Lønnings Utbetaling",
+    "note": "Ungrammatical, reads \"employee wage payout\". Suggested: \"Mellomregning ansatte\"."
+  },
+  "FinancialStatements": {
+    "value": "Årsregnskap",
+    "note": "Financial Statements → \"Årsregnskap\": reads as \"annual accounts\"."
+  },
+  "History": {
+    "value": "Historie",
+    "note": "History → \"Historie\": reads as \"Historikk\"."
+  },
+  "IntangibleAssetsLossOnDisposal": {
+    "value": "Netto eiendeler - tap",
+    "note": "Reads as \"net assets\", the same as Net assets."
+  },
+  "InventoryOnHand": {
+    "value": "Eiendeler",
+    "note": "Identical to the group Assets. Suggested: \"Varelager\", \"Varebeholdning\"."
+  },
+  "IssueDate": {
+    "value": "Bilagsført",
+    "note": "Issue date → \"Bilagsført\": reads as \"posted\"."
+  },
+  "Manual": {
+    "value": "Håndbok",
+    "note": "Manual → \"Håndbok\": A handbook. Suggested: \"Manuell\"."
+  },
+  "NegativeInventoryClearing": {
+    "value": "Negativ varelageravstemming",
+    "note": "Negative inventory clearing → \"Negativ varelageravstemming\": reads as \"reconciliation\"."
+  },
+  "NewProductionOrder": {
+    "value": "Ny Lagerpåfylling",
+    "note": "New Production Order → \"Ny Lagerpåfylling\": reads as \"stock replenishment\". Suggested: \"Produksjonsordre\"."
+  },
+  "NewWithholdingTaxReceipt": {
+    "value": "Ny tilbakeholds skatt kvittering",
+    "note": "Word for word, and three different words for what Withholding tax calls \"Kildeskatt\"."
+  },
+  "NotReconciled": {
+    "value": "Ikke forlikt",
+    "note": "A legal settlement. Suggested: \"Ikke avstemt\"."
+  },
+  "OutOfBalance": {
+    "value": "Utenfor balanse",
+    "note": "Reads as \"outside the balance sheet\". Suggested: \"Ubalansert\", \"Ubalanse\"."
+  },
+  "PayslipTotalsPerItemAndEmployee": {
+    "value": "Lønnsslipp Totaler per Vare og Ansatt",
+    "note": "Payslip Totals per Item and Employee → \"Lønnsslipp Totaler per Vare og Ansatt\": \"Vare\" is a product."
+  },
+  "PurchaseInvoice": {
+    "value": "Transport faktura",
+    "note": "Purchase Invoice / Purchase Invoices → \"Transport faktura\" / \"Transport fakturaer\": Reads as \"transport invoice\". \"Kjøpsfaktura\" (New Purchase Invoice is already \"Ny kjøpsfaktura\")."
+  },
+  "PurchaseInvoices": {
+    "value": "Transport fakturaer",
+    "note": "Purchase Invoice / Purchase Invoices → \"Transport faktura\" / \"Transport fakturaer\": Reads as \"transport invoice\". \"Kjøpsfaktura\" (New Purchase Invoice is already \"Ny kjøpsfaktura\")."
+  },
+  "Rate": {
+    "value": "Rate",
+    "note": "Rate → \"Rate\": not translated. Suggested: \"Sats\"."
+  },
+  "RealizedInvestmentGainsLosses": {
+    "value": "Kapitalgevinster på investeringer",
+    "note": "Drops \"realized\" and the losses."
+  },
+  "Retained_earnings": {
+    "value": "Overskudd",
+    "note": "Retained earnings → \"Overskudd\": means \"profit\". Suggested: \"Opptjent egenkapital\"."
+  },
+  "RoundingExpense": {
+    "value": "Utgiftskrav",
+    "note": "Means \"expense claim\", and is also what Expense Claim shows."
+  },
+  "Suspense": {
+    "value": "Avregning",
+    "note": "Suspense → \"Avregning\": reads as \"settlement\". Suggested: \"Interimskonto\"."
+  },
   "TaxExclusiveTotal": {
     "value": "Totalt ekskl. avgift",
     "note": "Uses \"avgift\" to match the Tax label; other labels in this file say \"skatt\" or \"MVA\"."
@@ -10,5 +126,29 @@
   "TaxTotals": {
     "value": "Avgiftstotaler",
     "note": "Uses \"avgift\" to match the Tax label; other labels in this file say \"skatt\" or \"MVA\"."
+  },
+  "TotalRate": {
+    "value": "Gjennomgang (100%)",
+    "note": "Pass-through (100%) → \"Gjennomgang (100%)\": reads as \"review\"."
+  },
+  "TrialBalance": {
+    "value": "Prøvebalanse",
+    "note": "Trial Balance → \"Prøvebalanse\": usual: \"Saldobalanse\"."
+  },
+  "Unbalanced": {
+    "value": "Ubekreftet",
+    "note": "Unbalanced → \"Ubekreftet\": reads as \"unconfirmed\"."
+  },
+  "WithholdingTaxPayable": {
+    "value": "Trekke skatt betalbar",
+    "note": "Word for word, and three different words for what Withholding tax calls \"Kildeskatt\"."
+  },
+  "WithholdingTaxReceivable": {
+    "value": "Innhentbar forskuddstrekk",
+    "note": "Word for word, and three different words for what Withholding tax calls \"Kildeskatt\"."
+  },
+  "WriteOff": {
+    "value": "Avrunding",
+    "note": "Write-off → \"Avrunding\": reads as \"rounding\"."
   }
 }

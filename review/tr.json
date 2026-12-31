@@ -1,10 +1,186 @@
 {
+  "ActualBalance": {
+    "value": "Bakiye",
+    "note": "Actual balance → \"Bakiye\": loses \"actual\"."
+  },
+  "AgedPayables": {
+    "value": "Gecikmiş Borçlar",
+    "note": "Aged Receivables / Aged Payables → \"Gecikmiş Alacaklar\" / \"Gecikmiş Borçlar\": Overdue. Suggested: \"Alacak / Borç Yaşlandırma\"."
+  },
+  "AgedReceivables": {
+    "value": "Gecikmiş Alacaklar",
+    "note": "Aged Receivables / Aged Payables → \"Gecikmiş Alacaklar\" / \"Gecikmiş Borçlar\": Overdue. Suggested: \"Alacak / Borç Yaşlandırma\"."
+  },
+  "AnyAmount": {
+    "value": "Herhangi bir miktar",
+    "note": "\"miktar\" is quantity (Amount is \"Tutar\")."
+  },
+  "AverageCost": {
+    "value": "Ortalama Tutar",
+    "note": "Average cost → \"Ortalama Tutar\": average amount. Suggested: \"Ortalama Maliyet\"."
+  },
+  "BatchCreate": {
+    "value": "Alım Grubu Oluştur",
+    "note": "Batch Create / Update / Delete → \"Alım Grubu Oluştur\" / \"Güncelle\" / \"Sil\": Reads as \"create / update / delete purchase group\". \"Toplu ...\" (Batch View is \"Toplu Görünüm\")."
+  },
+  "BillOfMaterials": {
+    "value": "Malzeme Faturası",
+    "note": "Bill of materials → \"Malzeme Faturası\": reads as \"materials invoice\". Suggested: \"Ürün reçetesi\"."
+  },
+  "BookValue": {
+    "value": "Kayıt Değeri",
+    "note": "Book value → \"Kayıt Değeri\": reads as \"defter değeri\"."
+  },
+  "By": {
+    "value": "Tarafından",
+    "note": "By → \"Tarafından\": reads as \"by someone\"."
+  },
+  "Cleared": {
+    "value": "Vadesi",
+    "note": "Cleared → \"Vadesi\": reads as \"its due date\"."
+  },
+  "ClearedBalance": {
+    "value": "Tahsil Edilmiş Bakiye",
+    "note": "Cleared balance → \"Tahsil Edilmiş Bakiye\": reads as \"collected balance\"."
+  },
+  "ConsiderationReceived": {
+    "value": "Dikkate Alındı",
+    "note": "Reads as \"taken into consideration\". Suggested: \"Alınan bedel\"."
+  },
+  "CustomRate": {
+    "value": "Diğer %",
+    "note": "Custom % → \"Diğer %\": reads as \"other\"."
+  },
+  "Delete": {
+    "value": "Sil",
+    "note": "Batch Create / Update / Delete → \"Alım Grubu Oluştur\" / \"Güncelle\" / \"Sil\": Reads as \"create / update / delete purchase group\". \"Toplu ...\" (Batch View is \"Toplu Görünüm\")."
+  },
+  "DisposalDate": {
+    "value": "Bertaraf tarihi",
+    "note": "Date of disposal → \"Bertaraf tarihi\": \"bertaraf\" is waste disposal."
+  },
+  "Drawings": {
+    "value": "Ortaklar Hesabı",
+    "note": "Drawings → \"Ortaklar Hesabı\": partners' account."
+  },
+  "FormDefaults": {
+    "value": "Varsayılan Formu",
+    "note": "Reads as a closing date (\"Kilit Tarihi\")."
+  },
+  "HasWhere": {
+    "value": "Nerede",
+    "note": "Where → \"Nerede\": reads as \"at what place\"."
+  },
+  "Impersonate": {
+    "value": "Taklit etmek",
+    "note": "Impersonate → \"Taklit etmek\": infinitive."
+  },
   "ImportBankStatement": {
     "value": "Banka özetini içe aktar",
     "note": "Says \"özet\" (summary) for a bank statement; \"ekstre\" is used elsewhere."
   },
+  "LockDate": {
+    "value": "Kapanış Tarihi",
+    "note": "Reads as a closing date (\"Kilit Tarihi\")."
+  },
+  "Manual": {
+    "value": "Kılavuz",
+    "note": "Manual → \"Kılavuz\": A handbook. Suggested: \"Elle\"."
+  },
+  "NewForeignCurrency": {
+    "value": "Yeni Yabancı Para Brimi",
+    "note": "New Foreign Currency → \"Yeni Yabancı Para Brimi\": Typos."
+  },
+  "NewInventoryWriteOff": {
+    "value": "Yeni Değer Kaybı",
+    "note": "Impairment (tab is \"Stoktan Düşümler\")."
+  },
+  "NumberCustomFields": {
+    "value": "Numara Özel Alanları",
+    "note": "Number Custom Fields → \"Numara Özel Alanları\": reads as \"Sayı\"."
+  },
+  "Overdue": {
+    "value": "Geçikmiş",
+    "note": "Overdue → \"Geçikmiş\": Typos."
+  },
+  "PaidFrom": {
+    "value": "Burdan ödendi",
+    "note": "Colloquial spelling: not field names."
+  },
+  "Payee": {
+    "value": "Alacaklı",
+    "note": "Payee → \"Alacaklı\": creditor."
+  },
   "ProfitAndLossStatementActualVsBudget": {
     "value": "Kâr ve Zarar Hesap Beyanı (Güncel-Bütçe)",
     "note": "Does not use the same name for the profit and loss statement as the other labels."
+  },
+  "QtyDesired": {
+    "value": "Istenilen miktar",
+    "note": "Qty desired → \"Istenilen miktar\": Typos."
+  },
+  "QtyOwned": {
+    "value": "Alınmış Miktar",
+    "note": "Quantity received, next to Qty to receive → \"Alınacak Miktar\"."
+  },
+  "QtyToBeAvailable": {
+    "value": "Mevcut olması gereken miktar",
+    "note": "Reads as \"should be\", not \"will be\"."
+  },
+  "RealizedInvestmentGainsLosses": {
+    "value": "Yatırımlardan sermaye kazançları",
+    "note": "Drops \"realized\" and the losses."
+  },
+  "ReceiptRules": {
+    "value": "Fatura Kuralları",
+    "note": "Reads as \"Invoice Rules\" (New Receipt Rule is \"Yeni Tahsilat Kuralı\")."
+  },
+  "RemoveBusiness": {
+    "value": "Şirketi Sil",
+    "note": "Remove Business → \"Şirketi Sil\": says delete."
+  },
+  "ReverseCharged": {
+    "value": "Karşı Ödemeli",
+    "note": "Cash on delivery. Suggested: \"Ters yükümlülük\"."
+  },
+  "RoundingExpense": {
+    "value": "Masrafları Yuvarla",
+    "note": "Rounding expense → \"Masrafları Yuvarla\": an imperative. Suggested: \"Yuvarlama gideri\"."
+  },
+  "SendCopy": {
+    "value": "Bu adresteki her e-postaya kopya gönder",
+    "note": "Send a copy of every email to this address → \"Bu adresteki her e-postaya kopya gönder\": the meaning is reversed."
+  },
+  "SettlementAmount": {
+    "value": "Uzlaşılan tutar",
+    "note": "Settlement amount → \"Uzlaşılan tutar\": agreed amount."
+  },
+  "StatementBalance": {
+    "value": "Hesap Bakiyesi",
+    "note": "Statement balance → \"Hesap Bakiyesi\": account balance."
+  },
+  "TotalRate": {
+    "value": "(%100) Yüz",
+    "note": "Pass-through (100%) → \"(%100) Yüz\": meaningless."
+  },
+  "TrialBalance": {
+    "value": "Geçici Bilanço",
+    "note": "The profession says \"Mizan\"; close to Suspense → \"Geçici Hesap\"."
+  },
+  "Until": {
+    "value": "Kadar",
+    "note": "From / To / Until → \"Kimden\" / \"Kime\" / \"Kadar\": Email senses, wrong for dates and inventory locations."
+  },
+  "Update": {
+    "value": "Güncelle",
+    "note": "Batch Create / Update / Delete → \"Alım Grubu Oluştur\" / \"Güncelle\" / \"Sil\": Reads as \"create / update / delete purchase group\". \"Toplu ...\" (Batch View is \"Toplu Görünüm\")."
+  },
+  "WriteOff": {
+    "value": "Sil",
+    "note": "Write-off → \"Sil\": delete."
+  },
+  "WrittenOff": {
+    "value": "Değer Kaybı",
+    "note": "Impairment (tab is \"Stoktan Düşümler\")."
   }
 }

@@ -1,6 +1,194 @@
 {
+  "AccrualBasis": {
+    "value": "အချိန်စီးဆင်းမှုကို အခြေခံပါ",
+    "note": "Reads as \"base it on the flow of time\", an imperative."
+  },
+  "Add": {
+    "value": "ပေါင်းမည်",
+    "note": "Add → \"ပေါင်းမည်\": reads as \"sum up\"."
+  },
+  "AnyAmount": {
+    "value": "အရေအတွက်မဆို",
+    "note": "Any amount → \"အရေအတွက်မဆို\": reads as \"any quantity\"."
+  },
+  "Backup": {
+    "value": "သိမ်းဆည်းမည်",
+    "note": "Backup → \"သိမ်းဆည်းမည်\": reads as \"save\"."
+  },
+  "BalanceDue": {
+    "value": "ကျန်ငွေ ကန့်သတ်",
+    "note": "Balance due → \"ကျန်ငွေ ကန့်သတ်\": reads as \"balance limit\"."
+  },
+  "BatchOperations": {
+    "value": "အုပ်စု စစ်ဆင်ရေးများ",
+    "note": "Batch Operations → \"အုပ်စု စစ်ဆင်ရေးများ\": reads as \"military operations\"."
+  },
+  "CashBasis": {
+    "value": "ငွေသားစီးဆင်းမှုကို အခြေခံပါ",
+    "note": "Reads as \"base it on cash flow\"."
+  },
+  "CashFlowStatement": {
+    "value": "ငွေလွှဲပြောင်းခြင်း အစီရင်ခံစာ",
+    "note": "Reads as \"money transfer report\". Suggested: \"ငွေသားစီးဆင်းမှုရှင်းတမ်း\"."
+  },
+  "ChartOfAccounts": {
+    "value": "စာရင်းခေါင်းစဉ်များ စီစဉ်ပါ",
+    "note": "Imperatives (\"suspend\", \"arrange the accounts\", \"enter a journal\") used as names."
+  },
+  "ConsiderationReceived": {
+    "value": "လက်ခံရရှိပြီးဟု ထည့်သွင်းစဉ်းစားမှု",
+    "note": "\"consideration\" in the sense of thinking something over."
+  },
+  "CreditNote": {
+    "value": "ငွေကြိုတင်လက်ခံလွှာ",
+    "note": "Credit Note / Credit Notes → \"ငွေကြိုတင်လက်ခံလွှာ\" / \"ငွေကြိုတင်လက်ခံလွှာများ\": Reads as \"advance receipt slip\"."
+  },
+  "CreditNotes": {
+    "value": "ငွေကြိုတင်လက်ခံလွှာများ",
+    "note": "Credit Note / Credit Notes → \"ငွေကြိုတင်လက်ခံလွှာ\" / \"ငွေကြိုတင်လက်ခံလွှာများ\": Reads as \"advance receipt slip\"."
+  },
+  "CustomCreditNoteTitle": {
+    "value": "စိတ်ကြိုက် အကြွေးဝယ် နိုးတော်စာ ခေါင်းစဉ်",
+    "note": "A third, garbled wording. Suggested: \"ခရက်ဒစ်နုတ်\" / \"ဒက်ဘစ်နုတ်\"."
+  },
+  "CustomSalesInvoiceTitle": {
+    "value": "စိတ်ကြိုက် ရောင်းချခွင့်လွှာ ခေါင်းစဉ်",
+    "note": "Custom sales invoice title → \"စိတ်ကြိုက် ရောင်းချခွင့်လွှာ ခေါင်းစဉ်\": reads as \"sales licence\"."
+  },
+  "DebitNote": {
+    "value": "ငွေကြိုသွင်းလွှာ",
+    "note": "Debit Note / Debit Notes → \"ငွေကြိုသွင်းလွှာ\" / \"ငွေကြိုသွင်းလွှာများ\": Reads as \"advance deposit slip\"."
+  },
+  "DebitNotes": {
+    "value": "ငွေကြိုသွင်းလွှာများ",
+    "note": "Debit Note / Debit Notes → \"ငွေကြိုသွင်းလွှာ\" / \"ငွေကြိုသွင်းလွှာများ\": Reads as \"advance deposit slip\"."
+  },
+  "Email": {
+    "value": "အီးမေးလ်ပို့မည်",
+    "note": "Email → \"အီးမေးလ်ပို့မည်\": reads as \"send email\"."
+  },
+  "Equity": {
+    "value": "ပိုင်ဆိုင်မှု",
+    "note": "The singular of Assets → \"ပိုင်ဆိုင်မှုများ\", so the accounting equation reads \"assets = liabilities + asset\". Suggested: \"ပိုင်ရှင်အရင်းအနှီး\"."
+  },
+  "EveryYear": {
+    "value": "တစ်နှစ်တည်း",
+    "note": "Every year → \"တစ်နှစ်တည်း\": reads as \"only one year\"."
+  },
+  "FinancingActivities": {
+    "value": "ငွေစျေးဝယ်လုပ်ငန်းများ",
+    "note": "Financing activities → \"ငွေစျေးဝယ်လုပ်ငန်းများ\": reads as \"shopping activities\"."
+  },
+  "FixedTotal": {
+    "value": "အပြည့်အစုံ တန်ဖိုး",
+    "note": "Fixed total → \"အပြည့်အစုံ တန်ဖိုး\": reads as \"complete value\"."
+  },
+  "IndirectMethod": {
+    "value": "တိုးတက်မှု နည်းလမ်း",
+    "note": "Indirect method → \"တိုးတက်မှု နည်းလမ်း\": reads as \"growth method\"."
+  },
+  "InvoiceStatus": {
+    "value": "ဘဏ်စာရင်းအခြေအနေ",
+    "note": "Invoice Status → \"ဘဏ်စာရင်းအခြေအနေ\": reads as \"bank account status\"."
+  },
+  "JournalEntry": {
+    "value": "ဂျာနယ်စာရင်း သွင်းပါ",
+    "note": "Imperatives (\"suspend\", \"arrange the accounts\", \"enter a journal\") used as names."
+  },
+  "Manual": {
+    "value": "လက်လှမ်း",
+    "note": "Manual → \"လက်လှမ်း\": reads as \"reach\"."
+  },
+  "NewAccount": {
+    "value": "ခေါင်းစဉ် အသစ်ပေးပါ",
+    "note": "Imperatives (\"suspend\", \"arrange the accounts\", \"enter a journal\") used as names."
+  },
+  "OnALaterDate": {
+    "value": "နောက်ထပ်နေ့တွင်",
+    "note": "On a later date → \"နောက်ထပ်နေ့တွင်\": reads as \"on another day\"."
+  },
+  "OpeningBalance": {
+    "value": "စာရင်းပိတ် လက်ကျန်",
+    "note": "Reads as \"closing balance\", identical to Closing balance."
+  },
+  "OperatingActivities": {
+    "value": "စီမံခန့်ခွဲမှုလုပ်ငန်းများ",
+    "note": "Operating activities → \"စီမံခန့်ခွဲမှုလုပ်ငန်းများ\": reads as \"management activities\"."
+  },
+  "OrderAmount": {
+    "value": "အမိန့်ပမာဏ",
+    "note": "Order Amount → \"အမိန့်ပမာဏ\": reads as \"command amount\"."
+  },
+  "OutOfBalance": {
+    "value": "အချိန်အခြား",
+    "note": "Out of balance → \"အချိန်အခြား\": reads as \"other time\"."
+  },
+  "PartiallyInvoiced": {
+    "value": "တစ်စုံတစ်ခုလုံးမဟုတ်ပဲ ငွေတောင်းပန်ထုတ်ပေးသော",
+    "note": "Partially Invoiced → \"တစ်စုံတစ်ခုလုံးမဟုတ်ပဲ ငွေတောင်းပန်ထုတ်ပေးသော\": contains \"apologise\"."
+  },
+  "Pending": {
+    "value": "စာရင်းမရှင်းရသေးပါ",
+    "note": "Reads as \"account not yet settled\", wrong as a delivery status."
+  },
+  "Protocol": {
+    "value": "အစီအစဉ်အတိုင်းကျင့်ဆောင်ခြင်း",
+    "note": "Reads as \"acting according to the programme\"."
+  },
+  "RestoreBusiness": {
+    "value": "စီးပွားရေးလုပ်ငန်းကို ပြန်လည်ထူထောင်ပါ။",
+    "note": "Reads as \"re-establish the business\", with a full stop."
+  },
+  "RoundingExpense": {
+    "value": "စရိတ်ကို နီးစပ်ရာယူမည်",
+    "note": "Reads as \"will round the expense\", not an account name."
+  },
+  "ShowItemImages": {
+    "value": "ပစ္စည်းအမှတ်တံဆိပ်များကိုပြပါ",
+    "note": "Show item images → \"ပစ္စည်းအမှတ်တံဆိပ်များကိုပြပါ\": reads as \"show item logos\"."
+  },
+  "Subject": {
+    "value": "အကြောင်းရင်း",
+    "note": "Subject → \"အကြောင်းရင်း\": reads as \"cause\"."
+  },
+  "Suspense": {
+    "value": "ဆိုင်းငံ့ပါ",
+    "note": "Imperatives (\"suspend\", \"arrange the accounts\", \"enter a journal\") used as names."
+  },
+  "Tabs": {
+    "value": "လုပ်ဆောင်ချက်များ",
+    "note": "Tabs → \"လုပ်ဆောင်ချက်များ\": reads as \"functions\"."
+  },
+  "TaxablePurchasesPerSupplier": {
+    "value": "ရောင်းသူ/ကုန်ပေးသွင်းသူအလိုက် အဝယ်ခွန်များ",
+    "note": "\"sales taxes\" / \"purchase taxes\", not taxable sales and purchases."
+  },
+  "TaxableSalesPerCustomer": {
+    "value": "ဝယ်သူ/ဖောက်သည်အလိုက် အရောင်းခွန်များ",
+    "note": "\"sales taxes\" / \"purchase taxes\", not taxable sales and purchases."
+  },
+  "TotalRate": {
+    "value": "ကျော်လွှားခြင်း (၁၀၀%)",
+    "note": "Pass-through (100%) → \"ကျော်လွှားခြင်း (၁၀၀%)\": reads as \"overcoming\", and Burmese digits."
+  },
+  "Undo": {
+    "value": "မပြုလုပ်တော့ပါ",
+    "note": "Reads as \"will not do it any more\"."
+  },
+  "UnitCost": {
+    "value": "ယူနစ်ကျပ်နှုန်း",
+    "note": "Names the kyat, a currency."
+  },
   "Vacuum": {
     "value": "ဒေတာဘေ့စ်ကို ချုံ့မည်",
     "note": "Newly translated as \"compress the database\"; check the wording."
+  },
+  "WithholdingTaxReceivable": {
+    "value": "ပေးဆောင်ထားပြီး ပင်ရင်းမှနုတ်ယူပေးသွင်းသည့်အခွန်",
+    "note": "Reads as \"withholding tax already paid\", not receivable."
+  },
+  "WrittenOff": {
+    "value": "စာရင်းညှိနှိုင်းမှု ရေးသွင်းပြီး",
+    "note": "Reads as \"adjustment\", not write-off. Suggested: \"စာရင်းမှ ပယ်ဖျက်ခြင်း\"."
   }
 }

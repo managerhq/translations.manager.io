@@ -1,4 +1,216 @@
 {
+  "AccrualBasis": {
+    "value": "اضافہ کاری لین دین",
+    "note": "Accrual basis / Cash basis → \"اضافہ کاری لین دین\" / \"نقد لین دین\": Reads as \"transactions\", not \"basis\"."
+  },
+  "Alias": {
+    "value": "الیاس",
+    "note": "Alias → \"الیاس\": A personal name."
+  },
+  "AlsoActsAsDeliveryNote": {
+    "value": "کسٹمر نوٹ کے طور پر بھی کام کرتا ہے",
+    "note": "Also acts as delivery note → \"کسٹمر نوٹ کے طور پر بھی کام کرتا ہے\": says \"customer note\"."
+  },
+  "AlsoActsAsGoodsReceipt": {
+    "value": "بھی رسید مال کے طور پر کام کرتا ہے",
+    "note": "Also acts as goods receipt → \"بھی رسید مال کے طور پر کام کرتا ہے\": broken word order."
+  },
+  "Backup": {
+    "value": "متبادل/بیک اپ",
+    "note": "Backup → \"متبادل/بیک اپ\": reads as \"alternative\"."
+  },
+  "BillableExpenses": {
+    "value": "قابل ضمانت اخراجات",
+    "note": "Reads as \"bailable expenses\". The account is «قابل بل اخراجات»."
+  },
+  "BookValue": {
+    "value": "اصل کاروباری سرمايہ/بک ویلیو",
+    "note": "First half is \"original business capital\"."
+  },
+  "CashBasis": {
+    "value": "نقد لین دین",
+    "note": "Accrual basis / Cash basis → \"اضافہ کاری لین دین\" / \"نقد لین دین\": Reads as \"transactions\", not \"basis\"."
+  },
+  "Code": {
+    "value": "ضابطہ/کوڈ",
+    "note": "Two alternatives with a slash in one label."
+  },
+  "ConsiderationReceived": {
+    "value": "موصولہ سوچ بچار",
+    "note": "Consideration received → \"موصولہ سوچ بچار\": reads as \"deliberation received\"."
+  },
+  "Contributions": {
+    "value": "حصص",
+    "note": "Contributions → \"حصص\": reads as \"shares\"."
+  },
+  "CostOfSales": {
+    "value": "فروخت کی مالیت",
+    "note": "Cost of sales → \"فروخت کی مالیت\": reads as \"value of sales\"."
+  },
+  "Credit": {
+    "value": "ادائیگی",
+    "note": "Debit / Credit → \"وصولی\" / \"ادائیگی\": \"collection\" / \"payment\", and Credit is identical to Payment → «ادائیگی». Manager itself has «ڈیبٹ نوٹ» / «کریڈٹ نوٹ»."
+  },
+  "Currencies": {
+    "value": "سکے",
+    "note": "Currencies → \"سکے\": reads as \"coins\"."
+  },
+  "Customers": {
+    "value": "گاہک/خریدار",
+    "note": "Two alternatives with a slash in one label."
+  },
+  "Debit": {
+    "value": "وصولی",
+    "note": "Debit / Credit → \"وصولی\" / \"ادائیگی\": \"collection\" / \"payment\", and Credit is identical to Payment → «ادائیگی». Manager itself has «ڈیبٹ نوٹ» / «کریڈٹ نوٹ»."
+  },
+  "Drawings": {
+    "value": "نکالنا",
+    "note": "The infinitive \"to take out\"."
+  },
+  "EarlyPaymentDiscount": {
+    "value": "ابتدائی ادائیگی کی چھوٹ",
+    "note": "Early payment discount → \"ابتدائی ادائیگی کی چھوٹ\": reads as \"initial payment\"."
+  },
+  "Edit": {
+    "value": "ترمیم / تبدیلی",
+    "note": "Two alternatives with a slash in one label."
+  },
+  "EmailTemplates": {
+    "value": "ای میل کے سانچوں",
+    "note": "Email Templates → \"ای میل کے سانچوں\": Grammar."
+  },
+  "Equity": {
+    "value": "سرمایہ‏",
+    "note": "Equity → \"سرمایہ‏\": Stray characters."
+  },
+  "Every": {
+    "value": "ہر کوئی",
+    "note": "Every → \"ہر کوئی\": reads as \"everyone\"."
+  },
+  "ExpenseClaimPayers": {
+    "value": "دعویٰ ادا کرنے والے اخراجات",
+    "note": "Reads as \"expenses that pay a claim\"."
+  },
+  "FindAndRecode": {
+    "value": "تلاش کریں اور دوبارہ کوڈ کریں۔",
+    "note": "Find & recode → \"تلاش کریں اور دوبارہ کوڈ کریں۔\": Stray characters."
+  },
+  "FixedAssetsAccumulatedDepreciation": {
+    "value": "قائم/فکسڈ اثاثے, مکمل فرسودگی",
+    "note": "Fixed assets, accumulated depreciation → \"قائم/فکسڈ اثاثے, مکمل فرسودگی\": reads as \"complete depreciation\"."
+  },
+  "Fixed_assets_at_cost": {
+    "value": "جمود اثاثے، قیمت پر",
+    "note": "Fixed assets, at cost → \"جمود اثاثے، قیمت پر\": reads as \"stagnation assets\"."
+  },
+  "Fixed_assets_depreciation": {
+    "value": "فکسڈ اثاثے - استحصال",
+    "note": "Fixed assets - depreciation → \"فکسڈ اثاثے - استحصال\": reads as \"exploitation\"."
+  },
+  "ForeignCurrencies": {
+    "value": "خارجی معیاری اکائیاں",
+    "note": "Foreign Currencies → \"خارجی معیاری اکائیاں\": reads as \"foreign standard units\"."
+  },
+  "FromDate": {
+    "value": "منجانب",
+    "note": "From / To → \"منجانب\" / \"بجانب\": Sender / addressee, wrong for dates and locations."
+  },
+  "HasWhere": {
+    "value": "کہاں…",
+    "note": "Where → \"کہاں…\": reads as \"at what place\"."
+  },
+  "If_paid_within": {
+    "value": "اگر اندر ادائیگی کی جائے",
+    "note": "If paid within → \"اگر اندر ادائیگی کی جائے\": Grammar."
+  },
+  "IntangibleAsset": {
+    "value": "غیر منقولہ اثاثہ",
+    "note": "Intangible Asset → \"غیر منقولہ اثاثہ\": reads as \"immovable asset\"."
+  },
+  "IntangibleAssetsAccumulatedAmortization": {
+    "value": "غیر مادی اثاثے - جمع شدہ قرضہ جات",
+    "note": "Intangible assets, accumulated amortization → \"غیر مادی اثاثے - جمع شدہ قرضہ جات\": reads as \"accumulated loans\"."
+  },
+  "IntangibleAssetsAmortization": {
+    "value": "املاک اثاثہ",
+    "note": "Intangible assets - amortization → \"املاک اثاثہ\": reads as \"property asset\"."
+  },
+  "Interest_received": {
+    "value": "حرام کمائی",
+    "note": "Reads as \"forbidden (sinful) earnings\". Suggested: «وصول شدہ سود»."
+  },
+  "InventoryWriteOffs": {
+    "value": "انوینٹری لکھیں",
+    "note": "Inventory Write-offs → \"انوینٹری لکھیں\": reads as \"write inventory\"."
+  },
+  "Invoiced": {
+    "value": "رسید شدہ",
+    "note": "But Partially Invoiced → «جزوی طور پر انوائس کیا گیا»."
+  },
+  "Item": {
+    "value": "چیز/شے",
+    "note": "Two alternatives with a slash in one label."
+  },
+  "LessThan": {
+    "value": "کم سے کم",
+    "note": "Reads as \"at least\"; misleads in bank rule conditions. Suggested: «سے کم»."
+  },
+  "NegativeInventoryClearing": {
+    "value": "منفی انوینٹری کی صفائی",
+    "note": "Negative inventory clearing → \"منفی انوینٹری کی صفائی\": reads as \"cleaning\"."
+  },
+  "NewInterAccountTransfer": {
+    "value": "کھاتوں کے درمیان منتقلی",
+    "note": "New Inter Account Transfer → \"کھاتوں کے درمیان منتقلی\": Grammar: no \"New\"."
+  },
+  "NewInvestment": {
+    "value": "نیا سرمایہ کاری",
+    "note": "New Investment → \"نیا سرمایہ کاری\": Grammar."
+  },
+  "NewPayment": {
+    "value": "نیا ادائیگی",
+    "note": "New Payment → \"نیا ادائیگی\": Grammar."
+  },
+  "NewProject": {
+    "value": "نئی پروجیکٹ",
+    "note": "New Project → \"نئی پروجیکٹ\": Grammar: gender."
+  },
+  "NewReport": {
+    "value": "نئی دستاویز",
+    "note": "New Report → \"نئی دستاویز\": reads as \"new document\". Suggested: «رپورٹس»."
+  },
+  "NewSalesInvoice": {
+    "value": "نیا ‏فروخت رسيد/پل بنائيے",
+    "note": "New Sales Invoice → \"نیا ‏فروخت رسيد/پل بنائيے\": «پل» for «بل»."
+  },
+  "PaidFrom": {
+    "value": "کس نے ادا کئے",
+    "note": "Paid from → \"کس نے ادا کئے\": reads as \"who paid\"."
+  },
+  "Payee": {
+    "value": "وصول کنندہ / لینے والا",
+    "note": "Two alternatives with a slash in one label."
+  },
+  "PayslipItems": {
+    "value": "رسید تنخواہ",
+    "note": "Payslip Items → \"رسید تنخواہ\": reads as \"salary receipt\"."
+  },
+  "PendingDeposits": {
+    "value": "زیر التوا ذخائر",
+    "note": "Pending deposits → \"زیر التوا ذخائر\": reads as \"reserves\"."
+  },
+  "PendingWithdrawals": {
+    "value": "معلق انسداد",
+    "note": "Pending withdrawals → \"معلق انسداد\": reads as \"prevention\"."
+  },
+  "Port": {
+    "value": "بندرگاہ",
+    "note": "Port → \"بندرگاہ\": seaport."
+  },
+  "ProductionOrders": {
+    "value": "پیداواری ترتیبات",
+    "note": "Reads as \"production settings\" (Settings → «ترتیبات»)."
+  },
   "ProfitAndLossStatementAccount": {
     "value": "منافع اور نقصان کے بیان کا اکاؤنٹ",
     "note": "Uses \"بیان\" where the report itself is called \"گوشوارہ\"."
@@ -6,5 +218,81 @@
   "ProfitAndLossStatementGroup": {
     "value": "منافع اور نقصان کے بیان گروپ",
     "note": "Uses \"بیان\" where the report itself is called \"گوشوارہ\"."
+  },
+  "PurchaseQuote": {
+    "value": "خریداری کی قیمت",
+    "note": "Purchase Quote → \"خریداری کی قیمت\": reads as \"purchase price\"."
+  },
+  "PurchaseQuotes": {
+    "value": "خریداری کے اقتباسات",
+    "note": "Purchase Quotes → \"خریداری کے اقتباسات\": reads as \"excerpts\"."
+  },
+  "RealizedInvestmentGainsLosses": {
+    "value": "سرمایہ کاری پر سرمایہ کی حاصل",
+    "note": "Drops \"realized\" and the losses."
+  },
+  "ReceivedIn": {
+    "value": "موصول ہوئے",
+    "note": "Received in → \"موصول ہوئے\": reads as \"received\", loses the account."
+  },
+  "ReorderPoint": {
+    "value": "دوبارہ ترتیب دینے کا نقطہ",
+    "note": "Reorder point → \"دوبارہ ترتیب دینے کا نقطہ\": reads as \"re-arranging point\"."
+  },
+  "Reports": {
+    "value": "کھاتوں کی خبریں",
+    "note": "Reports → \"کھاتوں کی خبریں\": reads as \"news of the accounts\"."
+  },
+  "Retained_earnings": {
+    "value": "مقررہ آمدنی",
+    "note": "Reads as \"fixed income\". Suggested: «محفوظ شدہ منافع»."
+  },
+  "Statement": {
+    "value": "گوشوارہ/سٹیٹمنٹ",
+    "note": "Two alternatives with a slash in one label."
+  },
+  "Suppliers": {
+    "value": "سپلائر/فراہم کنندہ",
+    "note": "Two alternatives with a slash in one label."
+  },
+  "Suspense": {
+    "value": "نامعلوم",
+    "note": "Suspense → \"نامعلوم\": reads as \"unknown\"."
+  },
+  "TaxPayable": {
+    "value": "ٹیکس/محصول واجب الادا",
+    "note": "Two alternatives with a slash in one label."
+  },
+  "TaxableSalesPerCustomer": {
+    "value": "گاہک فی سیلز ٹیکس",
+    "note": "\"customer per sales tax\": unintelligible."
+  },
+  "Uninvoiced": {
+    "value": "بلا مقابلہ۔",
+    "note": "Reads as \"unopposed\", with a full stop."
+  },
+  "Until": {
+    "value": "جبتک‏",
+    "note": "Until → \"جبتک‏\": Stray characters."
+  },
+  "UntilFurtherNotice": {
+    "value": "مزید اطلاع کے تک",
+    "note": "Until further notice → \"مزید اطلاع کے تک\": Grammar."
+  },
+  "Update": {
+    "value": "تازہ کریں",
+    "note": "Update → \"تازہ کریں\": reads as \"refresh\"."
+  },
+  "WeightedAverageCost": {
+    "value": "اوست کی اوسط لاگت",
+    "note": "Reads as «قابل بل کھرچ - لاگت»."
+  },
+  "WithholdingTaxReceipts": {
+    "value": "محفوظ کردہ ٹیکس کی رسیدیں",
+    "note": "Withholding Tax Receipts → \"محفوظ کردہ ٹیکس کی رسیدیں\": reads as \"saved tax\"."
+  },
+  "WrittenOff": {
+    "value": "لکھا ہوا",
+    "note": "Written-off → \"لکھا ہوا\": reads as \"written\"."
   }
 }

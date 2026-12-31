@@ -1,14 +1,218 @@
 {
+  "AcquisitionCost": {
+    "value": "Konbinezon Pri",
+    "note": "Acquisition cost → \"Konbinezon Pri\": reads as \"price combination\"."
+  },
   "AdjustedClosingBalanceAsPerBank": {
     "value": "Balans fèmenaj ki ajiste selon deklarasyon bank la",
     "note": "\"Deklarasyon bank\" reads as a declaration, not a bank statement."
+  },
+  "Alias": {
+    "value": "Non lòt",
+    "note": "Alias → \"Non lòt\": Word-for-word."
+  },
+  "AnyAmount": {
+    "value": "Nenpòt ki kantite",
+    "note": "\"kantite\" is a quantity, not a money amount."
+  },
+  "Attachment": {
+    "value": "P'jwenti",
+    "note": "Attachment → \"P'jwenti\": garbled."
+  },
+  "Attachments": {
+    "value": "Pwosesis",
+    "note": "Attachments → \"Pwosesis\": means \"process\"."
+  },
+  "BillOfMaterials": {
+    "value": "Fakti materyo",
+    "note": "\"fakti\" is an invoice. Suggested: \"Lis materyo\"."
+  },
+  "BillableTimeSummary": {
+    "value": "Resime Tan Peye a",
+    "note": "Billable Time Summary → \"Resime Tan Peye a\": reads as \"paid time\"."
+  },
+  "Cleared": {
+    "value": "Mete a zero",
+    "note": "Cleared → \"Mete a zero\": reads as \"set to zero\"."
+  },
+  "ClearedBalance": {
+    "value": "Balans ki klere",
+    "note": "Cleared balance → \"Balans ki klere\": reads as \"balance that shines\"."
+  },
+  "ComingDue": {
+    "value": "Aprèch rive",
+    "note": "Coming due → \"Aprèch rive\": not understandable."
+  },
+  "ConsiderationReceived": {
+    "value": "Konsiderasyon resevwa",
+    "note": "Consideration received → \"Konsiderasyon resevwa\": Word-for-word."
+  },
+  "ControlAccounts": {
+    "value": "Kont Kont",
+    "note": "Reads as \"account account\"; the singular is correctly \"Kont Kontwòl\"."
+  },
+  "DepreciationRate": {
+    "value": "Frekan depresyasyon",
+    "note": "Depreciation rate → \"Frekan depresyasyon\": reads as \"frequency\"."
+  },
+  "Drawings": {
+    "value": "Desen",
+    "note": "Drawings → \"Desen\": A picture. Suggested: \"Prelèvman\"."
+  },
+  "DueDate": {
+    "value": "Dat pèman",
+    "note": "Reads as \"payment date\" (Days to Due Date → \"Jou rive nan Dat Limit\")."
+  },
+  "Earnings": {
+    "value": "Benefis",
+    "note": "Earnings → \"Benefis\": means profit."
+  },
+  "FormDefaults": {
+    "value": "Fòm Defo",
+    "note": "Form Defaults → \"Fòm Defo\": \"defo\" means defect."
+  },
+  "FreightIn": {
+    "value": "frèt",
+    "note": "Freight-in → \"frèt\": means \"cold\", lower case."
+  },
+  "General_ledger": {
+    "value": "Jounal jeneral",
+    "note": "General Ledger Transactions → \"Tranzaksyon Jounal Jeneral\": means \"general journal\". Suggested: \"Gran liv\"."
+  },
+  "GroupsToCollapse": {
+    "value": "Gwoup yo pou efondre",
+    "note": "Collapse as in fall down."
+  },
+  "Growth": {
+    "value": "Kwòs",
+    "note": "Growth → \"Kwòs\": not words."
+  },
+  "HasGroupBy": {
+    "value": "Gwoup pa…",
+    "note": "Where / Order by / Group by → \"Kote…\" / \"Òd pa…\" / \"Gwoup pa…\": Word-for-word."
+  },
+  "HasOrderBy": {
+    "value": "Òd pa…",
+    "note": "Where / Order by / Group by → \"Kote…\" / \"Òd pa…\" / \"Gwoup pa…\": Word-for-word."
+  },
+  "HasWhere": {
+    "value": "Kote…",
+    "note": "Where / Order by / Group by → \"Kote…\" / \"Òd pa…\" / \"Gwoup pa…\": Word-for-word."
+  },
+  "HideTotalAmount": {
+    "value": "Kache kantite total la",
+    "note": "\"kantite\" is a quantity, not a money amount."
+  },
+  "Impersonate": {
+    "value": "Impersonifikasyon",
+    "note": "Impersonate → \"Impersonifikasyon\": not words."
+  },
+  "InCloud": {
+    "value": "Nan Kòd",
+    "note": "In Cloud → \"Nan Kòd\": reads as \"in code\"."
+  },
+  "InventoryUnitCosts": {
+    "value": "Pri mwayen envantè",
+    "note": "Inventory Unit Costs → \"Pri mwayen envantè\": reads as \"average price\"."
+  },
+  "InvoiceAmount": {
+    "value": "Kantite Fakti",
+    "note": "\"kantite\" is a quantity, not a money amount."
+  },
+  "NewInventoryUnitCost": {
+    "value": "Nou pri inite envantè",
+    "note": "\"nou\" means \"we\", not \"new\"."
+  },
+  "NewPayment": {
+    "value": "Peman Nou",
+    "note": "New Payment → \"Peman Nou\": reads as \"our payment\"."
+  },
+  "NewSalesInvoice": {
+    "value": "Nou fakti Vant",
+    "note": "\"nou\" means \"we\", not \"new\"."
   },
   "NoTax": {
     "value": "No taks",
     "note": "Still partly English (\"No\")."
   },
+  "ObscureModeIsOnFinancialFiguresAreConcealed": {
+    "value": "Mòd obliye a sou. Chif finansye yo kache.",
+    "note": "\"obliye\" means forget; the mode itself is \"Mòd Òbskir\"."
+  },
+  "OrderAmount": {
+    "value": "Kantite Lòd",
+    "note": "\"kantite\" is a quantity, not a money amount."
+  },
+  "OutOfBalance": {
+    "value": "Soti nan balans",
+    "note": "Out of balance → \"Soti nan balans\": Word-for-word."
+  },
+  "PaidInFull": {
+    "value": "Peye kontan",
+    "note": "Paid in full → \"Peye kontan\": means \"paid in cash\"."
+  },
+  "PartiallyInvoiced": {
+    "value": "Pa fè fakti pafè",
+    "note": "Reads \"do not make a perfect invoice\"."
+  },
+  "PurchaseQuotes": {
+    "value": "Sòmasyon Acha",
+    "note": "\"sòmasyon\" is a legal summons; singular Purchase Quote → \"Soumisyon Achat\"."
+  },
+  "QtyToDeliver": {
+    "value": "Kte a delivre",
+    "note": "Qty to deliver → \"Kte a delivre\": \"delivre\" means set free."
+  },
+  "RealizedCurrencyGainsAndLosses": {
+    "value": "Reyalize Gayan ak Pèt Lajan",
+    "note": "Realized Currency Gains and Losses → \"Reyalize Gayan ak Pèt Lajan\": reads as \"winner\"."
+  },
+  "RealizedGain": {
+    "value": "Grenn Realize",
+    "note": "Realized Gain → \"Grenn Realize\": reads as \"grain\"."
+  },
+  "RealizedInvestmentGainsLosses": {
+    "value": "Pwofi kapital sou envestisman",
+    "note": "Realized investment gains (losses) → \"Pwofi kapital sou envestisman\": drops \"realized\" and \"(losses)\"."
+  },
+  "RequestForQuotation": {
+    "value": "Demann pou sitasyon",
+    "note": "Reads as \"citation\". Sales Quote is \"Pwofòma Vant\"."
+  },
   "Reset": {
     "value": "Reyajiste",
     "note": "Doubtful word for \"reset\"; it also blocks translating the password-reset labels."
+  },
+  "ReverseCharged": {
+    "value": "Chaje envèse",
+    "note": "Reverse charged → \"Chaje envèse\": Word-for-word."
+  },
+  "RevisedProfit": {
+    "value": "Revize pwofi",
+    "note": "Revised profit → \"Revize pwofi\": Word-for-word."
+  },
+  "RoundDecimals": {
+    "value": "Ranpli desimal yo",
+    "note": "Round decimals → \"Ranpli desimal yo\": reads as \"fill the decimals\"."
+  },
+  "StartingExchangeRate": {
+    "value": "Tan ta oksenn",
+    "note": "Starting exchange rate → \"Tan ta oksenn\": nonsense."
+  },
+  "TaxAmount": {
+    "value": "Kantite taks",
+    "note": "\"kantite\" is a quantity, not a money amount."
+  },
+  "TotalRate": {
+    "value": "Pase atravè (100%)",
+    "note": "Pass-through (100%) → \"Pase atravè (100%)\": Word-for-word."
+  },
+  "UnitCost": {
+    "value": "Pri sak",
+    "note": "Unit cost → \"Pri sak\": unintelligible. Suggested: \"Kou inite\"."
+  },
+  "Vacuum": {
+    "value": "Vakman",
+    "note": "Vacuum → \"Vakman\": not words."
   }
 }

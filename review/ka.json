@@ -1,4 +1,8 @@
 {
+  "AccountingMethod": {
+    "value": "არიგისტიკური მეთოდი",
+    "note": "Accounting method → \"არიგისტიკური მეთოდი\": not a word."
+  },
   "AccumulatedDepreciation": {
     "value": "დეპრეციაციის დაგროვება",
     "note": "Depreciation is worded differently in almost every label, and several are not accounting terms (one says \"discount\")."
@@ -7,13 +11,77 @@
     "value": "გასაუმჯობესებლად წმინდა მოგება (წაგება) და წმინდა ნაღდი ფულის საქმიანი საქმიანობებიდან",
     "note": "Does not use the word for reconciliation that the bank reconciliation labels use; some look wrong."
   },
+  "AgedPayables": {
+    "value": "ვადაგასული გადასახდელი თანხები",
+    "note": "Aged Receivables / Aged Payables → \"ვადაგასული მისაღები თანხები\" / \"ვადაგასული გადასახდელი თანხები\": Reads as \"overdue\", not aged."
+  },
+  "AgedReceivables": {
+    "value": "ვადაგასული მისაღები თანხები",
+    "note": "Aged Receivables / Aged Payables → \"ვადაგასული მისაღები თანხები\" / \"ვადაგასული გადასახდელი თანხები\": Reads as \"overdue\", not aged."
+  },
+  "AmountToPay": {
+    "value": "გადასახადი თანხა",
+    "note": "Amount to pay → \"გადასახადი თანხა\": reads \"tax amount\"."
+  },
+  "AmountsAreTaxExclusive": {
+    "value": "თანხები არის ბაჟის გარეშე",
+    "note": "Amounts are tax exclusive → \"თანხები არის ბაჟის გარეშე\": customs duty."
+  },
+  "AmountsIncludeTax": {
+    "value": "თანხები შეიცავს საშემოსავლოს",
+    "note": "Amounts are tax inclusive → \"თანხები შეიცავს საშემოსავლოს\": income tax."
+  },
+  "BalanceDue": {
+    "value": "შემოსავლის დაგეგმილი თარიღი",
+    "note": "Balance due → \"შემოსავლის დაგეგმილი თარიღი\": reads as \"planned date of income\"."
+  },
+  "Bank_charges": {
+    "value": "საბანკო გადასახადები",
+    "note": "Bank charges → \"საბანკო გადასახადები\": reads as \"bank taxes\"."
+  },
+  "BookValue": {
+    "value": "საარიშო მნიშვნელობა",
+    "note": "Book value → \"საარიშო მნიშვნელობა\": not a word."
+  },
+  "By": {
+    "value": "მიერ",
+    "note": "By → \"მიერ\": the agent \"by\"."
+  },
+  "ChartOfAccounts": {
+    "value": "ანგარიშების ცხრილი",
+    "note": "Reads as \"table of accounts\"; usual \"ანგარიშთა გეგმა\"."
+  },
+  "Cleared": {
+    "value": "გასუფთავებული",
+    "note": "Cleared → \"გასუფთავებული\": reads as \"cleaned\"."
+  },
+  "ClearedBalance": {
+    "value": "წმინდური ბალანსი",
+    "note": "Cleared balance → \"წმინდური ბალანსი\": Not Georgian words."
+  },
+  "ComingDue": {
+    "value": "მოიყვანება დრო",
+    "note": "Coming due → \"მოიყვანება დრო\": Not Georgian words."
+  },
   "ControlAccountForFixedAssetsAccumulatedDepreciation": {
     "value": "საკონტროლო ანგარიში - დაჯამში ჩამოყრა",
     "note": "Depreciation is worded differently in almost every label, and several are not accounting terms (one says \"discount\")."
   },
+  "CopyTo": {
+    "value": "კოპირება",
+    "note": "Copy to → \"კოპირება\": just \"copy\"."
+  },
+  "CurrencyGainsLosses": {
+    "value": "უცხოული ვალუტის მოგება (წაგება)",
+    "note": "Foreign exchange gains (losses) → \"უცხოული ვალუტის მოგება (წაგება)\": typo for \"უცხოური\"."
+  },
   "CustomDepreciationExpenseAccount": {
     "value": "მორგებული გაწყობის ხარჯების ანგარიში",
     "note": "Depreciation is worded differently in almost every label, and several are not accounting terms (one says \"discount\")."
+  },
+  "Deductions": {
+    "value": "გამოკლებები",
+    "note": "Deductions → \"გამოკლებები\": arithmetic subtraction; payroll: \"დაქვითვები\"."
   },
   "Depreciation": {
     "value": "ამოწეულობა",
@@ -31,6 +99,10 @@
     "value": "ფაზობის განაკვეთი",
     "note": "Depreciation is worded differently in almost every label, and several are not accounting terms (one says \"discount\")."
   },
+  "Discrepancy": {
+    "value": "განხილვა",
+    "note": "Discrepancy → \"განხილვა\": reads as \"discussion\"."
+  },
   "DisposalDate": {
     "value": "მიერის თარიღი",
     "note": "Doubtful wording for the disposal of an asset."
@@ -39,9 +111,33 @@
     "value": "აქტივების წაშლა",
     "note": "Doubtful wording for the disposal of an asset."
   },
+  "Disposed": {
+    "value": "გაყიდულია",
+    "note": "Disposed → \"გაყიდულია\": reads as \"sold\"."
+  },
+  "DisposedFixedAsset": {
+    "value": "გადაცემული უძრავი აქტივი",
+    "note": "Disposed fixed asset → \"გადაცემული უძრავი აქტივი\": reads as \"transferred immovable asset\"."
+  },
+  "EmployeeClearingAccount": {
+    "value": "თანხმომარიცხავის ანგარიში",
+    "note": "Employee clearing account → \"თანხმომარიცხავის ანგარიში\": not a word."
+  },
+  "EnforceMultifactorAuthentication": {
+    "value": "მრავალფაქტორიანი ავტენტიფიკაციის ძალიანად განხორციელება",
+    "note": "Enforce multi-factor authentication → \"მრავალფაქტორიანი ავტენტიფიკაციის ძალიანად განხორციელება\": garbled."
+  },
+  "EveryMonth": {
+    "value": "ყოველთვის",
+    "note": "Every month → \"ყოველთვის\": reads as \"always\"."
+  },
   "FixedAssetDisposal": {
     "value": "ფიქსირებული აქტივების გადაყიდვა",
     "note": "Doubtful wording for the disposal of an asset."
+  },
+  "FixedAssets": {
+    "value": "ფიქსირებული აქტივები",
+    "note": "Fixed Assets → \"ფიქსირებული აქტივები\": usual \"ძირითადი საშუალებები\"."
   },
   "FixedAssetsAccumulatedDepreciation": {
     "value": "ფიქსირებული აქტივები, დაწეული ამოწურვა",
@@ -55,13 +151,93 @@
     "value": "ფიქსირებული აქტივები - ამოწურვა",
     "note": "Depreciation is worded differently in almost every label, and several are not accounting terms (one says \"discount\")."
   },
+  "FreightIn": {
+    "value": "ამანათის მიწოდება",
+    "note": "Freight-in → \"ამანათის მიწოდება\": reads as \"parcel delivery\"."
+  },
+  "Impersonate": {
+    "value": "შეჯვეში",
+    "note": "Impersonate → \"შეჯვეში\": Not Georgian words."
+  },
+  "InventoryCostCorrection": {
+    "value": "საპატიო ხარჯები ინვენტარისთვის",
+    "note": "Inventory Cost Correction → \"საპატიო ხარჯები ინვენტარისთვის\": reads as \"honourable expenses for inventory\"."
+  },
+  "InventoryValueSummary": {
+    "value": "ინვენტარის მნიშვნელობის რეზიუმე",
+    "note": "Inventory Value Summary → \"ინვენტარის მნიშვნელობის რეზიუმე\": reads as \"meaning\"."
+  },
   "LastBankReconciliation": {
     "value": "ბოლო ბანკის შეთანხმება",
     "note": "Does not use the word for reconciliation that the bank reconciliation labels use; some look wrong."
   },
+  "Layout": {
+    "value": "გეგმა",
+    "note": "Layout → \"გეგმა\": reads as \"plan\"."
+  },
+  "Manual": {
+    "value": "ხელოვნური",
+    "note": "Manual → \"ხელოვნური\": reads as \"artificial\"."
+  },
+  "MultipleRates": {
+    "value": "მრავალფეროვანი კურსები",
+    "note": "Multiple rates → \"მრავალფეროვანი კურსები\": reads as \"varied courses\"."
+  },
+  "NegativeInventoryClearing": {
+    "value": "უარყოფითი ინვენტარის გასაწმენდის",
+    "note": "Negative inventory clearing → \"უარყოფითი ინვენტარის გასაწმენდის\": hanging genitive, \"cleaning\"."
+  },
+  "NewFooter": {
+    "value": "ახალი სარკისკუკი",
+    "note": "New Footer → \"ახალი სარკისკუკი\": Not Georgian words."
+  },
   "NotReconciled": {
     "value": "არ არის შეთანხმებული",
     "note": "Does not use the word for reconciliation that the bank reconciliation labels use; some look wrong."
+  },
+  "ObscureMode": {
+    "value": "ბუნებრივი რეჟიმი",
+    "note": "Obscure Mode → \"ბუნებრივი რეჟიმი\": reads as \"natural mode\"."
+  },
+  "Overdue": {
+    "value": "გავადგინებული",
+    "note": "Overdue → \"გავადგინებული\": Not Georgian words."
+  },
+  "Pending": {
+    "value": "მილისმყოფი",
+    "note": "Pending → \"მილისმყოფი\": Not Georgian words."
+  },
+  "PendingWithdrawals": {
+    "value": "გადმორიტყუებაზე მლიშვნელოვანი",
+    "note": "Pending withdrawals → \"გადმორიტყუებაზე მლიშვნელოვანი\": Not Georgian words."
+  },
+  "QtyDesired": {
+    "value": "სურვილისამებრი რაოდენობა",
+    "note": "Qty desired → \"სურვილისამებრი რაოდენობა\": reads as \"optional quantity\"."
+  },
+  "QtyOwned": {
+    "value": "რაოდენობათა მართვა",
+    "note": "Qty owned → \"რაოდენობათა მართვა\": reads as \"quantity management\"."
+  },
+  "QtyToBeAvailable": {
+    "value": "რაოდენობას უნდა იყოს ხელმისაწვდომი",
+    "note": "Qty to be available → \"რაოდენობას უნდა იყოს ხელმისაწვდომი\": ungrammatical."
+  },
+  "QtyToDeliver": {
+    "value": "სატრიალო რაოდენობა",
+    "note": "Qty to deliver → \"სატრიალო რაოდენობა\": reads as \"rotating quantity\"."
+  },
+  "QtyToReceive": {
+    "value": "რაოდენობა რომელიც უნდა მიიღოთ",
+    "note": "Qty to receive → \"რაოდენობა რომელიც უნდა მიიღოთ\": A clause."
+  },
+  "Rate": {
+    "value": "ტარიფი",
+    "note": "Rate → \"ტარიფი\": reads as \"tariff\"."
+  },
+  "RealizedGain": {
+    "value": "გა",
+    "note": "Realized Gain → \"გა\": truncated to two letters."
   },
   "RecalculatedDepreciation": {
     "value": "გადათვლილი ფასდაკლება",
@@ -75,8 +251,72 @@
     "value": "შესაათება",
     "note": "Does not use the word for reconciliation that the bank reconciliation labels use; some look wrong."
   },
+  "Reference": {
+    "value": "დიკუმენტი",
+    "note": "Reference → \"დიკუმენტი\": typo, and means \"document\"."
+  },
+  "RemoveBusiness": {
+    "value": "აუცილებლად წაშლეთ ბიზნესი",
+    "note": "Reads as \"be sure to delete the business\"."
+  },
+  "Reset": {
+    "value": "გადატვირთვა",
+    "note": "Reset → \"გადატვირთვა\": reads as \"reload\"."
+  },
+  "Retained_earnings": {
+    "value": "დარჩენილი შემოსავალი",
+    "note": "Reads as \"remaining income\"; usual \"გაუნაწილებელი მოგება\"."
+  },
+  "ReverseCharged": {
+    "value": "გაუქმებული მოსაკრებელი",
+    "note": "Reverse charged → \"გაუქმებული მოსაკრებელი\": reads as \"cancelled fee\"."
+  },
+  "Suspense": {
+    "value": "დროებითი",
+    "note": "Suspense → \"დროებითი\": A bare adjective."
+  },
+  "TaxCode": {
+    "value": "საშემოსავლო კოდი",
+    "note": "Reads as \"income (tax) code\", while Tax Codes → \"საგადასახადო კოდები\"."
+  },
+  "TaxPayable": {
+    "value": "გადასახადი გადასახული",
+    "note": "Tax payable → \"გადასახადი გადასახული\": ungrammatical. Suggested: \"გადასახდელი გადასახადი\"."
+  },
+  "TaxRate": {
+    "value": "საშუალო საშემოსავლო განაკვეთი",
+    "note": "Tax rate → \"საშუალო საშემოსავლო განაკვეთი\": reads as \"average income tax rate\"."
+  },
+  "TaxTransactions": {
+    "value": "საგადაგობრივი ტრანზაქციები",
+    "note": "Tax Transactions → \"საგადაგობრივი ტრანზაქციები\": not a word."
+  },
+  "Timestamp": {
+    "value": "დროიშვის ნიშანი",
+    "note": "Timestamp → \"დროიშვის ნიშანი\": Not Georgian words."
+  },
   "Total": {
     "value": "სრული",
     "note": "Means \"full\" or \"complete\", not a total."
+  },
+  "Unbalanced": {
+    "value": "დაუბერწარბებელი",
+    "note": "Unbalanced → \"დაუბერწარბებელი\": Not Georgian words."
+  },
+  "Uninvoiced": {
+    "value": "ანიჭებული არ არის",
+    "note": "Uninvoiced → \"ანიჭებული არ არის\": reads as \"not assigned\"."
+  },
+  "Until": {
+    "value": "მდე",
+    "note": "Until → \"მდე\": A bare suffix."
+  },
+  "WeightedAverageCost": {
+    "value": "გაწონასწორებული საშუალო ღირებულება",
+    "note": "Weighted average cost → \"გაწონასწორებული საშუალო ღირებულება\": reads as \"balanced\"."
+  },
+  "WrittenOff": {
+    "value": "დაწერილია",
+    "note": "Written-off → \"დაწერილია\": reads as \"is written\"."
   }
 }

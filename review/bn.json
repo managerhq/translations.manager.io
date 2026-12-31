@@ -1,19 +1,171 @@
 {
+  "AccrualBasis": {
+    "value": "অগ্রিম ভিত্তিক",
+    "note": "Accrual basis → \"অগ্রিম ভিত্তিক\": reads as \"advance basis\". Suggested: \"বকেয়া ভিত্তিক\"."
+  },
+  "Active": {
+    "value": "কর্মক্ষম",
+    "note": "Active → \"কর্মক্ষম\": able to work."
+  },
+  "ActualBalance": {
+    "value": "প্রকৃত হিসাব",
+    "note": "Actual balance → \"প্রকৃত হিসাব\": reads as \"actual account\"."
+  },
+  "Address": {
+    "value": "ঠিকানা:",
+    "note": "Address → \"ঠিকানা:\": with a colon."
+  },
+  "Amortization": {
+    "value": "এমোটাইজেশন",
+    "note": "Amortization → \"এমোটাইজেশন\": Spelling."
+  },
+  "AmountToPay": {
+    "value": "পরিশোধিত টাকা",
+    "note": "Reads as \"amount paid\", the opposite. Suggested: \"পরিশোধযোগ্য পরিমাণ\"."
+  },
+  "Backup": {
+    "value": "ব্যাকাপ রাখুন",
+    "note": "Backup → \"ব্যাকাপ রাখুন\": Spelling."
+  },
   "BankReconciliationStatement": {
     "value": "ব্যাংক সমন্বয় বিবরনী",
     "note": "Misspelling: \"বিবরনী\" should be \"বিবরণী\"."
+  },
+  "Business": {
+    "value": "ব্যাবসা",
+    "note": "Business → \"ব্যাবসা\": Spelling."
+  },
+  "CapitalAccounts": {
+    "value": "মুলধন হিসাব",
+    "note": "Capital Accounts → \"মুলধন হিসাব\": Spelling."
+  },
+  "Cleared": {
+    "value": "পরিষ্কৃত",
+    "note": "Cleared → \"পরিষ্কৃত\": cleaned."
   },
   "ClosingBalanceAsPerBank": {
     "value": "ব্যাংক বিবরনী অনুযায়ী সমাপনী স্থিতি",
     "note": "Misspelling: \"বিবরনী\" should be \"বিবরণী\"."
   },
+  "ComingDue": {
+    "value": "কারণে আসছে",
+    "note": "Coming due → \"কারণে আসছে\": reads as \"coming because of\", nonsense."
+  },
+  "ConsiderationReceived": {
+    "value": "বিবেচনা গৃহীত",
+    "note": "Consideration as deliberation. Suggested: \"প্রাপ্ত মূল্য\"."
+  },
+  "CopyTo": {
+    "value": "অনুলিপি",
+    "note": "Copy to → \"অনুলিপি\": Truncated."
+  },
+  "Copy_to_clipboard": {
+    "value": "ক্লিপবোর্ড থেকে অনুলিপি করুন",
+    "note": "Reads as \"copy from the clipboard\". Suggested: \"ক্লিপবোর্ডে অনুলিপি করুন\"."
+  },
+  "CorruptDatabase": {
+    "value": "দুর্নীতিগ্রস্ত ডেটাবেস",
+    "note": "Corrupt in the bribery sense."
+  },
+  "CustomAccess": {
+    "value": "কাস্টম এক্সেক্স",
+    "note": "Custom access → \"কাস্টম এক্সেক্স\": Spelling."
+  },
+  "Customer": {
+    "value": "ক্রেতার নাম",
+    "note": "\"customer's name\" / \"supplier's name\"."
+  },
+  "CustomerPortals": {
+    "value": "নতুন গ্রাহক পোর্টাল",
+    "note": "The tab names say \"New ...\"."
+  },
+  "DaysOverdue": {
+    "value": "দিন অতিবাহিত",
+    "note": "Days overdue → \"দিন অতিবাহিত\": reads as \"days elapsed\"."
+  },
+  "DeliveryDate": {
+    "value": "প্রদানের তারিখ",
+    "note": "Delivery date → \"প্রদানের তারিখ\": reads as \"payment date\"."
+  },
+  "Disposed": {
+    "value": "ধ্বংস",
+    "note": "Destroyed; wrong when the asset is sold."
+  },
+  "DueDate": {
+    "value": "নির্দিষ্ট তারিখ",
+    "note": "Due date → \"নির্দিষ্ট তারিখ\": reads as \"specified date\"."
+  },
   "ExpenseClaimPayers": {
     "value": "ব্যয় দাবিগুলির সংক্ষিপ্ত বিবরনী",
     "note": "Misspelling: \"বিবরনী\" should be \"বিবরণী\"."
   },
+  "FindAndRecode": {
+    "value": "সন্ধান করুন এবং সংরক্ষন করুন",
+    "note": "Find & recode → \"সন্ধান করুন এবং সংরক্ষন করুন\": reads as \"find and save\"."
+  },
+  "FinishedInventoryItem": {
+    "value": "ফিনিশড আইতেম",
+    "note": "Finished item → \"ফিনিশড আইতেম\": Spelling."
+  },
+  "ForTaxPurposesThisIs": {
+    "value": "ট্যাক্স এর উদ্দেশ্য",
+    "note": "For tax purposes, this is → \"ট্যাক্স এর উদ্দেশ্য\": Truncated."
+  },
+  "FormDefaults": {
+    "value": "ডিফল্ট ফর্ম",
+    "note": "Form Defaults → \"ডিফল্ট ফর্ম\": reads as \"default form\"."
+  },
+  "GeneralLedgerTransactions": {
+    "value": "জেনারেল লেজার লেনদে্ন",
+    "note": "General Ledger Transactions → \"জেনারেল লেজার লেনদে্ন\": Spelling."
+  },
   "IntangibleAssetSummary": {
     "value": "অস্পর্শনীয়সম্পত্তির সংক্ষিপ্ত বিবরনী",
     "note": "Misspelling: \"বিবরনী\" should be \"বিবরণী\"."
+  },
+  "InterAccountTransfers": {
+    "value": "আন্তঃ হিসেবে স্থানান্তর সমুহ",
+    "note": "Inter Account Transfers → \"আন্তঃ হিসেবে স্থানান্তর সমুহ\": Spelling."
+  },
+  "InterdivisionalLoan": {
+    "value": "ব্যাক্তিগত ঋণ",
+    "note": "Reads as \"personal loan\", and misspelt. Suggested: \"আন্তঃবিভাগীয় ঋণ\"."
+  },
+  "InventoryOnHand": {
+    "value": "সমাপনি মজুদ পণ্য",
+    "note": "Inventory on hand → \"সমাপনি মজুদ পণ্য\": closing stock."
+  },
+  "InventoryValueSummary": {
+    "value": "ইনভেন্টরি মূল্যের",
+    "note": "Inventory Value Summary → \"ইনভেন্টরি মূল্যের\": Truncated."
+  },
+  "IssueDate": {
+    "value": "ইস্যু্র তারিখ",
+    "note": "Issue date → \"ইস্যু্র তারিখ\": Spelling."
+  },
+  "LockDate": {
+    "value": "লাক ডেট",
+    "note": "Lock Date → \"লাক ডেট\": Spelling."
+  },
+  "NewAttachment": {
+    "value": "নতুন সুংযুক্তি",
+    "note": "New Attachment → \"নতুন সুংযুক্তি\": Spelling."
+  },
+  "NewLatePaymentFee": {
+    "value": "নতুন পরিশোধের ফী",
+    "note": "New Late Payment Fee → \"নতুন পরিশোধের ফী\": Truncated: drops \"late\"."
+  },
+  "Overdue": {
+    "value": "পরিশোধসময়াতীত",
+    "note": "Overdue → \"পরিশোধসময়াতীত\": A coined word. Suggested: \"মেয়াদোত্তীর্ণ\"."
+  },
+  "PaidBy": {
+    "value": "প্রদত্ত",
+    "note": "Paid by → \"প্রদত্ত\": reads as \"given\"."
+  },
+  "Payee": {
+    "value": "পাওনাদার",
+    "note": "Payee → \"পাওনাদার\": creditor."
   },
   "Payslip": {
     "value": "মাসিক বেতন বিবরনী",
@@ -23,8 +175,72 @@
     "value": "সংক্ষিপ্ত মাসিক বিবরনী",
     "note": "Misspelling: \"বিবরনী\" should be \"বিবরণী\"."
   },
+  "ProductionOrders": {
+    "value": "নতুন উৎপাদন নির্দেশ",
+    "note": "The tab names say \"New ...\"."
+  },
+  "QtyOwned": {
+    "value": "পরিমান ওন্ড",
+    "note": "Spelling: English \"owned\" in Bengali letters."
+  },
+  "QtyToReceive": {
+    "value": "প্রাপ্ত পরিমাণ",
+    "note": "Reads as \"quantity received\", the opposite. Suggested: \"প্রাপ্য পরিমাণ\"."
+  },
+  "RealizedCurrencyGainsAndLosses": {
+    "value": "প্রাপ্ত মুদ্রার মুনাফা ও ক্ষতি",
+    "note": "Realized Currency Gains and Losses → \"প্রাপ্ত মুদ্রার মুনাফা ও ক্ষতি\": reads as \"received currency\"."
+  },
+  "RealizedInvestmentGainsLosses": {
+    "value": "বিনিয়োগে মূলধন লাভ",
+    "note": "Drops \"realized\" and the losses."
+  },
+  "ReceivedIn": {
+    "value": "প্রাপ্তি স্থল",
+    "note": "Received in → \"প্রাপ্তি স্থল\": reads as \"place of receipt\"."
+  },
+  "Rename": {
+    "value": "পুনঃনামকরণ করুণ",
+    "note": "Rename → \"পুনঃনামকরণ করুণ\": Spelling."
+  },
+  "ReorderPoint": {
+    "value": "পুনর্বিন্যাস বিন্দু",
+    "note": "Reads as \"rearrangement point\". Suggested: \"পুনরায় অর্ডারের সীমা\"."
+  },
+  "Retained_earnings": {
+    "value": "রিটেইন্ড আরনিং",
+    "note": "Retained earnings → \"রিটেইন্ড আরনিং\": Spelling."
+  },
+  "Rounding": {
+    "value": "সমান করুন",
+    "note": "Rounding → \"সমান করুন\": reads as \"make equal\"."
+  },
+  "SalesQuotes": {
+    "value": "বিক্রয় মূল্য",
+    "note": "Reads as \"sales price\", almost identical to Sales price → \"বিক্রয় মুল্য\". Sales Quote is \"বিক্রয় উদ্ধৃতি\", New Sales Quote → \"বিক্রয়ের নতুন বাজারদর\" (\"new market rate of sales\")."
+  },
+  "SettlementAmount": {
+    "value": "বিবরণী পরিমাণ",
+    "note": "Settlement amount → \"বিবরণী পরিমাণ\": reads as \"statement amount\". Suggested: \"নিষ্পত্তির পরিমাণ\"."
+  },
   "StatementBalance": {
     "value": "সমাপনী- বিবরনী অনুযায়ী",
     "note": "Misspelling: \"বিবরনী\" should be \"বিবরণী\"."
+  },
+  "SubgroupOf": {
+    "value": "সাব-গ্রুপ",
+    "note": "Subgroup of → \"সাব-গ্রুপ\": Truncated."
+  },
+  "Supplier": {
+    "value": "সরবরাহকারীর নাম",
+    "note": "\"customer's name\" / \"supplier's name\"."
+  },
+  "Users": {
+    "value": "ব্যাবহারকারী",
+    "note": "Users → \"ব্যাবহারকারী\": Spelling."
+  },
+  "ValidFor": {
+    "value": "বৈধ",
+    "note": "Valid for → \"বৈধ\": Truncated."
   }
 }

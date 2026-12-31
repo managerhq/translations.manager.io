@@ -1,7 +1,23 @@
 {
+  "AvailableCredit": {
+    "value": "verfügbares Guthaben",
+    "note": "A credit balance, not remaining credit limit; lower-case."
+  },
   "DateCustomFields": {
     "value": "Datumsfeld",
     "note": "Singular, but the label names a list of fields (plural in English)."
+  },
+  "Disposed": {
+    "value": "Disponiert",
+    "note": "Means \"scheduled\". Should be \"Abgegangen\" or \"Ausgeschieden\"."
+  },
+  "ExpenseClaimPayers": {
+    "value": "Spesenberechtigte",
+    "note": "Expense Claim Payers → \"Spesenberechtigte\": reads as \"those entitled to expenses\"."
+  },
+  "FixedTotal": {
+    "value": "Importierter Gesamtbetrag",
+    "note": "Fixed total → \"Importierter Gesamtbetrag\": means \"imported total\"."
   },
   "InvalidPassword": {
     "value": "Ungültiges Passwort",
@@ -10,6 +26,22 @@
   "NumberCustomFields": {
     "value": "Zahlenfeld",
     "note": "Singular, but the label names a list of fields (plural in English)."
+  },
+  "QtyDesired": {
+    "value": "Mindestbestand",
+    "note": "Qty desired → \"Mindestbestand\": reads as \"minimum stock\"."
+  },
+  "QtyOwned": {
+    "value": "Im Besitz",
+    "note": "Possession, not ownership. Suggested: \"Im Eigentum\"."
+  },
+  "ReorderPoint": {
+    "value": "Bestandsüberwachung",
+    "note": "Reorder point → \"Bestandsüberwachung\": reads as \"stock monitoring\"."
+  },
+  "SalesOrder": {
+    "value": "Auftragsbestätigung",
+    "note": "An order confirmation. Suggested: \"Auftrag\", \"Kundenauftrag\"."
   },
   "ShowPassword": {
     "value": "Passwort anzeigen",

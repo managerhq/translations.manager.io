@@ -1,4 +1,24 @@
 {
+  "AccumulatedDepreciation": {
+    "value": "Накапліваецца амартызацыя",
+    "note": "Verb phrases instead of names."
+  },
+  "AgedPayables": {
+    "value": "Пратэрмінаваная крэдыторская запазычанасць",
+    "note": "Aged Receivables / Aged Payables → \"Пратэрмінаваная дэбіторская запазычанасць\" / \"Пратэрмінаваная крэдыторская запазычанасць\": Reads as \"overdue\", not aged."
+  },
+  "AgedReceivables": {
+    "value": "Пратэрмінаваная дэбіторская запазычанасць",
+    "note": "Aged Receivables / Aged Payables → \"Пратэрмінаваная дэбіторская запазычанасць\" / \"Пратэрмінаваная крэдыторская запазычанасць\": Reads as \"overdue\", not aged."
+  },
+  "AlsoActsAsGoodsReceipt": {
+    "value": "Таксама дзейнічае як грашовы чэк",
+    "note": "Reads as \"also acts as a cash receipt\"."
+  },
+  "BalanceDue": {
+    "value": "Борг на початак перыяду",
+    "note": "Reads as \"debt at the start of the period\", with the Ukrainian word \"початак\"."
+  },
   "BankReconciliation": {
     "value": "Банкаўская праверка",
     "note": "Reconciliation is worded differently in almost every label, and some are not words for reconciliation at all."
@@ -7,9 +27,69 @@
     "value": "Банкаўскія сверкі",
     "note": "Reconciliation is worded differently in almost every label, and some are not words for reconciliation at all."
   },
+  "CapitalSubaccounts": {
+    "value": "Падлікавыя рахункі капіталу",
+    "note": "Capital subaccounts → \"Падлікавыя рахункі капіталу\": reads as \"counting accounts\"."
+  },
+  "Cleared": {
+    "value": "Разгледжанае",
+    "note": "Cleared → \"Разгледжанае\": reads as \"examined\"."
+  },
+  "ClearedBalance": {
+    "value": "Склікаваны баланс",
+    "note": "Cleared balance → \"Склікаваны баланс\": not a word."
+  },
+  "DecimalPlaces": {
+    "value": "Дзесятковыя месцы",
+    "note": "Decimal places → \"Дзесятковыя месцы\": literal."
+  },
+  "Disposed": {
+    "value": "Распараджаны",
+    "note": "Not a word for a disposed asset."
+  },
+  "DivisionExceptionReport": {
+    "value": "Аддзел адхіленчах звестак",
+    "note": "Division Exception Report → \"Аддзел адхіленчах звестак\": unintelligible."
+  },
+  "ExcludeFromCopyingOrCloning": {
+    "value": "Вылучыць з капіравання або клонавання",
+    "note": "\"вылучыць\" is \"select, single out\"."
+  },
   "ExcludeItemsWithNoMovement": {
     "value": "Выключыць пункты інвентарызацыі без руху",
     "note": "Awkward wording for \"inventory item\"; the family is inconsistent."
+  },
+  "FinishedInventoryItem": {
+    "value": "Скончаны пункт",
+    "note": "Finished item → \"Скончаны пункт\": reads as \"ended point\"."
+  },
+  "FixedTotal": {
+    "value": "Фіксаваны агульны",
+    "note": "Fixed total → \"Фіксаваны агульны\": adjectives with no noun."
+  },
+  "Fixed_assets_at_cost": {
+    "value": "Нерухомы маёнтак, па коштах",
+    "note": "Fixed assets, at cost → \"Нерухомы маёнтак, па коштах\": reads as \"real estate, at prices\"."
+  },
+  "FormDefaults": {
+    "value": "Формы па змаўчанні",
+    "note": "Form Defaults → \"Формы па змаўчанні\": reads as \"default forms\"."
+  },
+  "GoodsReceipts": {
+    "value": "Таварныя Паспарты",
+    "note": "Goods Receipts → \"Таварныя Паспарты\": reads as \"goods passports\"."
+  },
+  "Impersonate": {
+    "value": "Імітаваць",
+    "note": "Impersonate → \"Імітаваць\": literal."
+  },
+  "Income": {
+    "value": "Прыбытак",
+    "note": "Reads as \"profit\"; Profit itself → \"Прыбыць\", a Russianism."
+  },
+  "InterAccountTransfer": {
+    "value": "Пераклад паміж рахункамі",
+    "note": "\"пераклад\" is a translation between languages. Suggested: \"Перавод\"."
   },
   "InventoryItem": {
     "value": "Пункт інвентару",
@@ -19,6 +99,18 @@
     "value": "Асартымент",
     "note": "Means \"assortment\", not inventory items."
   },
+  "InvestmentMarketPrices": {
+    "value": "Інвестыцыйныя рынкі коштаў",
+    "note": "Investment Market Prices → \"Інвестыцыйныя рынкі коштаў\": reads as \"investment markets of prices\"."
+  },
+  "InvoiceAmount": {
+    "value": "Сума ў войску",
+    "note": "Invoice Amount → \"Сума ў войску\": reads as \"amount in the army\"."
+  },
+  "JournalEntry": {
+    "value": "Запіс у часопісе",
+    "note": "\"часопіс\" is a magazine. Usual: \"журнал\"."
+  },
   "LastBankReconciliation": {
     "value": "Апошняе банкаўскае узгоджванне",
     "note": "Reconciliation is worded differently in almost every label, and some are not words for reconciliation at all."
@@ -26,6 +118,14 @@
   "LastReconciliation": {
     "value": "Апошняя сверка",
     "note": "Reconciliation is worded differently in almost every label, and some are not words for reconciliation at all."
+  },
+  "Line": {
+    "value": "Лінія",
+    "note": "A drawn line; a document line is \"радок\"."
+  },
+  "Net": {
+    "value": "Чысты",
+    "note": "Net → \"Чысты\": reads as \"clean\"."
   },
   "NewBankReconciliation": {
     "value": "Новая банкаўская здакладчанне",
@@ -35,9 +135,57 @@
     "value": "Новы запасны артыкул",
     "note": "Reads as \"new spare article\"."
   },
+  "NewInventoryWriteOff": {
+    "value": "Новы спіс",
+    "note": "New Write-off → \"Новы спіс\": reads as \"new list\"."
+  },
+  "NewInvestment": {
+    "value": "Новы інвестыцыйны",
+    "note": "New Investment → \"Новы інвестыцыйны\": adjectives with no noun."
+  },
+  "NewPayslipItem": {
+    "value": "Новы элемент пачатковага ліста",
+    "note": "Reads as \"new item of the initial sheet\"."
+  },
+  "NewTotal": {
+    "value": "Новы агульны",
+    "note": "New Total → \"Новы агульны\": adjectives with no noun."
+  },
   "NotReconciled": {
     "value": "Не узгоджана",
     "note": "Reconciliation is worded differently in almost every label, and some are not words for reconciliation at all."
+  },
+  "Overdue": {
+    "value": "Працягнуты",
+    "note": "Overdue → \"Працягнуты\": reads as \"extended\"."
+  },
+  "PaidBy": {
+    "value": "Заплаціў",
+    "note": "Verb phrases instead of names."
+  },
+  "PayslipTotalsPerItemAndEmployee": {
+    "value": "Агульныя сумы па плацёжным ведаміцях на кожны пункт і праціўніка",
+    "note": "Reads as \"... per point and opponent\"."
+  },
+  "PendingWithdrawals": {
+    "value": "Чакаюць вывады грошай",
+    "note": "Verb phrases instead of names."
+  },
+  "QtyOnHand": {
+    "value": "Колькасць на руках",
+    "note": "Qty on hand → \"Колькасць на руках\": literally \"in the hands\"."
+  },
+  "QtyOnOrder": {
+    "value": "Колькасць на замовленне",
+    "note": "Qty on order → \"Колькасць на замовленне\": Ukrainian word."
+  },
+  "Quotes": {
+    "value": "Цытаты",
+    "note": "Quotes → \"Цытаты\": quotations from a text."
+  },
+  "Rate": {
+    "value": "Тарыф",
+    "note": "Rate → \"Тарыф\": reads as \"tariff\". Usual: \"Стаўка\"."
   },
   "Reconciled": {
     "value": "Складаныя",
@@ -47,8 +195,44 @@
     "value": "Звядзенне",
     "note": "Reconciliation is worded differently in almost every label, and some are not words for reconciliation at all."
   },
+  "Reference": {
+    "value": "Спасылка",
+    "note": "Reference → \"Спасылка\": A hyperlink."
+  },
+  "SalesOrders": {
+    "value": "Парадкі продажу",
+    "note": "Sales Orders → \"Парадкі продажу\": \"order\" as sequence."
+  },
+  "SalesQuotes": {
+    "value": "Планы продажаў",
+    "note": "Sales Quotes → \"Планы продажаў\": reads as \"sales plans\"."
+  },
+  "ShareOfProfit": {
+    "value": "Распаўсюджванне прыбытку",
+    "note": "Share of profit → \"Распаўсюджванне прыбытку\": reads as \"spreading of profit\"."
+  },
+  "SubgroupOf": {
+    "value": "Падгрупа ад",
+    "note": "Subgroup of → \"Падгрупа ад\": literal."
+  },
+  "TaxPayable": {
+    "value": "Падлежаць да аплаты падаткі",
+    "note": "Verb phrases instead of names."
+  },
   "TaxReconciliation": {
     "value": "Падлік падаткаў",
     "note": "Reconciliation is worded differently in almost every label, and some are not words for reconciliation at all."
+  },
+  "Timestamp": {
+    "value": "Часавы штэмп",
+    "note": "Timestamp → \"Часавы штэмп\": literal."
+  },
+  "TotalCost": {
+    "value": "Агульная каштоўнасць",
+    "note": "Total cost → \"Агульная каштоўнасць\": reads as \"total preciousness\"."
+  },
+  "UnitCost": {
+    "value": "Сабекошт",
+    "note": "Unit cost → \"Сабекошт\": drops \"unit\"."
   }
 }

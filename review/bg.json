@@ -1,6 +1,154 @@
 {
+  "AddNonInventoryCostIntoProduction": {
+    "value": "Добавете стойността на несъхраняваните стоки в производството",
+    "note": "Reads as \"add the value of goods not stored\"."
+  },
+  "AgedPayables": {
+    "value": "Просрочени задължения",
+    "note": "Aged Payables → \"Просрочени задължения\": overdue."
+  },
+  "AgedReceivables": {
+    "value": "Просрочени взимания",
+    "note": "Overdue, not aged, and misspelt (\"вземания\")."
+  },
+  "BatchCreate": {
+    "value": "Създаване на партида",
+    "note": "Batch Create → \"Създаване на партида\": A lot of goods."
+  },
+  "BillableExpense": {
+    "value": "Издръжка по сметка",
+    "note": "Billable expense → \"Издръжка по сметка\": reads as \"upkeep on account\"."
+  },
+  "BillableExpenses": {
+    "value": "Наплащащи се разходи",
+    "note": "Billable Expenses → \"Наплащащи се разходи\": not a word."
+  },
+  "By": {
+    "value": "От",
+    "note": "By → \"От\": reads as \"from\". Suggested: \"До\"."
+  },
+  "ClosingBalance": {
+    "value": "Затваряне на баланс",
+    "note": "Closing balance → \"Затваряне на баланс\": reads as \"closing of the balance\"."
+  },
+  "ConsiderationReceived": {
+    "value": "Получено възнаграждение",
+    "note": "Consideration received → \"Получено възнаграждение\": reads as \"remuneration\"."
+  },
+  "CostOfSales": {
+    "value": "Разходи за продажби",
+    "note": "Selling expenses. Suggested: \"Себестойност на продажбите\"."
+  },
+  "CurrencyGainsLosses": {
+    "value": "Печалби (загуби) от валутна търговия",
+    "note": "Reads as \"currency trading\". Suggested: \"... от курсови разлики\"."
+  },
+  "DateAndNumberFormat": {
+    "value": "Формат на дата и номера",
+    "note": "Date & Number Format → \"Формат на дата и номера\": \"номера\" are reference numbers."
+  },
+  "Deduction": {
+    "value": "Отстъпка",
+    "note": "A discount (Deductions → \"Удръжки\" is right). Contribution(s) → \"Принос\" / \"Приноси\": a contribution to a cause. Suggested: \"Вноска\" / \"Вноски\"."
+  },
+  "DepreciationRate": {
+    "value": "Стойност на амортизацията",
+    "note": "Depreciation rate → \"Стойност на амортизацията\": reads as \"amount of depreciation\"."
+  },
+  "DisposalDate": {
+    "value": "Дата на списване",
+    "note": "Date of disposal → \"Дата на списване\": Usual: \"отписан\", \"отписване\"."
+  },
+  "Disposed": {
+    "value": "Изхвърлен",
+    "note": "Disposed → \"Изхвърлен\": reads as \"thrown away\"."
+  },
+  "DisposedFixedAsset": {
+    "value": "Прибран дълготраен актив",
+    "note": "Disposed fixed asset → \"Прибран дълготраен актив\": reads as \"put away\"."
+  },
+  "Earnings": {
+    "value": "Печалби",
+    "note": "Earnings → \"Печалби\": profits. Suggested: \"Начисления\"."
+  },
+  "Email": {
+    "value": "е-Адрес",
+    "note": "Email → \"е-Адрес\": reads as \"e-address\"."
+  },
+  "EmployeeClearingAccount": {
+    "value": "Сметка за изчистване на служители",
+    "note": "Reads as \"account for cleaning employees\". Suggested: \"Разчети с персонала\"."
+  },
+  "FormDefaults": {
+    "value": "Формуляр по подразбиране",
+    "note": "Reads as \"default form\". Suggested: \"Стойности по подразбиране\"."
+  },
+  "General_ledger": {
+    "value": "Счетоводство",
+    "note": "General Ledger → \"Счетоводство\": reads as \"accounting\". Suggested: \"Главна книга\"."
+  },
+  "Import": {
+    "value": "Внос",
+    "note": "Import → \"Внос\": import of goods. Suggested: \"Импортирай\"."
+  },
+  "InventoryCost": {
+    "value": "Инвентар - стойност",
+    "note": "Inventory - cost → \"Инвентар - стойност\": reads as \"value\", should be \"себестойност\"."
+  },
+  "InventorySales": {
+    "value": "Инвентаризация - продажби",
+    "note": "\"инвентаризация\" is a stock count."
+  },
+  "InventoryWriteOff": {
+    "value": "Списък на съхраняваните стоки",
+    "note": "Inventory Write-off → \"Списък на съхраняваните стоки\": reads as \"list of stored goods\"."
+  },
+  "InventoryWriteOffs": {
+    "value": "Списание на запаси",
+    "note": "Inventory Write-offs → \"Списание на запаси\": \"списание\" is a magazine."
+  },
+  "Line": {
+    "value": "Линия",
+    "note": "A drawn line (Add line → \"Добави ред\")."
+  },
+  "NewBillableTime": {
+    "value": "Ново създадено работно време",
+    "note": "New Billable Time → \"Ново създадено работно време\": reads as \"newly created working time\"."
+  },
+  "NewFixedAsset": {
+    "value": "Нов имот",
+    "note": "New Fixed Asset → \"Нов имот\": reads as \"new real estate\"."
+  },
+  "NewPayslip": {
+    "value": "Нова Заплата",
+    "note": "New Payslip → \"Нова Заплата\": reads as \"new salary\"."
+  },
+  "Next": {
+    "value": "Следващ",
+    "note": "Next → \"Следващ\": reads as \"Напред\"."
+  },
+  "Payslip": {
+    "value": "Заплатена разписка",
+    "note": "Payslip → \"Заплатена разписка\": reads as \"paid receipt\"."
+  },
+  "PayslipSummary": {
+    "value": "Обобщение на заплатените заплати",
+    "note": "Suggested throughout: \"Фиш за заплата\", \"Фишове за заплати\"."
+  },
+  "RealizedInvestmentGainsLosses": {
+    "value": "Капиталова печалба от инвестиции",
+    "note": "Drops \"realized\" and the losses."
+  },
   "Reconciliation": {
     "value": "Съгласуване",
     "note": "Says \"съгласуване\" while the bank reconciliation labels now say \"равнение\"."
+  },
+  "WagesAndSalaries": {
+    "value": "Заплати и заплати",
+    "note": "Wages & salaries → \"Заплати и заплати\": reads as \"salaries and salaries\"."
+  },
+  "WriteOff": {
+    "value": "Амортизация",
+    "note": "Reads as \"depreciation\". Suggested: \"Отписване на запаси\", \"Отписване\"."
   }
 }

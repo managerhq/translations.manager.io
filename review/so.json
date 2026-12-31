@@ -1,11 +1,295 @@
 {
+  "AccrualBasis": {
+    "value": "Aan Ku Salaysnayn Lacag Naqdiya",
+    "note": "Accrual basis → \"Aan Ku Salaysnayn Lacag Naqdiya\": reads as \"not cash based\"."
+  },
+  "AccumulatedDepreciation": {
+    "value": "Dhacdooyinka soo ururinta",
+    "note": "Accumulated depreciation → \"Dhacdooyinka soo ururinta\": reads as \"collected events\"."
+  },
+  "AcquisitionCost": {
+    "value": "Dhanka xoolaha la soo iibsaday",
+    "note": "Acquisition cost → \"Dhanka xoolaha la soo iibsaday\": mentions livestock."
+  },
+  "Active": {
+    "value": "Faal",
+    "note": "Active → \"Faal\": reads as \"fortune-telling\"."
+  },
+  "AddComparativeColumn": {
+    "value": "Ku dar tirakoob tirakoob",
+    "note": "Add comparative column → \"Ku dar tirakoob tirakoob\": reads as \"add statistics statistics\"."
+  },
+  "AdjustedClosingBalanceAsPerBank": {
+    "value": "Xisaabiye laab xidhan oo la waafajiyay warbixinta bangiga",
+    "note": "Adjusted closing balance as per bank statement → \"Xisaabiye laab xidhan oo la waafajiyay warbixinta bangiga\": all three garbled."
+  },
+  "AdvancedQuery": {
+    "value": "Weerarada Hore",
+    "note": "Advanced Query → \"Weerarada Hore\": reads as \"attacks\"."
+  },
+  "Alias": {
+    "value": "Lakab",
+    "note": "Alias → \"Lakab\": reads as \"layer\"."
+  },
+  "Amortization": {
+    "value": "Kala-jabka",
+    "note": "Amortization → \"Kala-jabka\": reads as \"breaking apart\"."
+  },
+  "AmortizationRate": {
+    "value": "Qiimaha qaansheegashada",
+    "note": "Built on the word for invoice, yet Accumulated amortization → \"Amortization la ururay\"."
+  },
+  "AverageCost": {
+    "value": "Dhanka dhexe ee kharashka",
+    "note": "Reads as \"the middle side of the cost\"."
+  },
+  "BankReconciliations": {
+    "value": "Isu soo dhawaanshaha Bangiga",
+    "note": "Bank Reconciliations → \"Isu soo dhawaanshaha Bangiga\": reads as \"bringing the bank closer\"."
+  },
+  "BillOfMaterials": {
+    "value": "Xisaabta alaabada",
+    "note": "Bill of materials → \"Xisaabta alaabada\": reads as \"goods account\"."
+  },
+  "BillableExpenses": {
+    "value": "Dakhliga la billed gareeyo",
+    "note": "Billable Expenses → \"Dakhliga la billed gareeyo\": reads as \"income\", half English."
+  },
+  "Billable_expenses": {
+    "value": "Lixinta lahayn kharaashka",
+    "note": "Billable expenses → \"Lixinta lahayn kharaashka\": garbled."
+  },
+  "BusinessName": {
+    "value": "Magaalada Ganacsiga",
+    "note": "Business Name → \"Magaalada Ganacsiga\": reads as \"city of the business\"."
+  },
+  "By": {
+    "value": "Iyo",
+    "note": "By → \"Iyo\": reads as \"and\"."
+  },
   "CanHavePendingTransactions": {
     "value": "Waxaa suurogal ah inuu leeyahay ganacsiga la sugayo",
     "note": "\"Ganacsi\" means trade or business; other labels now say \"dhaqdhaqaaq\" for transaction."
   },
+  "Cancelled": {
+    "value": "La xiray",
+    "note": "Cancelled → \"La xiray\": reads as \"closed\"."
+  },
+  "CashFlowStatement": {
+    "value": "Warkan Casharaha Cashuurta",
+    "note": "Reads as \"this news of tax lessons\"."
+  },
+  "ChartOfAccounts": {
+    "value": "Tirooyinka Koonto Xisaabeedyada",
+    "note": "Chart of Accounts → \"Tirooyinka Koonto Xisaabeedyada\": reads as \"numbers of accounts\"."
+  },
+  "CheckboxCustomFields": {
+    "value": "Kutubada Isgaarsiinta ee Tilmaamaha",
+    "note": "Checkbox Custom Fields → \"Kutubada Isgaarsiinta ee Tilmaamaha\": reads as \"communication books\"."
+  },
+  "ClosingBalanceAsPerBalanceSheet": {
+    "value": "Xisaabta ku dambeysa sida qarsiga xisaabta",
+    "note": "Closing balance as per balance sheet → \"Xisaabta ku dambeysa sida qarsiga xisaabta\": all three garbled."
+  },
+  "ClosingBalanceAsPerBank": {
+    "value": "Xisaab xidhka xiriirka bangiga ee ku xiran",
+    "note": "Closing balance as per bank statement → \"Xisaab xidhka xiriirka bangiga ee ku xiran\": all three garbled."
+  },
+  "Code": {
+    "value": "Furaha",
+    "note": "Code → \"Furaha\": reads as \"the key\"."
+  },
+  "Column": {
+    "value": "Timir",
+    "note": "Column → \"Timir\": dates, the fruit."
+  },
+  "ComingDue": {
+    "value": "Soo dhawaysay",
+    "note": "Coming due → \"Soo dhawaysay\": reads as \"welcomed\"."
+  },
+  "Content": {
+    "value": "Muuqaal",
+    "note": "Content → \"Muuqaal\": reads as \"appearance\"."
+  },
+  "Contributions": {
+    "value": "Gargaarka",
+    "note": "Contributions → \"Gargaarka\": reads as \"aid\"."
+  },
+  "Credit": {
+    "value": "Bidix Ka Dheelli Tirma",
+    "note": "Debit / Credit → \"Midig Ka Dheelli Tirma\" / \"Bidix Ka Dheelli Tirma\": \"balanced from the right\" / \"from the left\"; the sides are reversed and these are not accounting terms. Suggested: \"Debit\" / \"Kredit\"."
+  },
+  "CreditNote": {
+    "value": "Wargelinta Deyn",
+    "note": "Credit Note → \"Wargelinta Deyn\": reads as \"debt notice\"."
+  },
+  "CreditNotes": {
+    "value": "Foojarka soo celinta",
+    "note": "Credit Notes → \"Foojarka soo celinta\": reads as \"return voucher\"."
+  },
+  "CustomRate": {
+    "value": "Cusub %",
+    "note": "Custom % → \"Cusub %\": reads as \"new\"."
+  },
+  "CustomTheme": {
+    "value": "Tayada Gaarka ah",
+    "note": "Custom theme → \"Tayada Gaarka ah\": reads as \"special quality\"."
+  },
+  "CustomTitle": {
+    "value": "Cinwaanka Caadiga ah",
+    "note": "Custom title → \"Cinwaanka Caadiga ah\": reads as \"ordinary title\", the opposite."
+  },
+  "Debit": {
+    "value": "Midig Ka Dheelli Tirma",
+    "note": "Debit / Credit → \"Midig Ka Dheelli Tirma\" / \"Bidix Ka Dheelli Tirma\": \"balanced from the right\" / \"from the left\"; the sides are reversed and these are not accounting terms. Suggested: \"Debit\" / \"Kredit\"."
+  },
+  "DebitNotes": {
+    "value": "Deynta Qoraallada",
+    "note": "Suggested: \"Ogeysiis kredit\" / \"Ogeysiis debit\"."
+  },
+  "Deductions": {
+    "value": "Madbacadaha",
+    "note": "Deductions → \"Madbacadaha\": reads as \"printing presses\"."
+  },
+  "Delivered": {
+    "value": "Gaanacsiyey",
+    "note": "Yet Also acts as delivery note uses \"qoraal-dhiibis\", which is fine."
+  },
+  "DeliveryAddress": {
+    "value": "Cinwaanka gaarka ah",
+    "note": "Delivery address → \"Cinwaanka gaarka ah\": reads as \"special address\"."
+  },
+  "DeliveryNote": {
+    "value": "Wargidka Gaarka ah",
+    "note": "Delivery Note → \"Wargidka Gaarka ah\": reads as \"the special ...\"."
+  },
+  "Depreciation": {
+    "value": "Bixinkar",
+    "note": "Depreciation → \"Bixinkar\": not a word."
+  },
+  "DepreciationRate": {
+    "value": "Kiishka jabanqaadka",
+    "note": "Depreciation rate → \"Kiishka jabanqaadka\": Suggested: \"Qiimo-dhac\"."
+  },
+  "Drawings": {
+    "value": "Dhacdooyinka",
+    "note": "Drawings → \"Dhacdooyinka\": reads as \"events\"."
+  },
+  "EmployeeSummary": {
+    "value": "Doodda Shaqaale",
+    "note": "Employee Summary → \"Doodda Shaqaale\": reads as \"employee debate\"."
+  },
+  "Enabled": {
+    "value": "Lagu soo xiray",
+    "note": "Enabled → \"Lagu soo xiray\": reads as \"locked up\"."
+  },
   "EnforceMultifactorAuthentication": {
     "value": "Fulinta aqoonsiga tiro badan",
     "note": "The multi-factor authentication messages looked garbled."
+  },
+  "Every": {
+    "value": "Qof",
+    "note": "Every → \"Qof\": reads as \"person\"."
+  },
+  "ExchangeRate": {
+    "value": "Qaadashada lacagta",
+    "note": "Exchange rate → \"Qaadashada lacagta\": reads as \"taking of money\"."
+  },
+  "ExpenseClaimPayers": {
+    "value": "Bixiyeyaasha Dacwada Kharashaadka",
+    "note": "Expense Claim Payers → \"Bixiyeyaasha Dacwada Kharashaadka\": \"dacwad\" is a lawsuit."
+  },
+  "FinancialStatements": {
+    "value": "Habka Maaliyadda",
+    "note": "Financial Statements → \"Habka Maaliyadda\": reads as \"the finance system\"."
+  },
+  "FixedAssets": {
+    "value": "Hanti la'aan ah",
+    "note": "Fixed Assets → \"Hanti la'aan ah\": reads as \"without assets\"."
+  },
+  "Fixed_assets_at_cost": {
+    "value": "Hantidhawrka joogtada ah, ku qiimaynta",
+    "note": "\"hantidhawr\" is an audit. Suggested: \"Hanti joogto ah\"."
+  },
+  "Folders": {
+    "value": "Faylasha",
+    "note": "Folders → \"Faylasha\": reads as \"the files\"."
+  },
+  "Footers": {
+    "value": "Lugaha Bogga",
+    "note": "Footers → \"Lugaha Bogga\": reads as \"legs of the page\"."
+  },
+  "FormDefaults": {
+    "value": "Foomka Dib-u-eegis",
+    "note": "Form Defaults → \"Foomka Dib-u-eegis\": reads as \"form review\"."
+  },
+  "FullAccess": {
+    "value": "Heluug Helitaan",
+    "note": "Full access → \"Heluug Helitaan\": not meaningful."
+  },
+  "GoodsReceipt": {
+    "value": "Qaansheegta Alaabada",
+    "note": "Goods Receipt → \"Qaansheegta Alaabada\": reads as \"goods invoice\"."
+  },
+  "GrossPay": {
+    "value": "Muuqaal lacag ah",
+    "note": "Gross pay → \"Muuqaal lacag ah\": reads as \"a money appearance\"."
+  },
+  "GroupsToCollapse": {
+    "value": "Kooxooyinka la burburiyo",
+    "note": "Groups to collapse → \"Kooxooyinka la burburiyo\": reads as \"groups to destroy\"."
+  },
+  "ImageCustomFields": {
+    "value": "Meydadka Gaarka ah ee Sawirka",
+    "note": "Image Custom Fields → \"Meydadka Gaarka ah ee Sawirka\": reads as \"corpses\"."
+  },
+  "Impersonate": {
+    "value": "Dhegayso si",
+    "note": "Impersonate → \"Dhegayso si\": reads as \"listen as\"."
+  },
+  "Import": {
+    "value": "Soo dejiso",
+    "note": "Import → \"Soo dejiso\": the word for download."
+  },
+  "ImportBusiness": {
+    "value": "Dekeda Ganacsi",
+    "note": "Import Business → \"Dekeda Ganacsi\": reads as \"business harbour\"."
+  },
+  "IntangibleAssetsAmortization": {
+    "value": "Hantida la taaban karo - qiyaasinta",
+    "note": "Intangible assets - amortization → \"Hantida la taaban karo - qiyaasinta\": says \"tangible\"."
+  },
+  "Intangible_assets_at_cost": {
+    "value": "Hantida la'aanta ah, ku raaxaysigooda",
+    "note": "Intangible assets, at cost → \"Hantida la'aanta ah, ku raaxaysigooda\": reads as \"enjoying them\"."
+  },
+  "InventoryCost": {
+    "value": "Qalabka - Qiimaha",
+    "note": "Inventory - cost → \"Qalabka - Qiimaha\": reads as \"equipment\"."
+  },
+  "InventoryKits": {
+    "value": "Dhibcooyinkii Alaabtada",
+    "note": "Inventory Kits → \"Dhibcooyinkii Alaabtada\": reads as \"points\"."
+  },
+  "InventorySales": {
+    "value": "Xogta - iibka",
+    "note": "Inventory - sales → \"Xogta - iibka\": reads as \"data\"."
+  },
+  "InventoryWriteOffs": {
+    "value": "Qalabka Lagu Khasbay",
+    "note": "Inventory Write-offs → \"Qalabka Lagu Khasbay\": reads as \"forced equipment\"."
+  },
+  "LatePaymentFees": {
+    "value": "Bixinta bixinta dabacsan",
+    "note": "Three unrelated renderings, none meaning a late fee."
+  },
+  "Late_Payment_Fees": {
+    "value": "Lacagta Dhaqaajinta Hantiyeedka",
+    "note": "Three unrelated renderings, none meaning a late fee."
+  },
+  "MarketPrice": {
+    "value": "Hargaha suuqa",
+    "note": "Market price → \"Hargaha suuqa\": reads as \"market hides\"."
   },
   "MultiFactorAuthenticationLogin": {
     "value": "Koontadaada waxaa loo ilaaliyey adeegsiga xaqiijinta badan oo ka kooban. Si aad u galiso, fiiri qalabka xaqiijinta badan ee aad leedahay oo gali lambarka xaqiijinta ee kore.",
@@ -15,13 +299,45 @@
     "value": "Aqoonsiga badan oo leh qaybo badan ayaa la hirgeliyey maamulaha si uu u xoojiyo badbaadada koontadaada. Qaybta ka mid ah tallaabadan nabadgalyada, waxaa looga baahan yahay inaad sameyso aqoonsi badan oo leh qeybo badan adiga oo isticmaalaya app-ka aqoonsiga badan oo leh qaybo badan aad eegto QR-kodhka hoose iyo inaad gasho lambarka aqoonsiga la tusiyey ee ka muuqda qalabkaaga hoose.",
     "note": "The multi-factor authentication messages looked garbled."
   },
+  "MultipleRates": {
+    "value": "Kuwo badan kiimiko",
+    "note": "Multiple rates → \"Kuwo badan kiimiko\": reads as \"chemicals\"."
+  },
+  "NewCreditNote": {
+    "value": "Codsiga Crediidka Cusub",
+    "note": "New Credit Note → \"Codsiga Crediidka Cusub\": reads as \"new credit request\"."
+  },
+  "NewDeliveryNote": {
+    "value": "Faa'iido Cusub oo Gaar Ah",
+    "note": "New Delivery Note → \"Faa'iido Cusub oo Gaar Ah\": reads as \"new special profit\"."
+  },
+  "NewLatePaymentFee": {
+    "value": "Cusub Bixinta Lacagta Dib-u-heshiisiinta",
+    "note": "Three unrelated renderings, none meaning a late fee."
+  },
+  "NewReceipt": {
+    "value": "Warqad Cusub",
+    "note": "New Receipt → \"Warqad Cusub\": reads as \"new letter\"."
+  },
+  "NewRecurringSalesInvoice": {
+    "value": "Faa'iido Cusub oo Soo Laabta ah ee Iibka",
+    "note": "New Recurring Sales Invoice → \"Faa'iido Cusub oo Soo Laabta ah ee Iibka\": reads as \"profit\", not invoice."
+  },
   "NewReport": {
     "value": "Warka Cusub",
     "note": "Looked wrong when the file was reviewed."
   },
+  "NewSalesQuote": {
+    "value": "Heshiis cusub iibka",
+    "note": "New Sales Quote → \"Heshiis cusub iibka\": reads as \"new sale agreement\"."
+  },
   "NewTaxCode": {
     "value": "Codsiga Canshuurta Cusub",
     "note": "Looked wrong when the file was reviewed."
+  },
+  "NumberCustomFields": {
+    "value": "Tirada Gobollada Gaarka ah",
+    "note": "Number Custom Fields → \"Tirada Gobollada Gaarka ah\": reads as \"number of special regions\"."
   },
   "NumberOfTransactionsAlreadyImported": {
     "value": "Tirada ganacsiga horey loogu soo dejisay",
@@ -35,6 +351,18 @@
     "value": "Tirada ganacsigaadaha laga soo dejinayo",
     "note": "\"Ganacsi\" means trade or business; other labels now say \"dhaqdhaqaaq\" for transaction."
   },
+  "PaidFrom": {
+    "value": "Warqada Lacag Bixinta",
+    "note": "Paid from → \"Warqada Lacag Bixinta\": reads as \"payment slip\"."
+  },
+  "PendingDeposits": {
+    "value": "Kaydka soo socda",
+    "note": "Pending deposits → \"Kaydka soo socda\": reads as \"incoming stock\"."
+  },
+  "Port": {
+    "value": "Deked",
+    "note": "Port → \"Deked\": A sea port."
+  },
   "PurchaseInvoice": {
     "value": "Qaan sheegta Soo iib-sashada",
     "note": "Invoice is worded many different ways in this file."
@@ -43,9 +371,57 @@
     "value": "Qaan sheegta Soo iib-sashada",
     "note": "Invoice is worded many different ways in this file."
   },
+  "PurchaseOrder": {
+    "value": "Amarka iibinta",
+    "note": "Reads as \"sales order\". Suggested: \"Iibsasho\", \"Amar iibsasho\"."
+  },
+  "PurchaseQuotes": {
+    "value": "Hooseeyada Iibsiga",
+    "note": "Suggested: \"Qiimayn iib\", \"Qiimayn iibsasho\"."
+  },
+  "Purchases": {
+    "value": "Iibka",
+    "note": "Reads as \"the sale\" (Sales → \"Iibinta\")."
+  },
+  "QtyToBeAvailable": {
+    "value": "Miisaaniyadda la heli karo",
+    "note": "Qty to be available → \"Miisaaniyadda la heli karo\": reads as \"available budget\"."
+  },
+  "Rate": {
+    "value": "Kiish",
+    "note": "Rate → \"Kiish\": reads as \"bag\"."
+  },
+  "Receipts": {
+    "value": "Qaansooyinka",
+    "note": "Not the word for receipts."
+  },
+  "ReceivedIn": {
+    "value": "Helay in",
+    "note": "Received in → \"Helay in\": half English."
+  },
   "RecurringTransactions": {
     "value": "Halbeegga Ganacsiyada",
     "note": "\"Ganacsi\" means trade or business; other labels now say \"dhaqdhaqaaq\" for transaction."
+  },
+  "Rename": {
+    "value": "Magacaabi",
+    "note": "Rename → \"Magacaabi\": reads as \"appoint\"."
+  },
+  "ReverseCharged": {
+    "value": "Shuban la soo noqday",
+    "note": "Reverse charged → \"Shuban la soo noqday\": \"shuban\" is diarrhoea."
+  },
+  "Role": {
+    "value": "Doolarka",
+    "note": "Role → \"Doolarka\": reads as \"the dollar\"."
+  },
+  "Rounding": {
+    "value": "Dugsiyeynta",
+    "note": "Rounding → \"Dugsiyeynta\": reads as \"schooling\"."
+  },
+  "RoundingExpense": {
+    "value": "Dakhliga soo saarista",
+    "note": "Rounding expense → \"Dakhliga soo saarista\": reads as \"income\"."
   },
   "SalesInvoice": {
     "value": "Qaan Sheeg",
@@ -55,13 +431,45 @@
     "value": "Qaansheegad",
     "note": "Invoice is worded many different ways in this file."
   },
+  "ShowBalancesOnCashBasis": {
+    "value": "Muuji xisaabaadka iyadoo loo marayo lacag cashuur",
+    "note": "Show balances on cash basis → \"Muuji xisaabaadka iyadoo loo marayo lacag cashuur\": ends in \"tax money\"."
+  },
+  "StatementOfChangesInEquity": {
+    "value": "Warbixinta Isbadallada Awooda",
+    "note": "Reads as \"report of changes in power\"."
+  },
+  "Status": {
+    "value": "Xogta",
+    "note": "Status → \"Xogta\": reads as \"the data\"."
+  },
+  "Tabs": {
+    "value": "Diiwaanno",
+    "note": "Tabs → \"Diiwaanno\": reads as \"registers\"."
+  },
+  "TaxPayable": {
+    "value": "Canshuur la bixi karo",
+    "note": "Reads as \"tax that can be paid\"."
+  },
   "TaxTransactions": {
     "value": "Ganacsiga Cashuuraha",
     "note": "\"Ganacsi\" means trade or business; other labels now say \"dhaqdhaqaaq\" for transaction."
   },
+  "TaxablePurchasesPerSupplier": {
+    "value": "Iibka Canshuurta Leh Ee Ku Xeeran Shaqaalaha",
+    "note": "Taxable Purchases per Supplier → \"Iibka Canshuurta Leh Ee Ku Xeeran Shaqaalaha\": reads as \"sales ... employees\"."
+  },
   "TheFormCannotBeDeleted": {
     "value": "Foomkan lama tirtiri karo sababtoo ah waxaa lagu cuskaday ganacsiga soo socda",
     "note": "\"Ganacsi\" means trade or business; other labels now say \"dhaqdhaqaaq\" for transaction."
+  },
+  "TotalCost": {
+    "value": "Dhimasho guud",
+    "note": "Total cost → \"Dhimasho guud\": reads as \"total death\"."
+  },
+  "TotalRate": {
+    "value": "Mareegga (100%)",
+    "note": "Pass-through (100%) → \"Mareegga (100%)\": reads as \"the website\"."
   },
   "TransactionJournal": {
     "value": "Wargeyska Ganacsiga",
@@ -70,6 +478,30 @@
   "TransactionType": {
     "value": "Nooca Ganacsiga",
     "note": "\"Ganacsi\" means trade or business; other labels now say \"dhaqdhaqaaq\" for transaction."
+  },
+  "UncategorizedPayments": {
+    "value": "Bixiyayaaasha aan la qaybsan",
+    "note": "Uncategorized Payments → \"Bixiyayaaasha aan la qaybsan\": reads as \"payers\", misspelt. Suggested: \"Rasiid\"."
+  },
+  "UncategorizedReceipts": {
+    "value": "Qaboojiyayaasha aan la qeybsanayn",
+    "note": "Uncategorized Receipts → \"Qaboojiyayaasha aan la qeybsanayn\": reads as \"refrigerators\"."
+  },
+  "ValidFor": {
+    "value": "Waa sax ah",
+    "note": "Valid for → \"Waa sax ah\": reads as \"is correct\"."
+  },
+  "WithholdingTaxPayable": {
+    "value": "Canshuur la qaban karo",
+    "note": "Withholding tax payable → \"Canshuur la qaban karo\": and."
+  },
+  "WithholdingTaxReceivable": {
+    "value": "Canshuur la qaadan karo",
+    "note": "Withholding tax receivable → \"Canshuur la qaadan karo\": nearly the same."
+  },
+  "WrittenOff": {
+    "value": "La qoray",
+    "note": "Written-off → \"La qoray\": reads as \"written\"."
   },
   "XXX_Transactions": {
     "value": "{0} ganacsiga",
