@@ -1,0 +1,15 @@
+# Netlify build settings. The build has no dependencies: it checks translations/*.json and writes _site/.
+# A defect in a translation fails the build, so the site keeps serving the last good files.
+
+[build]
+  command = "npm run build"
+  publish = "_site"
+
+[build.environment]
+  NODE_VERSION = "22"
+
+# The language files are read by Manager and may be read by anything else, from any origin.
+[[headers]]
+  for = "/*.json"
+  [headers.values]
+    Access-Control-Allow-Origin = "*"

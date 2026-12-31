@@ -1,0 +1,11 @@
+{
+  "name": "manager-translations",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "node scripts/check.mjs && node scripts/build.mjs",
+    "start": "node scripts/serve.mjs",
+    "test": "node scripts/check.mjs",
+    "fix": "node scripts/check.mjs --fix"
+  }
+}
