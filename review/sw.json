@@ -1,0 +1,26 @@
+{
+  "CustomButtons": {
+    "value": "Vitufe maalum",
+    "note": "Newly translated with low confidence."
+  },
+  "CustomThemes": {
+    "value": "Mandhari maalum",
+    "note": "Newly translated with low confidence."
+  },
+  "NewCustomButton": {
+    "value": "Kitufe kipya maalum",
+    "note": "Newly translated with low confidence."
+  },
+  "Port": {
+    "value": "Utambulisho maalum_Port",
+    "note": "Contains an underscore and what looks like a gloss beside the English term."
+  },
+  "XXX_Cr": {
+    "value": "{0} Mtoe_Cr",
+    "note": "Contains an underscore and what looks like a gloss beside the English term."
+  },
+  "XXX_Dr": {
+    "value": "{0} Mpe_Dr",
+    "note": "Contains an underscore and what looks like a gloss beside the English term."
+  }
+}

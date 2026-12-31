@@ -1,0 +1,10 @@
+{
+  "ProfitAndLossStatementAccount": {
+    "value": "Compte de profits et pertes",
+    "note": "Says \"profits et pertes\" while the report itself is \"Compte de résultat\"."
+  },
+  "ProfitAndLossStatementGroup": {
+    "value": "Groupe de comptes de profits et pertes",
+    "note": "Says \"profits et pertes\" while the report itself is \"Compte de résultat\"."
+  }
+}

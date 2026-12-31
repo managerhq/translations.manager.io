@@ -1,0 +1,10 @@
+{
+  "CustomerStatements": {
+    "value": "Situazione Cliente",
+    "note": "Customer and supplier statements are worded differently (\"Situazione\" / \"Estratti conto\")."
+  },
+  "SupplierStatements": {
+    "value": "Estratti conto Fornitori",
+    "note": "Customer and supplier statements are worded differently (\"Situazione\" / \"Estratti conto\")."
+  }
+}

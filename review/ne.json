@@ -1,0 +1,10 @@
+{
+  "AccumulatedDepreciation": {
+    "value": "संचित ह्रासकट्टी",
+    "note": "Depreciation is worded two ways in this file (ह्रासकट्टी / मूल्यह्रास)."
+  },
+  "Depreciation": {
+    "value": "ह्रासकट्टी",
+    "note": "Depreciation is worded two ways in this file (ह्रासकट्टी / मूल्यह्रास)."
+  }
+}

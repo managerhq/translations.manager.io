@@ -1,0 +1,14 @@
+{
+  "NewTaxCode": {
+    "value": "新增稅項",
+    "note": "Same word as the Tax label (\"稅項\"); does not say \"code\"."
+  },
+  "TaxCode": {
+    "value": "稅項",
+    "note": "Same word as the Tax label (\"稅項\"); does not say \"code\"."
+  },
+  "TaxCodes": {
+    "value": "稅項",
+    "note": "Same word as the Tax label (\"稅項\"); does not say \"code\"."
+  }
+}

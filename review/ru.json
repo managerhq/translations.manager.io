@@ -1,0 +1,26 @@
+{
+  "CustomerStatements": {
+    "value": "Отчеты по Покупателям",
+    "note": "The statement reports use different words for \"statement\" from one label to the next."
+  },
+  "CustomerStatementsTransactions": {
+    "value": "Выписки клиента (Транзакции)",
+    "note": "The statement reports use different words for \"statement\" from one label to the next."
+  },
+  "CustomerStatementsUnpaidInvoices": {
+    "value": "Выписки клиентов (неоплаченные счета-фактуры)",
+    "note": "The statement reports use different words for \"statement\" from one label to the next."
+  },
+  "SupplierStatements": {
+    "value": "Взаиморасчеты с поставщиками",
+    "note": "The statement reports use different words for \"statement\" from one label to the next."
+  },
+  "SupplierStatementsTransactions": {
+    "value": "Выписки поставщика (Транзакции)",
+    "note": "The statement reports use different words for \"statement\" from one label to the next."
+  },
+  "SupplierStatementsUnpaidInvoices": {
+    "value": "Выписки поставщиков (неоплаченные счета)",
+    "note": "The statement reports use different words for \"statement\" from one label to the next."
+  }
+}

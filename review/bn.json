@@ -1,0 +1,30 @@
+{
+  "BankReconciliationStatement": {
+    "value": "ব্যাংক সমন্বয় বিবরনী",
+    "note": "Misspelling: \"বিবরনী\" should be \"বিবরণী\"."
+  },
+  "ClosingBalanceAsPerBank": {
+    "value": "ব্যাংক বিবরনী অনুযায়ী সমাপনী স্থিতি",
+    "note": "Misspelling: \"বিবরনী\" should be \"বিবরণী\"."
+  },
+  "ExpenseClaimPayers": {
+    "value": "ব্যয় দাবিগুলির সংক্ষিপ্ত বিবরনী",
+    "note": "Misspelling: \"বিবরনী\" should be \"বিবরণী\"."
+  },
+  "IntangibleAssetSummary": {
+    "value": "অস্পর্শনীয়সম্পত্তির সংক্ষিপ্ত বিবরনী",
+    "note": "Misspelling: \"বিবরনী\" should be \"বিবরণী\"."
+  },
+  "Payslip": {
+    "value": "মাসিক বেতন বিবরনী",
+    "note": "Misspelling: \"বিবরনী\" should be \"বিবরণী\"."
+  },
+  "PayslipSummary": {
+    "value": "সংক্ষিপ্ত মাসিক বিবরনী",
+    "note": "Misspelling: \"বিবরনী\" should be \"বিবরণী\"."
+  },
+  "StatementBalance": {
+    "value": "সমাপনী- বিবরনী অনুযায়ী",
+    "note": "Misspelling: \"বিবরনী\" should be \"বিবরণী\"."
+  }
+}

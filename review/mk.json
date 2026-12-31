@@ -1,0 +1,6 @@
+{
+  "CustomerStatement": {
+    "value": "Извод на отворени ставки",
+    "note": "Means \"statement of open items\", narrower than a customer statement."
+  }
+}

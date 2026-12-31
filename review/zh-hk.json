@@ -1,0 +1,10 @@
+{
+  "QtyOnOrder": {
+    "value": "已訂數量",
+    "note": "The two labels are near-synonyms although they are different quantities."
+  },
+  "QtyOrdered": {
+    "value": "已訂購數量",
+    "note": "The two labels are near-synonyms although they are different quantities."
+  }
+}

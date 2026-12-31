@@ -1,0 +1,6 @@
+{
+  "ClosingBalanceAsPerBankStatement": {
+    "value": "{0} Bankszámla egyenleg a {1} napon",
+    "note": "The English is a question; this is not phrased as one."
+  }
+}

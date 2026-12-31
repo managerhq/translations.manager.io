@@ -1,0 +1,10 @@
+{
+  "QtyOnOrder": {
+    "value": "Užsakytas kiekis",
+    "note": "Both labels have the same wording although they are different quantities."
+  },
+  "QtyOrdered": {
+    "value": "Užsakytas kiekis",
+    "note": "Both labels have the same wording although they are different quantities."
+  }
+}

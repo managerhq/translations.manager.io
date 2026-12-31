@@ -1,0 +1,122 @@
+{
+  "AdjustmentsToReconcileNetProfitLossToNetCashFromOperatingActivities": {
+    "value": "Үйл ажиллагаанаас гарах цэвэрхэн мөнгөнд цэвэр ашиг (алдагдлыг) тохируулах засварууд",
+    "note": "Newly corrected to \"тохируулга\"; check that this is the accounting term for reconciliation."
+  },
+  "BankReconciliation": {
+    "value": "Банкны тохируулга",
+    "note": "Newly corrected to \"тохируулга\"; check that this is the accounting term for reconciliation."
+  },
+  "BankReconciliationStatement": {
+    "value": "Банкны тохируулгын тайлан",
+    "note": "Newly corrected to \"тохируулга\"; check that this is the accounting term for reconciliation."
+  },
+  "BankReconciliations": {
+    "value": "Банкны тохируулга",
+    "note": "Newly corrected to \"тохируулга\"; check that this is the accounting term for reconciliation."
+  },
+  "CustomRate": {
+    "value": "Гаалийн %",
+    "note": "\"Гаалийн\" means customs (border duty), not custom."
+  },
+  "Item": {
+    "value": "Бүлэг",
+    "note": "Same word as the Group label (\"Бүлэг\"); an item is not a group."
+  },
+  "LastBankReconciliation": {
+    "value": "Сүүлийн банкны тохируулга",
+    "note": "Newly corrected to \"тохируулга\"; check that this is the accounting term for reconciliation."
+  },
+  "LastReconciliation": {
+    "value": "Сүүлийн тохируулга",
+    "note": "Newly corrected to \"тохируулга\"; check that this is the accounting term for reconciliation."
+  },
+  "NewBankReconciliation": {
+    "value": "Шинэ банкны тохируулга",
+    "note": "Newly corrected to \"тохируулга\"; check that this is the accounting term for reconciliation."
+  },
+  "NewPayslip": {
+    "value": "Шинэ Цалингийн Тэмдэглэгээ",
+    "note": "Payslip is worded differently in almost every label, and several do not mean payslip."
+  },
+  "NewPayslipItem": {
+    "value": "Шинэ Цалингийн Талон Зүйл",
+    "note": "Payslip is worded differently in almost every label, and several do not mean payslip."
+  },
+  "NewRecurringPayslip": {
+    "value": "Шинэ Давтагдашгүй Цалингийн Товчоо",
+    "note": "Payslip is worded differently in almost every label, and several do not mean payslip."
+  },
+  "None": {
+    "value": "Ямар ч биш",
+    "note": "Awkward wording for \"none\"."
+  },
+  "NotReconciled": {
+    "value": "Тохируулаагүй",
+    "note": "Newly corrected to \"тохируулга\"; check that this is the accounting term for reconciliation."
+  },
+  "Payslip": {
+    "value": "Цалингийн тайлан",
+    "note": "Payslip is worded differently in almost every label, and several do not mean payslip."
+  },
+  "PayslipContributionItem": {
+    "value": "Цалингийн тусгайлан төлөлт",
+    "note": "Payslip is worded differently in almost every label, and several do not mean payslip."
+  },
+  "PayslipContributionItems": {
+    "value": "Цалингийн Аливааг Хүртлэх Зүйлс",
+    "note": "Payslip is worded differently in almost every label, and several do not mean payslip."
+  },
+  "PayslipDeductionItem": {
+    "value": "Цалингийн татварын баримтын зүйл",
+    "note": "Payslip is worded differently in almost every label, and several do not mean payslip."
+  },
+  "PayslipDeductionItems": {
+    "value": "Цалингийн Татварт Баримтын Зүйлс",
+    "note": "Payslip is worded differently in almost every label, and several do not mean payslip."
+  },
+  "PayslipEarningsItem": {
+    "value": "Цалингийн Төсвийн Зүйл",
+    "note": "Payslip is worded differently in almost every label, and several do not mean payslip."
+  },
+  "PayslipEarningsItems": {
+    "value": "Цалингийн товчооны орлого зүйлс",
+    "note": "Payslip is worded differently in almost every label, and several do not mean payslip."
+  },
+  "PayslipItems": {
+    "value": "Цалингийн талоны зүйлс",
+    "note": "Payslip is worded differently in almost every label, and several do not mean payslip."
+  },
+  "PayslipSummary": {
+    "value": "Цалингийн Товч тайлбар",
+    "note": "Payslip is worded differently in almost every label, and several do not mean payslip."
+  },
+  "PayslipTotalsPerItemAndEmployee": {
+    "value": "Ажилтан болон зүйлийн дагуу цалингийн талоны нийт дүн",
+    "note": "Payslip is worded differently in almost every label, and several do not mean payslip."
+  },
+  "Payslips": {
+    "value": "Цалингийн товчоо",
+    "note": "Payslip is worded differently in almost every label, and several do not mean payslip."
+  },
+  "Reconciled": {
+    "value": "Тохируулсан",
+    "note": "Newly corrected to \"тохируулга\"; check that this is the accounting term for reconciliation."
+  },
+  "Reconciliation": {
+    "value": "Тохируулга",
+    "note": "Newly corrected to \"тохируулга\"; check that this is the accounting term for reconciliation."
+  },
+  "RecurringPayslip": {
+    "value": "Давтагдашгүй Цалингийн Талон",
+    "note": "Payslip is worded differently in almost every label, and several do not mean payslip."
+  },
+  "RecurringPayslips": {
+    "value": "Давтамжтай Цалинны Тэмдэглэлүүд",
+    "note": "Payslip is worded differently in almost every label, and several do not mean payslip."
+  },
+  "TaxReconciliation": {
+    "value": "Татварын тохируулга",
+    "note": "Newly corrected to \"тохируулга\"; check that this is the accounting term for reconciliation."
+  }
+}

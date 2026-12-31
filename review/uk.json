@@ -1,0 +1,6 @@
+{
+  "EnforceMultifactorAuthentication": {
+    "value": "Застосувати багатофакторну аутентифікацію",
+    "note": "It is a checkbox label (\"require...\"); \"Застосувати\" means apply."
+  }
+}

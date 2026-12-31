@@ -1,0 +1,10 @@
+{
+  "Business": {
+    "value": "Poslovanje",
+    "note": "The word for \"business\" differs between labels (poslovanje / poslovni subjekt / preduzeće)."
+  },
+  "Businesses": {
+    "value": "Poslovni subjekti",
+    "note": "The word for \"business\" differs between labels (poslovanje / poslovni subjekt / preduzeće)."
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "InvalidPassword": {
+    "value": "Senha inválida",
+    "note": "Says \"senha\" (Brazilian) while the Password label says \"Palavra-passe\" (European). The file mixes both varieties."
+  },
+  "ShowPassword": {
+    "value": "Mostrar senha",
+    "note": "Says \"senha\" (Brazilian) while the Password label says \"Palavra-passe\" (European). The file mixes both varieties."
+  }
+}

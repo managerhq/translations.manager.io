@@ -1,0 +1,22 @@
+{
+  "DateCustomFields": {
+    "value": "Datumsfeld",
+    "note": "Singular, but the label names a list of fields (plural in English)."
+  },
+  "InvalidPassword": {
+    "value": "Ungültiges Passwort",
+    "note": "Says \"Passwort\" while the Password label says \"Kennwort\". Both are correct; one word throughout would read better."
+  },
+  "NumberCustomFields": {
+    "value": "Zahlenfeld",
+    "note": "Singular, but the label names a list of fields (plural in English)."
+  },
+  "ShowPassword": {
+    "value": "Passwort anzeigen",
+    "note": "Says \"Passwort\" while the Password label says \"Kennwort\". Both are correct; one word throughout would read better."
+  },
+  "TextCustomFields": {
+    "value": "Textfeld",
+    "note": "Singular, but the label names a list of fields (plural in English)."
+  }
+}

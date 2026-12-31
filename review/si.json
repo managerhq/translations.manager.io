@@ -1,0 +1,18 @@
+{
+  "InvestmentsAtCost": {
+    "value": "මුදල් ආයෝජන, පිරිවැය සහිත",
+    "note": "Weak wording; may not be understood."
+  },
+  "QtyAwaitingInvoice": {
+    "value": "ඉන්වොයිසිය බලාපොරොත්තු වන ප්‍රමාණය",
+    "note": "Newly translated with low confidence."
+  },
+  "QtyToBeAvailable": {
+    "value": "ප්‍රාප්ත කළ යුතු ප්‍රමාණය",
+    "note": "Weak wording; may not be understood."
+  },
+  "TaxTotals": {
+    "value": "බදු එකතුවන්",
+    "note": "Newly translated with low confidence."
+  }
+}

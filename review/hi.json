@@ -1,0 +1,38 @@
+{
+  "AccountedRealizedGain": {
+    "value": "लेखा जोखा लाभ",
+    "note": "Does not say \"realized gain\"."
+  },
+  "AdjustedBalance": {
+    "value": "समायोजित संतुलन",
+    "note": "\"संतुलन\" means equilibrium; an account balance is \"शेष\" (and a trial balance \"तलपट\")."
+  },
+  "ClosingBalanceAsPerBankStatement": {
+    "value": "बैंक की विवरणी के अनुसार {1} के रूप में {0} का समापन संतुलन क्या था?",
+    "note": "\"संतुलन\" means equilibrium; an account balance is \"शेष\" (and a trial balance \"तलपट\")."
+  },
+  "ForeignBalance": {
+    "value": "विदेशी संतुलन",
+    "note": "\"संतुलन\" means equilibrium; an account balance is \"शेष\" (and a trial balance \"तलपट\")."
+  },
+  "OutOfBalance": {
+    "value": "संतुलन से बाहर",
+    "note": "\"संतुलन\" means equilibrium; an account balance is \"शेष\" (and a trial balance \"तलपट\")."
+  },
+  "RevaluedBalance": {
+    "value": "पुनर्मूल्यांकन की गई संतुलन",
+    "note": "\"संतुलन\" means equilibrium; an account balance is \"शेष\" (and a trial balance \"तलपट\")."
+  },
+  "StartingBalanceEquity": {
+    "value": "प्रारंभिक संतुलन इक्विटी",
+    "note": "\"संतुलन\" means equilibrium; an account balance is \"शेष\" (and a trial balance \"तलपट\")."
+  },
+  "StatementBalance": {
+    "value": "विवरणी संतुलन",
+    "note": "\"संतुलन\" means equilibrium; an account balance is \"शेष\" (and a trial balance \"तलपट\")."
+  },
+  "TrialBalance": {
+    "value": "संतुलन परीक्षण",
+    "note": "\"संतुलन\" means equilibrium; an account balance is \"शेष\" (and a trial balance \"तलपट\")."
+  }
+}

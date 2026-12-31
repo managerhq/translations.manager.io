@@ -1,5 +1,5 @@
 // Local preview: builds the site, serves _site/ on http://localhost:8080 and rebuilds when a
-// translation, script or public file changes. Reload the page to see the change.
+// translation, review note, script or public file changes. Reload the page to see the change.
 
 import fs from 'node:fs';
 import http from 'node:http';
@@ -21,7 +21,8 @@ function build() {
 build();
 
 let timer;
-for (const folder of ['translations', 'scripts', 'public']) {
+for (const folder of ['translations', 'review', 'scripts', 'public']) {
+    if (!fs.existsSync(path.join(root, folder))) continue;
     fs.watch(path.join(root, folder), () => {
         clearTimeout(timer);
         timer = setTimeout(build, 200);

@@ -1,0 +1,14 @@
+{
+  "TaxExclusiveTotal": {
+    "value": "Totalt ekskl. avgift",
+    "note": "Uses \"avgift\" to match the Tax label; other labels in this file say \"skatt\" or \"MVA\"."
+  },
+  "TaxInclusiveTotal": {
+    "value": "Totalt inkl. avgift",
+    "note": "Uses \"avgift\" to match the Tax label; other labels in this file say \"skatt\" or \"MVA\"."
+  },
+  "TaxTotals": {
+    "value": "Avgiftstotaler",
+    "note": "Uses \"avgift\" to match the Tax label; other labels in this file say \"skatt\" or \"MVA\"."
+  }
+}

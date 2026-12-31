@@ -1,0 +1,10 @@
+{
+  "MultiUserAccessNotAvailableInDesktopEdition": {
+    "value": "ការចូលប្រើច្រើនអ្នកប្រើប្រាស់មិនមាននៅក្នុងការបោះពុម្ពលើកុំព្យូទ័រទេ។",
+    "note": "Says \"desktop printing\" where \"desktop edition\" is meant."
+  },
+  "Vacuum": {
+    "value": "បង្រួមមូលដ្ឋានទិន្នន័យ",
+    "note": "Newly translated as \"compact the database\"; check the wording."
+  }
+}

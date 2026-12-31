@@ -1,0 +1,54 @@
+{
+  "BankReconciliation": {
+    "value": "Банкаўская праверка",
+    "note": "Reconciliation is worded differently in almost every label, and some are not words for reconciliation at all."
+  },
+  "BankReconciliations": {
+    "value": "Банкаўскія сверкі",
+    "note": "Reconciliation is worded differently in almost every label, and some are not words for reconciliation at all."
+  },
+  "ExcludeItemsWithNoMovement": {
+    "value": "Выключыць пункты інвентарызацыі без руху",
+    "note": "Awkward wording for \"inventory item\"; the family is inconsistent."
+  },
+  "InventoryItem": {
+    "value": "Пункт інвентару",
+    "note": "Awkward wording for \"inventory item\"; the family is inconsistent."
+  },
+  "InventoryItems": {
+    "value": "Асартымент",
+    "note": "Means \"assortment\", not inventory items."
+  },
+  "LastBankReconciliation": {
+    "value": "Апошняе банкаўскае узгоджванне",
+    "note": "Reconciliation is worded differently in almost every label, and some are not words for reconciliation at all."
+  },
+  "LastReconciliation": {
+    "value": "Апошняя сверка",
+    "note": "Reconciliation is worded differently in almost every label, and some are not words for reconciliation at all."
+  },
+  "NewBankReconciliation": {
+    "value": "Новая банкаўская здакладчанне",
+    "note": "Reconciliation is worded differently in almost every label, and some are not words for reconciliation at all."
+  },
+  "NewInventoryItem": {
+    "value": "Новы запасны артыкул",
+    "note": "Reads as \"new spare article\"."
+  },
+  "NotReconciled": {
+    "value": "Не узгоджана",
+    "note": "Reconciliation is worded differently in almost every label, and some are not words for reconciliation at all."
+  },
+  "Reconciled": {
+    "value": "Складаныя",
+    "note": "Reconciliation is worded differently in almost every label, and some are not words for reconciliation at all."
+  },
+  "Reconciliation": {
+    "value": "Звядзенне",
+    "note": "Reconciliation is worded differently in almost every label, and some are not words for reconciliation at all."
+  },
+  "TaxReconciliation": {
+    "value": "Падлік падаткаў",
+    "note": "Reconciliation is worded differently in almost every label, and some are not words for reconciliation at all."
+  }
+}

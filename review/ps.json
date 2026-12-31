@@ -1,0 +1,154 @@
+{
+  "Billable_time_invoiced": {
+    "value": "د وروستی وخت - رسید شوی",
+    "note": "Says \"رسید\", which means receipt, where an invoice is meant. Invoice is worded four different ways in this file."
+  },
+  "Invoice": {
+    "value": "رسید",
+    "note": "Says \"رسید\", which means receipt, where an invoice is meant. Invoice is worded four different ways in this file."
+  },
+  "NewPurchaseInvoice": {
+    "value": "نوې خرڅلاوی رسید",
+    "note": "Says \"رسید\", which means receipt, where an invoice is meant. Invoice is worded four different ways in this file."
+  },
+  "NewRecurringInterAccountTransfer": {
+    "value": "نوې بار بار دوباره اکاؤنٹ کے درمیان منتقلی",
+    "note": "The recurring labels looked machine-translated and partly Urdu."
+  },
+  "NewRecurringJournalEntry": {
+    "value": "نوی تکرار شوندہ جرنل انٹری",
+    "note": "The recurring labels looked machine-translated and partly Urdu."
+  },
+  "NewRecurringPayment": {
+    "value": "نوی بار بار تادیه",
+    "note": "The recurring labels looked machine-translated and partly Urdu."
+  },
+  "NewRecurringPayslip": {
+    "value": "نوی بیا تکرار شوونکی تنخوا کی سلپ",
+    "note": "The recurring labels looked machine-translated and partly Urdu."
+  },
+  "NewRecurringPurchaseInvoice": {
+    "value": "نوې تکرار شوي خریدارۍ رسید",
+    "note": "Says \"رسید\", which means receipt, where an invoice is meant. Invoice is worded four different ways in this file."
+  },
+  "NewRecurringPurchaseOrder": {
+    "value": "نوی باز آمده خریدارۍ فرمان",
+    "note": "The recurring labels looked machine-translated and partly Urdu."
+  },
+  "NewRecurringReceipt": {
+    "value": "نوی تکرار شوند رسید داک",
+    "note": "The recurring labels looked machine-translated and partly Urdu."
+  },
+  "NewRecurringSalesInvoice": {
+    "value": "نوی دورانی فروختانۍ رسید",
+    "note": "Says \"رسید\", which means receipt, where an invoice is meant. Invoice is worded four different ways in this file."
+  },
+  "NewRecurringSalesOrder": {
+    "value": "نوی دوباره بیا فروشنامه",
+    "note": "The recurring labels looked machine-translated and partly Urdu."
+  },
+  "NewRecurringSalesQuote": {
+    "value": "نوی برپا کنندہ خرڅلاو نرخ",
+    "note": "The recurring labels looked machine-translated and partly Urdu."
+  },
+  "NewSalesInvoice": {
+    "value": "نوی خرڅلاو رسید",
+    "note": "Says \"رسید\", which means receipt, where an invoice is meant. Invoice is worded four different ways in this file."
+  },
+  "PartiallyInvoiced": {
+    "value": "د لپاره رسید شوی",
+    "note": "Says \"رسید\", which means receipt, where an invoice is meant. Invoice is worded four different ways in this file."
+  },
+  "PurchaseInvoice": {
+    "value": "د خریدارۍ رسید",
+    "note": "Says \"رسید\", which means receipt, where an invoice is meant. Invoice is worded four different ways in this file."
+  },
+  "PurchaseInvoices": {
+    "value": "خریدارۍ رسیدونه",
+    "note": "Says \"رسید\", which means receipt, where an invoice is meant. Invoice is worded four different ways in this file."
+  },
+  "RecurringInterAccountTransfer": {
+    "value": "دوراني اندروني حساب لېږدنه",
+    "note": "The recurring labels looked machine-translated and partly Urdu."
+  },
+  "RecurringInterAccountTransfers": {
+    "value": "د بار بار وار د اکاونټونو درمیانی لېږدونې",
+    "note": "The recurring labels looked machine-translated and partly Urdu."
+  },
+  "RecurringJournalEntries": {
+    "value": "دوباره زمونږ دفتر ته دننوی",
+    "note": "The recurring labels looked machine-translated and partly Urdu."
+  },
+  "RecurringJournalEntry": {
+    "value": "مکرره مجلې ښنوړتيا",
+    "note": "The recurring labels looked machine-translated and partly Urdu."
+  },
+  "RecurringPayment": {
+    "value": "بار بار ادائیگی",
+    "note": "The recurring labels looked machine-translated and partly Urdu."
+  },
+  "RecurringPayments": {
+    "value": "بار بار تادیات",
+    "note": "The recurring labels looked machine-translated and partly Urdu."
+  },
+  "RecurringPayslip": {
+    "value": "بار بار ورځې کولی معلوماتي رسید",
+    "note": "The recurring labels looked machine-translated and partly Urdu."
+  },
+  "RecurringPayslips": {
+    "value": "بار بار واپسې پېسې کټکې",
+    "note": "The recurring labels looked machine-translated and partly Urdu."
+  },
+  "RecurringPurchaseInvoice": {
+    "value": "بار بار خریداري رسید",
+    "note": "Says \"رسید\", which means receipt, where an invoice is meant. Invoice is worded four different ways in this file."
+  },
+  "RecurringPurchaseOrders": {
+    "value": "بار بار پیداوړونکی خریداري احکامات",
+    "note": "The recurring labels looked machine-translated and partly Urdu."
+  },
+  "RecurringReceipt": {
+    "value": "بار بار کول لپاره رسید",
+    "note": "The recurring labels looked machine-translated and partly Urdu."
+  },
+  "RecurringReceipts": {
+    "value": "دوهراوي رسیدونه",
+    "note": "The recurring labels looked machine-translated and partly Urdu."
+  },
+  "RecurringSalesInvoice": {
+    "value": "د برځېدونکي خرڅلاو رسید",
+    "note": "Says \"رسید\", which means receipt, where an invoice is meant. Invoice is worded four different ways in this file."
+  },
+  "RecurringSalesOrder": {
+    "value": "د بریالیونو لګښت لازمی سفارش",
+    "note": "The recurring labels looked machine-translated and partly Urdu."
+  },
+  "RecurringSalesOrders": {
+    "value": "د برښتې ورځپاڼې د کسب و کار فروخت",
+    "note": "The recurring labels looked machine-translated and partly Urdu."
+  },
+  "RecurringSalesQuote": {
+    "value": "دوراني خرڅلاوي نرخ",
+    "note": "The recurring labels looked machine-translated and partly Urdu."
+  },
+  "RecurringSalesQuotes": {
+    "value": "بار بار وړاندې کړنې د خرڅلاو لګښت",
+    "note": "The recurring labels looked machine-translated and partly Urdu."
+  },
+  "RecurringTransactions": {
+    "value": "بار بار ورته معاملې",
+    "note": "The recurring labels looked machine-translated and partly Urdu."
+  },
+  "SalesInvoice": {
+    "value": "د خرڅلاو رسید",
+    "note": "Says \"رسید\", which means receipt, where an invoice is meant. Invoice is worded four different ways in this file."
+  },
+  "SalesInvoices": {
+    "value": "د خرڅلاو رسیدونه",
+    "note": "Says \"رسید\", which means receipt, where an invoice is meant. Invoice is worded four different ways in this file."
+  },
+  "Tax": {
+    "value": "ټکس",
+    "note": "Tax is worded three different ways across this file (ټکس / ټیکس / مالیه); one should be chosen."
+  }
+}

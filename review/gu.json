@@ -1,0 +1,26 @@
+{
+  "BankReconciliationStatement": {
+    "value": "બેંક મેળખપાત નિવેદન",
+    "note": "Doubtful wording (Invoices looks singular)."
+  },
+  "GoodsReceipts": {
+    "value": "વસ્ત્રો રસીદી",
+    "note": "\"વસ્ત્રો\" means clothes; it stands where \"goods\" or \"item\" is meant."
+  },
+  "HideItemNameOnPrintedDocuments": {
+    "value": "છાપેલા દસ્તાવેજોપર વસ્ત્રોનું નામ છુપાવો",
+    "note": "\"વસ્ત્રો\" means clothes; it stands where \"goods\" or \"item\" is meant."
+  },
+  "Invoices": {
+    "value": "ભરતિયું",
+    "note": "Doubtful wording (Invoices looks singular)."
+  },
+  "NewGoodsReceipt": {
+    "value": "નવી વસ્ત્રી રસીદ",
+    "note": "\"વસ્ત્રો\" means clothes; it stands where \"goods\" or \"item\" is meant."
+  },
+  "PayslipTotalsPerItemAndEmployee": {
+    "value": "વસ્ત્રો અને કર્મચારી પ્રમાણે પેસ્લિપ કુલ",
+    "note": "\"વસ્ત્રો\" means clothes; it stands where \"goods\" or \"item\" is meant."
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "ControlAccountForFixedAssetsAccumulatedDepreciation": {
+    "value": "నియంత్రణ ఖాతా - సంచిత అవమూలన",
+    "note": "Depreciation is \"తరుగుదల\", as a few labels already say; this label uses another word that does not look like an accounting term."
+  },
+  "CustomDepreciationExpenseAccount": {
+    "value": "అనుకూలీకరించిన అవమూల్యన ఖర్చు ఖాతా",
+    "note": "Depreciation is \"తరుగుదల\", as a few labels already say; this label uses another word that does not look like an accounting term."
+  },
+  "Depreciation": {
+    "value": "అరుగుదల",
+    "note": "Depreciation is \"తరుగుదల\", as a few labels already say; this label uses another word that does not look like an accounting term."
+  },
+  "DepreciationCalculationWorksheet": {
+    "value": "అవణి లెక్కింపు పనితీరు",
+    "note": "Depreciation is \"తరుగుదల\", as a few labels already say; this label uses another word that does not look like an accounting term."
+  },
+  "DepreciationEntries": {
+    "value": "విలువాతన ఎంట్రీలు",
+    "note": "Depreciation is \"తరుగుదల\", as a few labels already say; this label uses another word that does not look like an accounting term."
+  },
+  "DepreciationEntry": {
+    "value": "అవణి ఎంట్రీ",
+    "note": "Depreciation is \"తరుగుదల\", as a few labels already say; this label uses another word that does not look like an accounting term."
+  },
+  "DepreciationRate": {
+    "value": "అపమౌల్యత రేటు",
+    "note": "Depreciation is \"తరుగుదల\", as a few labels already say; this label uses another word that does not look like an accounting term."
+  },
+  "FixedAssetDepreciation": {
+    "value": "స్థిర ఆస్తి అరుగుదల",
+    "note": "Depreciation is \"తరుగుదల\", as a few labels already say; this label uses another word that does not look like an accounting term."
+  },
+  "Fixed_assets_at_cost": {
+    "value": "స్థిర ఆస్తులు, ఖరీదైలా",
+    "note": "The part for \"at cost\" looks garbled."
+  },
+  "NewDepreciationEntry": {
+    "value": "కొత్త అరుగుదల పద్దు",
+    "note": "Depreciation is \"తరుగుదల\", as a few labels already say; this label uses another word that does not look like an accounting term."
+  },
+  "RecalculatedDepreciation": {
+    "value": "మళ్ళీ లెక్కించిన అవమృతి",
+    "note": "Depreciation is \"తరుగుదల\", as a few labels already say; this label uses another word that does not look like an accounting term."
+  }
+}

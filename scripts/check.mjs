@@ -7,11 +7,16 @@
 // The build runs the first form, so a defect stops the deploy and the site keeps serving the
 // last good files. A defect that cannot be repaired mechanically is fixed by correcting the value
 // by hand, or by deleting the key so the label falls back to English.
+//
+// The review notes in review/*.json (see review.mjs) are checked for form only. A note whose
+// translation has since changed is not a defect, or correcting a translation would break the
+// build: it is ignored, and --fix removes it.
 
 import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { english as fetchEnglish } from './english.mjs';
+import { reviewDir, applies, formatReview } from './review.mjs';
 
 const dir = path.join(path.dirname(fileURLToPath(import.meta.url)), '..', 'translations');
 const fix = process.argv.includes('--fix');
@@ -81,6 +86,53 @@ function repair(value, en, code) {
 
 let defects = 0;
 let repaired = 0;
+let cleared = 0;
+
+// The review notes of one language: malformed ones are defects, outdated ones are removed by --fix.
+function checkReview(code, strings) {
+    const file = path.join(reviewDir, code + '.json');
+    if (!fs.existsSync(file)) return;
+    const relative = path.join('review', code + '.json');
+    const raw = fs.readFileSync(file, 'utf8');
+    const lines = raw.split('\n');
+    const report = (key, message) => {
+        const line = key == null ? 1 : lines.findIndex(x => x.trimStart().startsWith(JSON.stringify(key) + ':')) + 1;
+        console.log(`${relative}(${line || 1}): error REVIEW: ${key == null ? '' : key + ' '}${message}`);
+        defects++;
+    };
+
+    let entries;
+    try {
+        entries = JSON.parse(raw);
+    } catch (e) {
+        report(null, 'is not valid JSON: ' + e.message);
+        return;
+    }
+    if (entries == null || typeof entries !== 'object' || Array.isArray(entries)) {
+        report(null, 'must be an object of { key: { "value": ..., "note": ... } }');
+        return;
+    }
+    if (strings == null) {
+        report(null, `has no language to belong to: there is no translations/${code}.json`);
+        return;
+    }
+
+    let dirty = false;
+    for (const [key, entry] of Object.entries(entries)) {
+        if (entry == null || typeof entry.value !== 'string' || typeof entry.note !== 'string' || entry.note.trim() === '') {
+            report(key, 'needs "value" (the translation the note is about) and "note"');
+            continue;
+        }
+        if (fix && !applies(entry, strings[key])) {
+            delete entries[key];
+            dirty = true;
+            cleared++;
+        }
+    }
+    if (!dirty) return;
+    if (Object.keys(entries).length === 0) fs.rmSync(file);
+    else fs.writeFileSync(file, formatReview(entries).replace(/\n/g, raw.includes('\r\n') ? '\r\n' : '\n'));
+}
 
 for (const file of fs.readdirSync(dir).filter(x => x.endsWith('.json')).sort()) {
     const code = file.slice(0, -5);
@@ -146,10 +198,19 @@ for (const file of fs.readdirSync(dir).filter(x => x.endsWith('.json')).sort()) 
     // Written back with the line endings the file already had.
     const eol = raw.includes('\r\n') ? '\r\n' : '\n';
     if (dirty) fs.writeFileSync(path.join(dir, file), JSON.stringify(language, null, 2).replace(/\n/g, eol) + eol);
+
+    checkReview(code, language.strings);
 }
 
-if (fix) console.log(`Repaired ${repaired} translation(s).`);
+// Notes left behind for a language that is not here.
+if (fs.existsSync(reviewDir)) {
+    for (const file of fs.readdirSync(reviewDir).filter(x => x.endsWith('.json')).sort()) {
+        if (!fs.existsSync(path.join(dir, file))) checkReview(file.slice(0, -5), null);
+    }
+}
+
+if (fix) console.log(`Repaired ${repaired} translation(s).` + (cleared > 0 ? ` Removed ${cleared} review note(s) that no longer apply.` : ''));
 if (defects > 0) {
-    console.log(`${defects} translation defect(s).`);
+    console.log(`${defects} defect(s).`);
     process.exit(1);
 }

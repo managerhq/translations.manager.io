@@ -1,0 +1,18 @@
+{
+  "ForecastProfitAndLossStatement": {
+    "value": "תחזית דוח רווחים והפסדים",
+    "note": "The profit and loss statement is named two ways across these labels."
+  },
+  "ProfitAndLossStatementAccount": {
+    "value": "חשבון דוח הרווחים וההפסדים",
+    "note": "The profit and loss statement is named two ways across these labels."
+  },
+  "ProfitAndLossStatementActualVsBudget": {
+    "value": "דוח רווחים והפסדים (בפועל לעומת תקציב)",
+    "note": "The profit and loss statement is named two ways across these labels."
+  },
+  "ProfitAndLossStatementGroup": {
+    "value": "קבוצת דוחות רווחים והפסדים",
+    "note": "The profit and loss statement is named two ways across these labels."
+  }
+}

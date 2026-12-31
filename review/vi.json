@@ -1,0 +1,22 @@
+{
+  "ForecastProfitAndLossStatement": {
+    "value": "Dự báo Báo cáo Lợi nhuận và Thua lỗ",
+    "note": "The profit and loss statement is named three different ways across these labels."
+  },
+  "ProfitAndLossStatement": {
+    "value": "Báo cáo thu nhập",
+    "note": "The profit and loss statement is named three different ways across these labels."
+  },
+  "ProfitAndLossStatementAccount": {
+    "value": "Tài khoản báo cáo kết quả sản xuất kinh doanh",
+    "note": "The profit and loss statement is named three different ways across these labels."
+  },
+  "ProfitAndLossStatementActualVsBudget": {
+    "value": "Báo cáo lợi nhuận và lỗ (Thực tế so với ngân sách)",
+    "note": "The profit and loss statement is named three different ways across these labels."
+  },
+  "ProfitAndLossStatementGroup": {
+    "value": "Nhóm Báo cáo Lợi nhuận và Thua lỗ",
+    "note": "The profit and loss statement is named three different ways across these labels."
+  }
+}

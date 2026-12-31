@@ -1,0 +1,66 @@
+{
+  "AccumulatedDepreciation": {
+    "value": "ഏകീകൃത നഷ്ടം",
+    "note": "Depreciation is worded differently in almost every label (one says \"accident\", another \"loss\"); the usual term is \"തേയ്മാനം\"."
+  },
+  "ControlAccountForFixedAssetsAccumulatedDepreciation": {
+    "value": "കോൺട്രോൾ അക്കൗണ്ട് - സഞ്ചിത ക്ഷയീകരണം",
+    "note": "Depreciation is worded differently in almost every label (one says \"accident\", another \"loss\"); the usual term is \"തേയ്മാനം\"."
+  },
+  "CustomDepreciationExpenseAccount": {
+    "value": "ഇച്ഛാനുസൃത നലത്തിയത് ചെലവ് അക്കൗണ്ട്",
+    "note": "Depreciation is worded differently in almost every label (one says \"accident\", another \"loss\"); the usual term is \"തേയ്മാനം\"."
+  },
+  "Depreciation": {
+    "value": "ക്ഷയം",
+    "note": "Depreciation is worded differently in almost every label (one says \"accident\", another \"loss\"); the usual term is \"തേയ്മാനം\"."
+  },
+  "DepreciationCalculationWorksheet": {
+    "value": "നഷ്ട്ട കണക്കുകൾ പ്രവർത്തന പട്ടിക",
+    "note": "Depreciation is worded differently in almost every label (one says \"accident\", another \"loss\"); the usual term is \"തേയ്മാനം\"."
+  },
+  "DepreciationEntries": {
+    "value": "അവമൂല്യപ്പെടൽ എൻട്രീസ്",
+    "note": "Depreciation is worded differently in almost every label (one says \"accident\", another \"loss\"); the usual term is \"തേയ്മാനം\"."
+  },
+  "DepreciationEntry": {
+    "value": "ക്ഷയം എൻട്രി",
+    "note": "Depreciation is worded differently in almost every label (one says \"accident\", another \"loss\"); the usual term is \"തേയ്മാനം\"."
+  },
+  "DepreciationRate": {
+    "value": "വിലക്കുറവ് നിരക്ക്",
+    "note": "Depreciation is worded differently in almost every label (one says \"accident\", another \"loss\"); the usual term is \"തേയ്മാനം\"."
+  },
+  "Drawings": {
+    "value": "പിഴവുകള്‍",
+    "note": "Means \"errors\", not owner drawings."
+  },
+  "FixedAssetDepreciation": {
+    "value": "സ്ഥിരാസ്തി സ്വന്തമായപ്പെടൽ",
+    "note": "Depreciation is worded differently in almost every label (one says \"accident\", another \"loss\"); the usual term is \"തേയ്മാനം\"."
+  },
+  "FixedAssetsAccumulatedDepreciation": {
+    "value": "സ്ഥിരസ്വത്തുക്കൾ, സഞ്ചിത അപ്രവൃത്തി",
+    "note": "Depreciation is worded differently in almost every label (one says \"accident\", another \"loss\"); the usual term is \"തേയ്മാനം\"."
+  },
+  "Fixed_assets_depreciation": {
+    "value": "സ്ഥിരസ്വത്തുക്കൾ - ക്ഷയം",
+    "note": "Depreciation is worded differently in almost every label (one says \"accident\", another \"loss\"); the usual term is \"തേയ്മാനം\"."
+  },
+  "IntangibleAssetsAccumulatedAmortization": {
+    "value": "അസ്പഷ്ട സ്വത്തുക്കൾ, ഒരുമിച്ച പിഴവ്",
+    "note": "\"പിഴവ്\" means error."
+  },
+  "LatePaymentFee": {
+    "value": "പണം നൽകാത്തതിനുള്ള പിഴവ്",
+    "note": "\"പിഴവ്\" means error."
+  },
+  "NewDepreciationEntry": {
+    "value": "പുതിയ വില കുറവ് എൻട്രി",
+    "note": "Depreciation is worded differently in almost every label (one says \"accident\", another \"loss\"); the usual term is \"തേയ്മാനം\"."
+  },
+  "RecalculatedDepreciation": {
+    "value": "പുനഃകണക്കാക്കപ്പെട്ട അപകടനം",
+    "note": "Depreciation is worded differently in almost every label (one says \"accident\", another \"loss\"); the usual term is \"തേയ്മാനം\"."
+  }
+}

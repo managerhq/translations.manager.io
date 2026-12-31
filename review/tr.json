@@ -1,0 +1,10 @@
+{
+  "ImportBankStatement": {
+    "value": "Banka özetini içe aktar",
+    "note": "Says \"özet\" (summary) for a bank statement; \"ekstre\" is used elsewhere."
+  },
+  "ProfitAndLossStatementActualVsBudget": {
+    "value": "Kâr ve Zarar Hesap Beyanı (Güncel-Bütçe)",
+    "note": "Does not use the same name for the profit and loss statement as the other labels."
+  }
+}

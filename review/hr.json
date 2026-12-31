@@ -1,0 +1,10 @@
+{
+  "BalanceSheet": {
+    "value": "BILANCA",
+    "note": "All capitals, unlike every other label."
+  },
+  "ProfitAndLossStatementAccount": {
+    "value": "Račun dobiti i gubitka",
+    "note": "Identical to the name of the report; the word for \"account\" is missing."
+  }
+}

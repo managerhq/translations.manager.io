@@ -1,0 +1,14 @@
+{
+  "BankReconciliationStatement": {
+    "value": "Bankabgleichungsauszug",
+    "note": "Clumsy wording for a bank reconciliation report."
+  },
+  "ProfitAndLossStatementAccount": {
+    "value": "Gewinn und Verlustrechnung Konto",
+    "note": "Uses \"Gewinn und Verlustrechnung\" while the report itself is called \"Erfolgsrechnung\"."
+  },
+  "ProfitAndLossStatementGroup": {
+    "value": "Gewinn und Verlustrechnung Gruppe",
+    "note": "Uses \"Gewinn und Verlustrechnung\" while the report itself is called \"Erfolgsrechnung\"."
+  }
+}

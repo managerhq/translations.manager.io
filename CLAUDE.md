@@ -37,6 +37,10 @@ the rules for keys and placeholders, and the commands. This file adds only what 
   https://github.com/managerhq/Manager. Do this only for the labels that need it, not routinely.
 - If you are still not confident, leave the key out. A missing key shows correct English; a guess
   shows wrong text that nobody is prompted to fix.
+- When an existing translation looks wrong but you cannot correct it with confidence, add a review
+  note (README.md, "Review notes"): `review/<code>.json`, the key, its current `value` copied exactly,
+  and a short English `note` saying what looks wrong. Do the same for a label you translated with low
+  confidence. Do not note mere differences of style.
 - Regional variants (`es`/`es-es`, `pt`, `zh-cn`/`zh-hk`/`zh-tw`) are separate languages. Do not copy
   between them without adapting vocabulary and script.
 - Leave left-to-right/right-to-left marks, and zero-width spaces in `km`, `lo`, `my`, `th`, as they are.
@@ -57,6 +61,9 @@ the rules for keys and placeholders, and the commands. This file adds only what 
 - Run `npm run fix`, then `npm test`. It must pass: a defect fails the Netlify build.
 - The checks are mechanical only and do not judge wording. Passing does not mean the translation is good.
 - Report what you translated, what you left out and why.
+- A note in `review/` goes away by itself when its translation changes (`npm run fix` removes it), so
+  never edit a note to match a corrected translation. Delete a note only when the translation it
+  doubts turns out to be right.
 - A push to `main` deploys; do not push unless asked.
 
 ## Scripts

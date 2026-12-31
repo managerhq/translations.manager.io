@@ -1,0 +1,78 @@
+{
+  "CanHavePendingTransactions": {
+    "value": "Waxaa suurogal ah inuu leeyahay ganacsiga la sugayo",
+    "note": "\"Ganacsi\" means trade or business; other labels now say \"dhaqdhaqaaq\" for transaction."
+  },
+  "EnforceMultifactorAuthentication": {
+    "value": "Fulinta aqoonsiga tiro badan",
+    "note": "The multi-factor authentication messages looked garbled."
+  },
+  "MultiFactorAuthenticationLogin": {
+    "value": "Koontadaada waxaa loo ilaaliyey adeegsiga xaqiijinta badan oo ka kooban. Si aad u galiso, fiiri qalabka xaqiijinta badan ee aad leedahay oo gali lambarka xaqiijinta ee kore.",
+    "note": "The multi-factor authentication messages looked garbled."
+  },
+  "MultiFactorAuthenticationSetup": {
+    "value": "Aqoonsiga badan oo leh qaybo badan ayaa la hirgeliyey maamulaha si uu u xoojiyo badbaadada koontadaada. Qaybta ka mid ah tallaabadan nabadgalyada, waxaa looga baahan yahay inaad sameyso aqoonsi badan oo leh qeybo badan adiga oo isticmaalaya app-ka aqoonsiga badan oo leh qaybo badan aad eegto QR-kodhka hoose iyo inaad gasho lambarka aqoonsiga la tusiyey ee ka muuqda qalabkaaga hoose.",
+    "note": "The multi-factor authentication messages looked garbled."
+  },
+  "NewReport": {
+    "value": "Warka Cusub",
+    "note": "Looked wrong when the file was reviewed."
+  },
+  "NewTaxCode": {
+    "value": "Codsiga Canshuurta Cusub",
+    "note": "Looked wrong when the file was reviewed."
+  },
+  "NumberOfTransactionsAlreadyImported": {
+    "value": "Tirada ganacsiga horey loogu soo dejisay",
+    "note": "\"Ganacsi\" means trade or business; other labels now say \"dhaqdhaqaaq\" for transaction."
+  },
+  "NumberOfTransactionsInTheFile": {
+    "value": "Faylka ku jira ganacsiga tirada",
+    "note": "\"Ganacsi\" means trade or business; other labels now say \"dhaqdhaqaaq\" for transaction."
+  },
+  "NumberOfTransactionsToImport": {
+    "value": "Tirada ganacsigaadaha laga soo dejinayo",
+    "note": "\"Ganacsi\" means trade or business; other labels now say \"dhaqdhaqaaq\" for transaction."
+  },
+  "PurchaseInvoice": {
+    "value": "Qaan sheegta Soo iib-sashada",
+    "note": "Invoice is worded many different ways in this file."
+  },
+  "PurchaseInvoices": {
+    "value": "Qaan sheegta Soo iib-sashada",
+    "note": "Invoice is worded many different ways in this file."
+  },
+  "RecurringTransactions": {
+    "value": "Halbeegga Ganacsiyada",
+    "note": "\"Ganacsi\" means trade or business; other labels now say \"dhaqdhaqaaq\" for transaction."
+  },
+  "SalesInvoice": {
+    "value": "Qaan Sheeg",
+    "note": "Invoice is worded many different ways in this file."
+  },
+  "SalesInvoices": {
+    "value": "Qaansheegad",
+    "note": "Invoice is worded many different ways in this file."
+  },
+  "TaxTransactions": {
+    "value": "Ganacsiga Cashuuraha",
+    "note": "\"Ganacsi\" means trade or business; other labels now say \"dhaqdhaqaaq\" for transaction."
+  },
+  "TheFormCannotBeDeleted": {
+    "value": "Foomkan lama tirtiri karo sababtoo ah waxaa lagu cuskaday ganacsiga soo socda",
+    "note": "\"Ganacsi\" means trade or business; other labels now say \"dhaqdhaqaaq\" for transaction."
+  },
+  "TransactionJournal": {
+    "value": "Wargeyska Ganacsiga",
+    "note": "\"Ganacsi\" means trade or business; other labels now say \"dhaqdhaqaaq\" for transaction."
+  },
+  "TransactionType": {
+    "value": "Nooca Ganacsiga",
+    "note": "\"Ganacsi\" means trade or business; other labels now say \"dhaqdhaqaaq\" for transaction."
+  },
+  "XXX_Transactions": {
+    "value": "{0} ganacsiga",
+    "note": "\"Ganacsi\" means trade or business; other labels now say \"dhaqdhaqaaq\" for transaction."
+  }
+}

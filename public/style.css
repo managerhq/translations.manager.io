@@ -80,6 +80,14 @@ tr[data-missing]:hover { background: #fef3c7; }
 tr:target { background: #eef2ff; }
 .missing { padding: 0.1rem 0.4rem; border-radius: 0.25rem; background: #fef3c7; font-size: 0.7rem; font-weight: 700; letter-spacing: 0.025em; text-transform: uppercase; color: #92400e; }
 
+/* A review note: a doubt about the translation above it, written in English. */
+.tag { padding: 0.1rem 0.4rem; border-radius: 0.25rem; background: #e0f2fe; font-size: 0.7rem; font-weight: 700; letter-spacing: 0.025em; text-transform: uppercase; color: #075985; }
+.review { margin: 0.35rem 0 0; font-size: 0.8rem; line-height: 1.4; color: #475569; text-align: left; }
+.review-list th:first-child { width: 14%; }
+.review-list th:nth-child(2) { width: 26%; }
+.review-list th:nth-child(3) { width: 24%; }
+.key-link { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size: 0.8rem; font-weight: 400; color: #64748b; }
+
 .progress { white-space: nowrap; }
 .progress .num { display: inline-block; width: 3rem; }
 .bar { display: inline-block; width: 10rem; max-width: 100%; height: 0.5rem; border-radius: 999px; background: #e2e8f0; overflow: hidden; vertical-align: middle; }

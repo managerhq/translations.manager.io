@@ -1,0 +1,10 @@
+{
+  "Employee": {
+    "value": "Kakitangan",
+    "note": "Singular and plural use different words (Kakitangan / Pekerja)."
+  },
+  "Employees": {
+    "value": "Pekerja",
+    "note": "Singular and plural use different words (Kakitangan / Pekerja)."
+  }
+}

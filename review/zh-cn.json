@@ -1,0 +1,26 @@
+{
+  "CustomReports": {
+    "value": "自订报告",
+    "note": "Says \"自订\" for custom; most labels in this file say \"自定义\"."
+  },
+  "CustomTheme": {
+    "value": "自订主题",
+    "note": "Says \"自订\" for custom; most labels in this file say \"自定义\"."
+  },
+  "CustomTitle": {
+    "value": "自订标题",
+    "note": "Says \"自订\" for custom; most labels in this file say \"自定义\"."
+  },
+  "DisplayOnView": {
+    "value": "打印自订项目",
+    "note": "Says \"自订\" for custom; most labels in this file say \"自定义\"."
+  },
+  "FilterByCustomField": {
+    "value": "以自订域筛选",
+    "note": "Says \"自订\" for custom; most labels in this file say \"自定义\"."
+  },
+  "QtyToInvoice": {
+    "value": "应发票数量",
+    "note": "Awkward; \"待开票数量\" is the usual wording."
+  }
+}

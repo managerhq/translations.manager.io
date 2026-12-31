@@ -4,6 +4,7 @@
 //   /                 every language with how much of it is translated
 //   /<code>/          every label of one language beside the English
 //   /<code>.json      the language file itself: what Manager downloads
+//   /review/          the translations marked as doubtful, in every language (see review.mjs)
 //   /en.json          the English text in the same form, generated from Strings.cs
 //   /translations.zip every language file in one archive: what Manager's build downloads
 //
@@ -14,6 +15,7 @@ import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { english as fetchEnglish, stringsPage } from './english.mjs';
 import { zip } from './zip.mjs';
+import { readReview, openReview } from './review.mjs';
 
 const root = path.join(path.dirname(fileURLToPath(import.meta.url)), '..');
 const source = path.join(root, 'translations');
@@ -55,12 +57,16 @@ const languages = [['en', english], ...files].map(([code, language]) => {
         nativeName: language.nativeName,
         direction: language.direction,
         strings: language.strings,
+        // The review notes that still describe the translation they were written about.
+        review: code === 'en' ? {} : openReview(readReview(code), language.strings),
         json,
         translated,
         missing: keys.length - translated,
         percent: Math.floor(translated / keys.length * 100),
     };
 }).sort((a, b) => a.englishName.localeCompare(b.englishName, 'en'));
+for (const language of languages) language.toReview = Object.keys(language.review).length;
+const toReview = languages.reduce((sum, x) => sum + x.toReview, 0);
 
 // ---------- Pages ----------
 
@@ -85,6 +91,7 @@ function layout({ title, description, url, noindex, content }) {
         <div class="wrap">
             <a href="/" class="brand">${logo}<span>MANAGER <span class="brand-light">TRANSLATIONS</span></span></a>
             <nav>
+                <a href="/review/">Review</a>
                 <a href="${site.guides}">Guides</a>
                 <a href="${site.forum}">Forum</a>
                 <a href="${site.repository}">GitHub</a>
@@ -100,6 +107,7 @@ ${content}
             <a href="${site.guides}">Guides</a>
             <a href="${site.forum}">Forum</a>
             <a href="${site.repository}">GitHub</a>
+            <a href="/review/">Review notes</a>
             <a href="/translations.zip">translations.zip</a>
         </div>
     </footer>
@@ -118,6 +126,7 @@ function home() {
                     <td><code>${language.code}</code></td>
                     <td class="progress">${bar(language)}<span class="num">${language.percent}%</span></td>
                     <td class="num">${language.missing || ''}</td>
+                    <td class="num">${language.toReview ? `<a href="/${language.code}/?review">${language.toReview}</a>` : ''}</td>
                 </tr>`).join('\n');
 
     return layout({
@@ -127,13 +136,14 @@ function home() {
         <p class="lead">Manager is translated into ${translations.length} languages by its users. Each language has ${keys.length.toLocaleString('en')} labels. Pick a language to see what it says and what is still missing; a label without a translation is shown in English.</p>
         <p>To correct or add a translation, open the language and choose <strong>Edit on GitHub</strong>. <a href="${site.repository}#translating">How translating works</a></p>
         <p>The English text is not translated here: it comes from Manager's source code, <a href="${site.strings}"><code>Strings.cs</code></a>, which is the authority on what each label says. <a href="/en/">English labels</a></p>
+        <p>${toReview.toLocaleString('en')} translations are marked as doubtful and wait for someone who speaks the language. <a href="/review/">Translations to review</a></p>
 
         <div class="toolbar">
             <input type="search" id="filter" placeholder="Find a language" aria-label="Find a language" autocomplete="off">
         </div>
         <div class="table-wrap">
             <table>
-                <thead><tr><th>Language</th><th>Native name</th><th>Code</th><th>Translated</th><th class="num">Missing</th></tr></thead>
+                <thead><tr><th>Language</th><th>Native name</th><th>Code</th><th>Translated</th><th class="num">Missing</th><th class="num">To review</th></tr></thead>
                 <tbody>
 ${rows}
                 </tbody>
@@ -143,16 +153,20 @@ ${rows}
     });
 }
 
+// A note is English whatever the language of the cell it sits in.
+const reviewNote = note => `<p class="review" lang="en" dir="ltr"><span class="tag">Review</span> ${escape(note)}</p>`;
+
 function languagePage(language) {
     const isEnglish = language.code === 'en';
     const sameName = language.nativeName === language.englishName;
     const rows = keys.map(key => {
         const value = language.strings[key];
         const missing = typeof value !== 'string';
-        return `                <tr data-row id="${escape(key)}"${missing ? ' data-missing' : ''}>
+        const note = language.review[key];
+        return `                <tr data-row id="${escape(key)}"${missing ? ' data-missing' : ''}${note ? ' data-review' : ''}>
                     <td class="key"><a href="#${escape(key)}">${escape(key)}</a></td>
                     <td>${escape(english.strings[key])}</td>${isEnglish ? '' : `
-                    <td lang="${language.code}" dir="${language.direction}">${missing ? '<span class="missing" lang="en" dir="ltr">Missing</span>' : escape(value)}</td>`}
+                    <td lang="${language.code}" dir="${language.direction}">${missing ? '<span class="missing" lang="en" dir="ltr">Missing</span>' : escape(value)}${note ? reviewNote(note) : ''}</td>`}
                 </tr>`;
     }).join('\n');
 
@@ -171,7 +185,8 @@ function languagePage(language) {
         <p class="lead">${status}</p>
         ${isEnglish
             ? `<p>The authoritative English text is in Manager's source code, in <a href="${site.strings}"><code>Strings.cs</code></a>. This page and <a href="/en.json"><code>en.json</code></a> are generated from it on every build; there is no English file to edit here. To change English wording or add a label, change <code>Strings.cs</code>.</p>`
-            : `<p>${bar(language)}</p>`}
+            : `<p>${bar(language)}</p>${language.toReview === 0 ? '' : `
+        <p>${language.toReview.toLocaleString('en')} ${language.toReview === 1 ? 'translation is' : 'translations are'} marked <span class="tag">Review</span>: someone doubted the wording but could not settle it. If you speak ${escape(language.englishName)}, correct the translation and the note disappears. <a href="/review/">About review notes</a></p>`}`}
         <p class="actions">
             ${isEnglish
                 ? `<a class="btn btn-primary" href="${site.strings}">Strings.cs on GitHub</a>`
@@ -183,10 +198,45 @@ function languagePage(language) {
         <div class="toolbar">
             <input type="search" id="filter" placeholder="Find a label" aria-label="Find a label" autocomplete="off">
             ${isEnglish || language.missing === 0 ? '' : '<label><input type="checkbox" id="only-missing"> Only missing</label>'}
+            ${language.toReview === 0 ? '' : '<label><input type="checkbox" id="only-review"> Only to review</label>'}
         </div>
         <div class="table-wrap">
             <table class="labels">
                 <thead><tr><th>Key</th><th>English</th>${isEnglish ? '' : `<th>${escape(language.englishName)}</th>`}</tr></thead>
+                <tbody>
+${rows}
+                </tbody>
+            </table>
+        </div>
+        <p id="no-results" hidden>Nothing found.</p>`,
+    });
+}
+
+function reviewPage() {
+    const marked = languages.filter(x => x.toReview > 0);
+    const rows = marked.flatMap(language => Object.entries(language.review).map(([key, note]) => `                <tr data-row>
+                    <td><a href="/${language.code}/?review">${escape(language.englishName)}</a></td>
+                    <td><a class="key-link" href="/${language.code}/#${escape(key)}">${escape(key)}</a><br>${escape(english.strings[key])}</td>
+                    <td lang="${language.code}" dir="${language.direction}">${escape(language.strings[key])}</td>
+                    <td>${escape(note)}</td>
+                </tr>`)).join('\n');
+
+    return layout({
+        title: 'Translations to review',
+        description: `${toReview.toLocaleString('en')} translations of Manager.io that are marked as doubtful and wait for a native speaker to confirm or correct them.`,
+        url: '/review/',
+        content: `        <p class="crumbs"><a href="/">All languages</a></p>
+        <h1>Translations to review</h1>
+        <p class="lead">${toReview.toLocaleString('en')} translations in ${marked.length} languages are marked as doubtful. Each note says what looked wrong to someone who could not settle it. A note is a question for a native speaker, not a verdict.</p>
+        <p><strong>If the translation is wrong,</strong> correct it: open the language, choose <strong>Edit on GitHub</strong> and change the text. The note stops being shown as soon as the translation is different, so there is nothing else to do.</p>
+        <p><strong>If the translation is right,</strong> delete its note from <code>review/&lt;code&gt;.json</code>. <strong>If you doubt another translation</strong> and cannot correct it, add a note there. <a href="${site.repository}#review-notes">How review notes work</a></p>
+
+        <div class="toolbar">
+            <input type="search" id="filter" placeholder="Find a language, label or note" aria-label="Find a language, label or note" autocomplete="off">
+        </div>
+        <div class="table-wrap">
+            <table class="labels review-list">
+                <thead><tr><th>Language</th><th>Label</th><th>Translation</th><th>Note</th></tr></thead>
                 <tbody>
 ${rows}
                 </tbody>
@@ -210,6 +260,8 @@ write('404.html', layout({
         <p class="lead">There is nothing at this address. <a href="/">See all languages</a>.</p>`,
 }));
 
+write('review/index.html', reviewPage());
+
 for (const language of languages) {
     write(`${language.code}/index.html`, languagePage(language));
     write(`${language.code}.json`, language.json);
@@ -223,8 +275,8 @@ write('translations.zip', archive);
 
 write('sitemap.xml', `<?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-${['/', ...languages.map(x => `/${x.code}/`)].map(url => `    <url><loc>${site.url}${url}</loc></url>`).join('\n')}
+${['/', '/review/', ...languages.map(x => `/${x.code}/`)].map(url => `    <url><loc>${site.url}${url}</loc></url>`).join('\n')}
 </urlset>
 `);
 
-console.log(`Built ${languages.length} languages, ${keys.length} labels each, into _site/ (translations.zip: ${Math.round(archive.length / 1024)} KB)`);
+console.log(`Built ${languages.length} languages, ${keys.length} labels each, ${toReview} to review, into _site/ (translations.zip: ${Math.round(archive.length / 1024)} KB)`);

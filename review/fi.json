@@ -1,0 +1,10 @@
+{
+  "BankReconciliationStatement": {
+    "value": "Pankkitiliotteen tarkastuslomake",
+    "note": "Doubtful wording for a bank reconciliation report."
+  },
+  "TaxCodes": {
+    "value": "Arvonlisäverot",
+    "note": "Means \"value added taxes\", not tax codes. Possibly deliberate."
+  }
+}

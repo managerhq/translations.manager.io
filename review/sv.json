@@ -1,0 +1,14 @@
+{
+  "ClosingBalanceAsPerBankStatement": {
+    "value": "Vad var utgående balans på {0} som på {1} enligt kontoutdrag?",
+    "note": "Reads like a word-for-word rendering of the English (\"som på\")."
+  },
+  "XXX_Cr": {
+    "value": "{0} Kr",
+    "note": "Unusual abbreviation for credit / debit balances; check what Swedish accountants expect."
+  },
+  "XXX_Dr": {
+    "value": "{0} De",
+    "note": "Unusual abbreviation for credit / debit balances; check what Swedish accountants expect."
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "AdjustedClosingBalanceAsPerBank": {
+    "value": "Balans fèmenaj ki ajiste selon deklarasyon bank la",
+    "note": "\"Deklarasyon bank\" reads as a declaration, not a bank statement."
+  },
+  "NoTax": {
+    "value": "No taks",
+    "note": "Still partly English (\"No\")."
+  },
+  "Reset": {
+    "value": "Reyajiste",
+    "note": "Doubtful word for \"reset\"; it also blocks translating the password-reset labels."
+  }
+}

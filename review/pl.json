@@ -1,0 +1,22 @@
+{
+  "BankReconciliation": {
+    "value": "Uzgodnienie sald",
+    "note": "Bank reconciliation is worded three ways (uzgodnienie / rozliczenia / rekonsyliacja); \"Wyjaśnienie\" means explanation."
+  },
+  "BankReconciliationStatement": {
+    "value": "Wyjaśnienie zgodności salda bankowego",
+    "note": "Bank reconciliation is worded three ways (uzgodnienie / rozliczenia / rekonsyliacja); \"Wyjaśnienie\" means explanation."
+  },
+  "BankReconciliations": {
+    "value": "Bankowe Rozliczenia",
+    "note": "Bank reconciliation is worded three ways (uzgodnienie / rozliczenia / rekonsyliacja); \"Wyjaśnienie\" means explanation."
+  },
+  "LastBankReconciliation": {
+    "value": "Ostatnia Rekonsyliacja Bankowa",
+    "note": "Bank reconciliation is worded three ways (uzgodnienie / rozliczenia / rekonsyliacja); \"Wyjaśnienie\" means explanation."
+  },
+  "NewBankReconciliation": {
+    "value": "Nowa bankowa rekonsyliacja",
+    "note": "Bank reconciliation is worded three ways (uzgodnienie / rozliczenia / rekonsyliacja); \"Wyjaśnienie\" means explanation."
+  }
+}

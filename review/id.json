@@ -1,0 +1,14 @@
+{
+  "Count": {
+    "value": "Hitung",
+    "note": "A verb (\"to count\"); the label is the name of a total."
+  },
+  "Folder": {
+    "value": "Berkas",
+    "note": "\"Berkas\" means file; other labels say \"Folder\"."
+  },
+  "NewFolder": {
+    "value": "Buat Berkas Baru",
+    "note": "\"Berkas\" means file; other labels say \"Folder\"."
+  }
+}

@@ -10,6 +10,7 @@ to `main`. This repository is where translations are changed; Manager takes them
 | `/<code>/` | every label of one language beside the English, with the missing ones marked |
 | `/<code>.json` | the language file itself, as Manager reads it |
 | `/en/`, `/en.json` | the English text, generated from Manager's `Strings.cs` |
+| `/review/` | the translations marked as doubtful, in every language |
 | `/translations.zip` | every language file in one archive, for Manager's build to download |
 
 ## Downloading
@@ -58,6 +59,31 @@ is rebuilt.
 - **No wrapping quotation marks, no leading or trailing spaces, no English repeated in front** of the
   translation. `npm run fix` repairs these.
 
+## Review notes
+
+A translation that looks wrong to someone who cannot correct it (they do not speak the language, or are
+not sure of the term) gets a note in `review/<code>.json`:
+
+```json
+{
+  "InventoryItems": {
+    "value": "Асартымент",
+    "note": "Means \"assortment\", not inventory items."
+  }
+}
+```
+
+`value` is the translation as it is now, copied exactly; `note` says in English what looks wrong. The site
+shows the note beside the label on the language's page and lists every note on
+[`/review/`](https://translations.manager.io/review/), so that a native speaker is prompted to look.
+
+- **A note is a question, not a verdict.** Most were written without knowing the language.
+- **If the translation is wrong, correct the translation.** Nothing else is needed: a note is shown only
+  while the translation still equals its `value`, so it disappears with the next build.
+  `npm run fix` removes such notes from the file.
+- **If the translation is right, delete the note.**
+- A note that is out of date never fails the build. A malformed one does.
+
 ## Commands
 
 Node.js 22 or later; there is nothing to install.
@@ -66,7 +92,7 @@ Node.js 22 or later; there is nothing to install.
 npm start        # build, then preview on http://localhost:8080, rebuilding on change
 npm run build    # check the translations, then build into _site/
 npm test         # check the translations only
-npm run fix      # repair the defects that have only one possible repair
+npm run fix      # repair the defects that have only one possible repair, and drop outdated review notes
 ```
 
 `scripts/check.mjs` finds mechanical defects only: invalid JSON, keys Manager does not have, empty values, broken
@@ -106,8 +132,10 @@ GitHub whenever the translations are checked or the site is built, and the Engli
 
 ```
 translations/     the language files: the only thing translators change
+review/           notes on translations that need a native speaker's eye
 scripts/english.mjs reads the English text from Manager's Strings.cs
 scripts/check.mjs the checks
+scripts/review.mjs reads the review notes
 scripts/build.mjs writes _site/
 scripts/zip.mjs   writes translations.zip
 scripts/serve.mjs local preview

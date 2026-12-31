@@ -1,0 +1,10 @@
+{
+  "ProfitAndLossStatementAccount": {
+    "value": "منافع اور نقصان کے بیان کا اکاؤنٹ",
+    "note": "Uses \"بیان\" where the report itself is called \"گوشوارہ\"."
+  },
+  "ProfitAndLossStatementGroup": {
+    "value": "منافع اور نقصان کے بیان گروپ",
+    "note": "Uses \"بیان\" where the report itself is called \"گوشوارہ\"."
+  }
+}

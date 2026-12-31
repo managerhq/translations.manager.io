@@ -1,0 +1,22 @@
+{
+  "CustomFields": {
+    "value": "Buyurtma asosida tayyorlangan joylar",
+    "note": "\"Custom\" is worded differently here than in the other custom labels (\"Maxsus\")."
+  },
+  "CustomReports": {
+    "value": "Buyurtma asosida tayyorlangan hisobotlar",
+    "note": "\"Custom\" is worded differently here than in the other custom labels (\"Maxsus\")."
+  },
+  "CustomTheme": {
+    "value": "Buyurtma qilingan mavzu",
+    "note": "\"Custom\" is worded differently here than in the other custom labels (\"Maxsus\")."
+  },
+  "InventoryKit": {
+    "value": "Inventar buyumlari",
+    "note": "Reads as \"inventory item\", not a kit."
+  },
+  "NewInventoryKit": {
+    "value": "Yangi inventar buyumi",
+    "note": "Reads as \"inventory item\", not a kit."
+  }
+}

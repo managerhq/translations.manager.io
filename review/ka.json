@@ -1,0 +1,82 @@
+{
+  "AccumulatedDepreciation": {
+    "value": "დეპრეციაციის დაგროვება",
+    "note": "Depreciation is worded differently in almost every label, and several are not accounting terms (one says \"discount\")."
+  },
+  "AdjustmentsToReconcileNetProfitLossToNetCashFromOperatingActivities": {
+    "value": "გასაუმჯობესებლად წმინდა მოგება (წაგება) და წმინდა ნაღდი ფულის საქმიანი საქმიანობებიდან",
+    "note": "Does not use the word for reconciliation that the bank reconciliation labels use; some look wrong."
+  },
+  "ControlAccountForFixedAssetsAccumulatedDepreciation": {
+    "value": "საკონტროლო ანგარიში - დაჯამში ჩამოყრა",
+    "note": "Depreciation is worded differently in almost every label, and several are not accounting terms (one says \"discount\")."
+  },
+  "CustomDepreciationExpenseAccount": {
+    "value": "მორგებული გაწყობის ხარჯების ანგარიში",
+    "note": "Depreciation is worded differently in almost every label, and several are not accounting terms (one says \"discount\")."
+  },
+  "Depreciation": {
+    "value": "ამოწეულობა",
+    "note": "Depreciation is worded differently in almost every label, and several are not accounting terms (one says \"discount\")."
+  },
+  "DepreciationCalculationWorksheet": {
+    "value": "გამცილებლის გამოთვლის სამუშაო ფურცელი",
+    "note": "Depreciation is worded differently in almost every label, and several are not accounting terms (one says \"discount\")."
+  },
+  "DepreciationEntry": {
+    "value": "კლების შეყვანა",
+    "note": "Depreciation is worded differently in almost every label, and several are not accounting terms (one says \"discount\")."
+  },
+  "DepreciationRate": {
+    "value": "ფაზობის განაკვეთი",
+    "note": "Depreciation is worded differently in almost every label, and several are not accounting terms (one says \"discount\")."
+  },
+  "DisposalDate": {
+    "value": "მიერის თარიღი",
+    "note": "Doubtful wording for the disposal of an asset."
+  },
+  "Disposals": {
+    "value": "აქტივების წაშლა",
+    "note": "Doubtful wording for the disposal of an asset."
+  },
+  "FixedAssetDisposal": {
+    "value": "ფიქსირებული აქტივების გადაყიდვა",
+    "note": "Doubtful wording for the disposal of an asset."
+  },
+  "FixedAssetsAccumulatedDepreciation": {
+    "value": "ფიქსირებული აქტივები, დაწეული ამოწურვა",
+    "note": "Depreciation is worded differently in almost every label, and several are not accounting terms (one says \"discount\")."
+  },
+  "FixedAssetsLossOnDisposal": {
+    "value": "ფიქსირებული აქტივები - გაყიდვისას წარგებული ზიანი",
+    "note": "Doubtful wording for the disposal of an asset."
+  },
+  "Fixed_assets_depreciation": {
+    "value": "ფიქსირებული აქტივები - ამოწურვა",
+    "note": "Depreciation is worded differently in almost every label, and several are not accounting terms (one says \"discount\")."
+  },
+  "LastBankReconciliation": {
+    "value": "ბოლო ბანკის შეთანხმება",
+    "note": "Does not use the word for reconciliation that the bank reconciliation labels use; some look wrong."
+  },
+  "NotReconciled": {
+    "value": "არ არის შეთანხმებული",
+    "note": "Does not use the word for reconciliation that the bank reconciliation labels use; some look wrong."
+  },
+  "RecalculatedDepreciation": {
+    "value": "გადათვლილი ფასდაკლება",
+    "note": "Depreciation is worded differently in almost every label, and several are not accounting terms (one says \"discount\")."
+  },
+  "Reconciled": {
+    "value": "დამუშავებულია",
+    "note": "Does not use the word for reconciliation that the bank reconciliation labels use; some look wrong."
+  },
+  "Reconciliation": {
+    "value": "შესაათება",
+    "note": "Does not use the word for reconciliation that the bank reconciliation labels use; some look wrong."
+  },
+  "Total": {
+    "value": "სრული",
+    "note": "Means \"full\" or \"complete\", not a total."
+  }
+}

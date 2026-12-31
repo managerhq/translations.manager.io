@@ -1,0 +1,14 @@
+{
+  "CurrentCost": {
+    "value": "Jooksev kulu",
+    "note": "Says \"kulu\" (expense) where the other cost labels now say \"omahind\"."
+  },
+  "RecalculatedCost": {
+    "value": "Ümberarvutatud kulu",
+    "note": "Says \"kulu\" (expense) where the other cost labels now say \"omahind\"."
+  },
+  "Statement": {
+    "value": "Aruanne",
+    "note": "\"Aruanne\" means report; a customer statement is usually \"väljavõte\"."
+  }
+}
